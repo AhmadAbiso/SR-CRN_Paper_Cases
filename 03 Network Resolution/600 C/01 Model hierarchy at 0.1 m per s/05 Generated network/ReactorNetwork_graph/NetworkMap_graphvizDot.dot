@@ -1,0 +1,15 @@
+digraph ReactorNetwork { 
+size = "8,11";
+edge [fontsize = 400, style = "setlinewidth(11)",arrowsize = 20];
+node [fontsize = 400];
+ratio = fill;
+ranksep = 12;
+nodesep = 1;
+INPUT[shape = polygon,sides = 5,peripheries = 3,color = lightblue,style = filled,height = 32,width = 32,rank = source];
+OUTPUT[shape = polygon,sides = 5,peripheries = 3,color = lightblue,style = filled,height = 32,width = 32,rank = sink];
+R1 [shape=circle,height =40,label = "R1\n1.0e+00 s\n873.0 K", color = blue];
+R2 [shape=box,height = 48,width = 32,label = "R2\n1.0e+00 s\n873.0 K", color = blue];
+INPUT -> R1[ color = orange, label =" 1 " ];
+R1 -> R2[  label =" 51 " ];
+R2 -> OUTPUT[  label =" 72 " ];
+}

@@ -1,0 +1,19 @@
+! Gas-phase homogeneous chemistry for DRM
+! Only inert N2 dilution included (surface chemistry is the focus)
+! For mechanisms requiring gas-phase radical chemistry, add reactions here
+
+ELEMENTS 
+ O H C N NI
+END
+
+SPECIES
+ CH4 CO2 CO H2 H2O N2 O2
+ OH H
+END
+
+REACTIONS
+! N2 dilution (inert)
+N2 => N2   1.0E+00   0.0   0.0
+OH=>OH   1.   0.   0.
+H=>H   1.   0.   0.
+END

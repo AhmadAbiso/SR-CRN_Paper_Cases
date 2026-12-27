@@ -1,0 +1,62 @@
+// NetSMOKE 2.0 - Dehimi_2017_Ni_34rxn
+// T=823K P=1atm L=22.0cm D=0.8cm mdot=0.010421g/s (sum MF=1.000000)
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type          PFR
+    Phase         Catalytic
+    Catalytic_area   0.005529
+    Energy        Isothermal
+    Temperature   823 K
+    Length        22.0 cm
+    Diameter      0.8 cm
+    Inlet_stream  1
+    Outlet_stream 2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.010421 g/s
+    Temperature   823 K
+    MassFraction  CH4  0.056338
+                  CO2  0.154930
+                  N2  0.788732;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions    sPFROptions;
+    @surfPFRDaeOptions    surfPFRDaeOptions;
+}
+
+@Dictionary sPFROptions {
+    @RelativeTolerance 1.0e-4;
+    @AbsoluteTolerance 1.0e-8;
+    @MaximumNumberOfSteps 50000000;
+    @InitialStep       1.e-12;
+    @MinimumStep       1.e-16;
+    @MaximumOrder      3;
+}
+
+@Dictionary surfPFRDaeOptions {
+    @DaeSolver          OpenSMOKE;
+    @RelativeTolerance 1.0e-3;
+    @AbsoluteTolerance 1.0e-6;
+    @MaximumNumberOfSteps 50000000;
+    @InitialStep       1.e-12;
+    @MinimumStep       1.e-16;
+    @MaximumOrder      3;
+    @FullPivoting       true;
+}

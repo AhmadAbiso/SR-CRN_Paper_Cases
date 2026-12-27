@@ -1,0 +1,48 @@
+// s05_approach_equilibrium — §3.1.4 + §3.8
+// Long residence time sPFR: should approach thermodynamic equilibrium
+// T=973K, P=1atm, L=10m, D=1cm, A_cat=0.00848 m2 (10x area)
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area    0.00848
+    Energy         Isothermal
+    Temperature    973 K
+    Length         10.0 m
+    Diameter       1.0 cm
+    Inlet_stream   1
+    Outlet_stream  2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @sPFROdeOptions    sPFROptions;
+}
+
+@Dictionary sPFROptions {
+    @RelativeTolerance 1.0e-6;
+    @AbsoluteTolerance 1.0e-10;
+    @MaximumNumberOfSteps 1000000;
+}

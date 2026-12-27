@@ -1,0 +1,71 @@
+// Yu-condition rebuild (2026-09-01) - series_a406 [0.2 m/s mirror -> u020_series_area406]
+// Series sPSR - sPFR - sPSR at the Yu conditions (equal 1/3 allocations)
+// Total catalytic area 406.0 m2 split equally; total emulsion tau split equally
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+}
+@Reactor R1 {
+    Type           PSR
+    Phase          Catalytic
+    Energy         Isothermal
+    Temperature    873 K
+    ResidenceTime  0.16666666666666666 s
+    Catalytic_area 24.688799993919016
+    Inlet_stream   1
+    Outlet_stream  10
+}
+@Reactor R2 {
+    Type           PFR
+    Phase          Catalytic
+    Energy         Isothermal
+    Temperature    873 K
+    Length         0.0666667 m
+    Diameter       0.0508 m
+    Cross_section_over_2p  5.4730078740157475e-06
+    Inlet_stream   10
+    Outlet_stream  20
+}
+@Reactor R3 {
+    Type           PSR
+    Phase          Catalytic
+    Energy         Isothermal
+    Temperature    873 K
+    ResidenceTime  0.16666666666666666 s
+    Catalytic_area 24.688799993919016
+    Inlet_stream   20
+    Outlet_stream  30
+}
+@Stream 1 {
+    Phase         Gas
+    Temperature   873 K
+    MassFlowRate  1.30808e-04 kg/s
+    MassFraction  CH4 0.056460
+                  CO2 0.154879
+                  N2  0.788661;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions sPFROdeOpts;
+    @surfPFRDaeOptions sPFRDaeOpts;
+}
+
+@Dictionary sPFROdeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}
+
+@Dictionary sPFRDaeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}

@@ -1,0 +1,5 @@
+peak_number,temperature_at_max_C,quantity_adsorbed_mmol_g,cumulative_mmol_g
+1,499.5,0.003241,0.003241
+2,499.9,0.0005831,0.003824
+3,500.0,7.656e-05,0.0039
+4,500.0,0.0,0.0039

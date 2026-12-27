@@ -1,0 +1,130 @@
+// Yu et al. (2025) hand-built bubble-emulsion network at u0 = 0.2 m/s (M2, with exchange)
+// 800 C, 1 atm, CH4:CO2:N2 = 1:1:8, bed 0.0508 m x 0.20 m, 486 g Ni/FCC
+// measured u_mf = 0.1 m/s -> Q_b/Q_total = 0.5 (50/50 bubble/emulsion split)
+// Staged emulsion-return exchange (75/25) into three bubble PFRs, mirroring the
+// 0.1 m/s be_* hand-built network. 90% of the area in the emulsion cPSR, 10%
+// split across the three bubble PFRs. tau_e=1.0 s; tau_b=0.21 s/compartment
+// (0.63 s total, matching the generated 5-compartment bubble path); tau_fb=0.5 s.
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+}
+
+@Stream 1 {
+    Phase         Gas
+    Temperature   1073 K
+    MassFlowRate  1.30808e-04 kg/s
+    MassFraction  CH4 0.056460
+                  CO2 0.154879
+                  N2  0.788661;
+}
+
+@Splitter S1 {
+    Outlet_stream  2,0.50
+                   3,0.50;
+    Inlet_stream   1
+}
+
+@Mixer M1 {
+    Energy         Isothermal
+    Temperature    1073 K
+    Inlet_stream   3;
+    Outlet_stream  50
+}
+
+@Reactor R1 {
+    Type           PSR
+    Phase          Catalytic
+    Catalytic_area 66.659760000000006
+    Energy         Isothermal
+    Temperature    1073 K
+    ResidenceTime  1.0 s
+    Inlet_stream   50
+    Outlet_stream  51
+}
+
+@Splitter S2 {
+    Outlet_stream  7,0.75
+                   10,0.08333333
+                   11,0.08333333
+                   12,0.08333333;
+    Inlet_stream   51
+}
+
+@Mixer M2 {
+    Energy         Isothermal
+    Temperature    1073 K
+    Inlet_stream   2,10;
+    Outlet_stream  30
+}
+
+@Reactor R2 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area 2.4688739190147788
+    Energy         Isothermal
+    Temperature    1073 K
+    ResidenceTime  0.21 s
+    Inlet_stream   30
+    Outlet_stream  40
+}
+
+@Mixer M3 {
+    Energy         Isothermal
+    Temperature    1073 K
+    Inlet_stream   40,11;
+    Outlet_stream  31
+}
+
+@Reactor R3 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area 2.4688739190147788
+    Energy         Isothermal
+    Temperature    1073 K
+    ResidenceTime  0.21 s
+    Inlet_stream   31
+    Outlet_stream  41
+}
+
+@Mixer M4 {
+    Energy         Isothermal
+    Temperature    1073 K
+    Inlet_stream   41,12;
+    Outlet_stream  32
+}
+
+@Reactor R4 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area 2.4688739190147788
+    Energy         Isothermal
+    Temperature    1073 K
+    ResidenceTime  0.21 s
+    Inlet_stream   32
+    Outlet_stream  42
+}
+
+@Mixer M5 {
+    Energy         Isothermal
+    Temperature    1073 K
+    Inlet_stream   7,42;
+    Outlet_stream  60
+}
+
+@Reactor R5 {
+    Type           PFR
+    Phase          Gas
+    Energy         Isothermal
+    Temperature    1073 K
+    ResidenceTime  0.5 s
+    Inlet_stream   60
+    Outlet_stream  61
+}

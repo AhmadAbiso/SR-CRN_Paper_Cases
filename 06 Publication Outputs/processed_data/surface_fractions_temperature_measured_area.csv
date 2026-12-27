@@ -1,0 +1,220 @@
+T_C,mechanism,label,species,Z,case_folder
+800,Delgado FBR-fitted,Delgado (FBR-fitted),NI(s),5.894532e-01,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),H2O(s),3.223431e-05,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),H(s),9.219369e-02,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),COOH(s),7.762550e-10,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),OH(s),3.859474e-06,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),CO(s),3.174715e-01,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),C(s),2.399562e-06,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),CH3(s),4.844565e-11,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),CH2(s),2.166945e-11,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),CH(s),6.413139e-13,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),CH4(s),2.501334e-10,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),O(s),8.404706e-04,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),CO2(s),2.683005e-06,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Delgado FBR-fitted,Delgado (FBR-fitted),HCO(s),1.084132e-11,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),NI(s),6.020150e-05,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),CO2(s),6.212714e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),CH4(s),1.310417e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),CO(s),2.255980e-28,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),H(s),2.883530e-08,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),H2O(s),9.214578e-38,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),CH3(s),1.038565e-14,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),CH2(s),1.000528e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),CH(s),1.391587e-11,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),C(s),9.999398e-01,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),O(s),1.270809e-16,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),OH(s),5.084593e-19,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Dehimi concentration bar,Dehimi (bar),HCO(s),2.832026e-11,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,NI(s),5.010461e-01,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,H(s),1.347182e-01,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,O(s),6.897370e-05,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,OH(s),5.106403e-07,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,H2O(s),4.454009e-06,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,C(s),3.373299e-05,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,CH(s),1.340411e-11,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,CH2(s),3.078015e-11,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,CH3(s),4.497905e-11,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,CH4(s),2.673172e-11,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,CO(s),3.641276e-01,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,CO2(s),3.849377e-07,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Janardhanan,Janardhanan,HCO(s),2.798409e-11,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+800,Appari,Appari,NI(s),5.000547e-01,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,H(s),1.356950e-01,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,O(s),6.725520e-05,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,OH(s),5.014021e-07,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,H2O(s),4.448101e-06,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,C(s),3.540657e-05,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,CH(s),1.415864e-11,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,CH2(s),3.242800e-11,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,CH3(s),4.700730e-11,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,CH4(s),2.796475e-11,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,CO(s),3.641423e-01,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,CO2(s),3.806916e-07,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,HCO(s),2.743108e-11,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,H2S(s),0.000000e+00,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,SO2(s),0.000000e+00,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,SH(s),0.000000e+00,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,S(s),0.000000e+00,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Appari,Appari,SO(s),0.000000e+00,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+800,Choi,Choi,NI(s),2.426992e-03,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,H2O(s),5.225255e-09,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,H(s),7.396241e-06,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,COOH(s),1.644523e-13,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,OH(s),4.574592e-08,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,CO(s),1.273725e-04,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,C(s),2.904614e-11,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,CH3(s),1.446052e-12,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,CH2(s),1.036186e-12,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,CH(s),2.488021e-14,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,CH4(s),1.896712e-12,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,O(s),5.105448e-04,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,CO2(s),3.639926e-08,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,HCO(s),1.431935e-17,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+800,Choi,Choi,C-C(s),9.969276e-01,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),NI(s),7.951824e-01,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),H2O(s),3.443715e-05,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),H(s),1.486346e-02,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),COOH(s),3.798178e-11,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),OH(s),9.860834e-06,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),CO(s),7.667269e-02,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),C(s),2.388996e-08,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),CH3(s),2.024703e-09,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),CH2(s),1.118866e-09,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),CH(s),4.438393e-12,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),CH4(s),1.814339e-09,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),O(s),1.132262e-01,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),CO2(s),1.089351e-05,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Delgado FBR-fitted,Delgado (FBR-fitted),HCO(s),3.690213e-15,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+600,Dehimi concentration bar,Dehimi (bar),NI(s),9.736928e-05,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),CO2(s),4.331760e-12,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),CH4(s),5.696257e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),CO(s),1.925969e-28,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),H(s),6.298707e-08,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),H2O(s),9.621240e-35,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),CH3(s),1.227478e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),CH2(s),8.822042e-14,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),CH(s),3.584932e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),C(s),9.999026e-01,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),O(s),1.541916e-15,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),OH(s),2.430954e-16,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Dehimi concentration bar,Dehimi (bar),HCO(s),1.840215e-09,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,NI(s),2.991583e-01,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,H(s),1.717318e-01,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,O(s),2.279589e-04,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,OH(s),7.370106e-07,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,H2O(s),4.842553e-05,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,C(s),2.153552e-04,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,CH(s),4.921761e-12,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,CH2(s),4.916251e-11,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,CH3(s),4.845871e-10,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,CH4(s),3.192266e-10,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,CO(s),5.286123e-01,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,CO2(s),5.147981e-06,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Janardhanan,Janardhanan,HCO(s),1.772394e-11,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR
+600,Appari,Appari,NI(s),2.978686e-01,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,H(s),1.728209e-01,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,O(s),2.237121e-04,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,OH(s),7.301386e-07,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,H2O(s),4.885056e-05,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,C(s),2.253330e-04,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,CH(s),5.194813e-12,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,CH2(s),5.189480e-11,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,CH3(s),5.086336e-10,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,CH4(s),3.354960e-10,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,CO(s),5.288067e-01,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,CO2(s),5.149009e-06,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,HCO(s),1.742626e-11,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,H2S(s),2.283539e-24,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,SO2(s),1.353197e-35,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,SH(s),2.449884e-25,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,S(s),0.000000e+00,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Appari,Appari,SO(s),0.000000e+00,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR
+600,Choi,Choi,NI(s),3.568127e-03,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,H2O(s),2.273640e-08,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,H(s),3.141978e-05,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,COOH(s),2.246995e-13,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,OH(s),1.869272e-08,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,CO(s),2.010361e-03,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,C(s),2.664232e-10,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,CH3(s),7.727303e-12,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,CH2(s),4.711574e-12,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,CH(s),1.871768e-14,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,CH4(s),8.124514e-12,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,O(s),4.549982e-04,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,CO2(s),1.169972e-07,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,HCO(s),2.726069e-17,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+600,Choi,Choi,C-C(s),9.939349e-01,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),NI(s),7.187444e-01,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),H2O(s),6.755809e-05,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),H(s),4.715364e-02,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),COOH(s),4.867088e-10,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),OH(s),1.086302e-05,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),CO(s),2.211600e-01,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),C(s),1.306147e-07,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),CH3(s),3.084510e-10,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),CH2(s),1.510517e-10,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),CH(s),1.604241e-12,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),CH4(s),8.787057e-10,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),O(s),1.285359e-02,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),CO2(s),9.840368e-06,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Delgado FBR-fitted,Delgado (FBR-fitted),HCO(s),5.042364e-13,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR
+700,Dehimi concentration bar,Dehimi (bar),NI(s),7.230417e-05,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),CO2(s),1.437185e-12,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),CH4(s),2.452361e-13,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),CO(s),1.954994e-28,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),H(s),3.964152e-08,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),H2O(s),1.665440e-36,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),CH3(s),3.043049e-14,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),CH2(s),4.816198e-14,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),CH(s),2.686492e-12,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),C(s),9.999277e-01,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),O(s),3.646895e-16,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),OH(s),6.681899e-18,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Dehimi concentration bar,Dehimi (bar),HCO(s),1.568501e-10,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,NI(s),3.900118e-01,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,H(s),1.576448e-01,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,O(s),1.261865e-04,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,OH(s),6.891395e-07,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,H2O(s),1.590901e-05,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,C(s),8.039633e-05,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,CH(s),9.440911e-12,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,CH2(s),4.242478e-11,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,CH3(s),1.559550e-10,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,CH4(s),9.315143e-11,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,CO(s),4.521187e-01,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,CO2(s),1.454096e-06,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Janardhanan,Janardhanan,HCO(s),2.668778e-11,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR
+700,Appari,Appari,NI(s),3.887887e-01,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,H(s),1.587750e-01,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,O(s),1.234914e-04,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,OH(s),6.801872e-07,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,H2O(s),1.598583e-05,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,C(s),8.426642e-05,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,CH(s),9.973239e-12,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,CH2(s),4.478249e-11,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,CH3(s),1.635430e-10,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,CH4(s),9.772375e-11,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,CO(s),4.522104e-01,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,CO2(s),1.446435e-06,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,HCO(s),2.620558e-11,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,H2S(s),1.398331e-34,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,SO2(s),0.000000e+00,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,SH(s),8.213829e-35,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,S(s),0.000000e+00,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Appari,Appari,SO(s),0.000000e+00,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR
+700,Choi,Choi,NI(s),7.179368e-03,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,H2O(s),7.639635e-08,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,H(s),8.635332e-05,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,COOH(s),1.285495e-12,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,OH(s),7.138102e-08,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,CO(s),3.331398e-03,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,C(s),2.300612e-10,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,CH3(s),3.994266e-12,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,CH2(s),2.590891e-12,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,CH(s),2.772792e-14,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,CH4(s),9.021545e-12,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,O(s),4.600146e-04,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,CO2(s),1.503425e-07,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,HCO(s),3.624334e-16,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR
+700,Choi,Choi,C-C(s),9.889426e-01,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR

@@ -1,0 +1,18 @@
+! Delgado_2015_Ni_52rxn - matched NetSMOKE sPSR reference (CKReactorGenericPSR)
+! Isothermal, 973 K, 1 atm, tau=0.5 s, catalytic area 8.48 cm2 (8.48e-4 m2)
+
+TGIV   ! Fix Gas Temperature
+PRES 1.0
+TEMP 973
+FLRT 0.076299
+TAU 0.5
+AREA 8.48
+REAC CO2 0.020003
+REAC N2 0.960039
+REAC CH4 0.019958
+SURF NI(s) 1.0
+ATOL 1.0E-10
+RTOL 1.0E-6
+GFAC 1.0
+SFAC 1.0
+END

@@ -1,0 +1,54 @@
+// Exact u0=umf incipient-fluidization limit: no bubble/splash/wake transport.
+// All feed and catalytic area are retained in the emulsion path.
+@GeneralOptions {
+    SystemPressure 101325 Pa
+    TearStream automatic
+}
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics chemistry/thermo.ckt;
+    @Transport chemistry/transport.tra;
+    @Kinetics chemistry/homogeneous.kin;
+    @Surface chemistry/surface.kin;
+    @Output kinetics;
+}
+
+@SolverOptions {
+    @SolutionSequence SEQSUB+;
+    @surfPSROdeOptions IncipientSurfaceODE;
+}
+
+@Dictionary IncipientSurfaceODE {
+    @RelativeTolerance 1.e-6;
+    @AbsoluteTolerance 1.e-12;
+}
+
+@Reactor R1 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 973 K
+    ResidenceTime 1 s
+    Catalytic_area 74.066400000000002
+    Inlet_stream 1
+    Outlet_stream 51
+}
+
+@Reactor R2 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 973 K
+    ResidenceTime 1.0000000000000002 s
+    Inlet_stream 51
+    Outlet_stream 72
+}
+
+@Stream 1 {
+    Phase Gas
+    Temperature 973 K
+    MassFlowRate 6.5403999999999999e-05 kg/s
+    MassFraction CH4 0.056460000000000003
+                 CO2 0.15487899999999999
+                 N2 0.78866099999999995;
+}

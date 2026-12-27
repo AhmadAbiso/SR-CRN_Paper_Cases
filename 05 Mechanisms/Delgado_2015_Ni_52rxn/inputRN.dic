@@ -1,0 +1,56 @@
+// NetSMOKE 2.0 - Delgado_2015_Ni_52rxn
+// T=973K P=1atm L=2.7cm D=1.0cm mdot=0.076299g/s (sum MF=1.000000)
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type          PFR
+    Phase         Catalytic
+    Catalytic_area   0.000848
+    Energy        Isothermal
+    Temperature   973 K
+    Length        2.7 cm
+    Diameter      1.0 cm
+    Inlet_stream  1
+    Outlet_stream 2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions    sPFROptions;
+    @surfPFRDaeOptions    surfPFRDaeOptions;
+}
+
+@Dictionary sPFROptions {
+    @RelativeTolerance 1.0e-6;
+    @AbsoluteTolerance 1.0e-10;
+    @MaximumNumberOfSteps 1000000;
+}
+
+@Dictionary surfPFRDaeOptions {
+    @RelativeTolerance 1.0e-4;
+    @AbsoluteTolerance 1.0e-8;
+    @MaximumNumberOfSteps 10000000;
+    @FullPivoting       true;
+}
+

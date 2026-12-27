@@ -1,0 +1,471 @@
+// AxialCells: local reacting emulsion and bubble exchange; no axial dispersion
+@GeneralOptions {
+    SystemPressure 101325 Pa
+    TearStream 1000,1010,1020,1030,1040
+}
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics chemistry/thermo.ckt;
+    @Transport chemistry/transport.tra;
+    @Kinetics chemistry/homogeneous.kin;
+    @Surface chemistry/surface.kin;
+    @Output kinetics;
+}
+
+@SolverOptions {
+    @SolutionSequence SEQSUB+ OSppNLS;
+}
+
+@Splitter S1 {
+    Inlet_stream 1
+    Outlet_stream 2,0.5
+                  3,0.5;
+}
+
+@Mixer M1 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 3,1004;
+    Outlet_stream 1000
+}
+
+@Splitter S2 {
+    Inlet_stream 1001
+    Outlet_stream 1002,0.33333333333333337
+                  1003,0.66666666666666663;
+}
+
+@Exchanger E1 {
+    Inlet_stream 2,1003;
+    Outlet_stream 1005,1004;
+    Kbe 21.748212698364014
+    TransferVolume 2.8677660839409921e-05 m3
+    EmulsionReference Inlet
+}
+
+@Reactor R1 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1000
+    Outlet_stream 1001
+}
+
+@Reactor R6 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.16603629384682664 s
+    Inlet_stream 1005
+    Outlet_stream 1006
+}
+
+@Mixer M2 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 1002,1014;
+    Outlet_stream 1010
+}
+
+@Splitter S3 {
+    Inlet_stream 1011
+    Outlet_stream 1012,0.33333333333333337
+                  1013,0.66666666666666663;
+}
+
+@Exchanger E2 {
+    Inlet_stream 1006,1013;
+    Outlet_stream 1015,1014;
+    Kbe 9.1174687840812716
+    TransferVolume 2.8677660839409921e-05 m3
+    EmulsionReference Inlet
+}
+
+@Reactor R2 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1010
+    Outlet_stream 1011
+}
+
+@Reactor R7 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.12924322686882794 s
+    Inlet_stream 1015
+    Outlet_stream 1016
+}
+
+@Mixer M3 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 1012,1024;
+    Outlet_stream 1020
+}
+
+@Splitter S4 {
+    Inlet_stream 1021
+    Outlet_stream 1022,0.33333333333333337
+                  1023,0.66666666666666663;
+}
+
+@Exchanger E3 {
+    Inlet_stream 1016,1023;
+    Outlet_stream 1025,1024;
+    Kbe 5.7681521491461742
+    TransferVolume 2.8677660839409921e-05 m3
+    EmulsionReference Inlet
+}
+
+@Reactor R3 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1020
+    Outlet_stream 1021
+}
+
+@Reactor R8 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.11217827820450146 s
+    Inlet_stream 1025
+    Outlet_stream 1026
+}
+
+@Mixer M4 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 1022,1034;
+    Outlet_stream 1030
+}
+
+@Splitter S5 {
+    Inlet_stream 1031
+    Outlet_stream 1032,0.33333333333333337
+                  1033,0.66666666666666663;
+}
+
+@Exchanger E4 {
+    Inlet_stream 1026,1033;
+    Outlet_stream 1035,1034;
+    Kbe 5.5444711338386838
+    TransferVolume 2.8677660839409921e-05 m3
+    EmulsionReference Inlet
+}
+
+@Reactor R4 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1030
+    Outlet_stream 1031
+}
+
+@Reactor R9 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.11078248126277636 s
+    Inlet_stream 1035
+    Outlet_stream 1036
+}
+
+@Mixer M5 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 1032,1044;
+    Outlet_stream 1040
+}
+
+@Splitter S6 {
+    Inlet_stream 1041
+    Outlet_stream 1042,0.33333333333333337
+                  1043,0.66666666666666663;
+}
+
+@Exchanger E5 {
+    Inlet_stream 1036,1043;
+    Outlet_stream 1045,1044;
+    Kbe 5.5444711338386838
+    TransferVolume 2.8677660839409921e-05 m3
+    EmulsionReference Inlet
+}
+
+@Reactor R5 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1040
+    Outlet_stream 1041
+}
+
+@Reactor R10 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.11078248126277636 s
+    Inlet_stream 1045
+    Outlet_stream 1046
+}
+
+@Mixer M6 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 1042,1046;
+    Outlet_stream 70
+}
+
+@Reactor R11 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.10000000000000003 s
+    Catalytic_area 3.7033200000000002
+    Inlet_stream 70
+    Outlet_stream 71
+}
+
+@Reactor R12 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.50000000000000011 s
+    Inlet_stream 71
+    Outlet_stream 72
+}
+
+@Stream 1 {
+    Phase Gas
+    Temperature 1073 K
+    MassFlowRate 0.000130808 kg/s
+    MassFraction CH4 0.056460000000000003
+                 CO2 0.15487899999999999
+                 N2 0.78866099999999995;
+}
+
+@Stream 2 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 3 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 70 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 72 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1000 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1001 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1003 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1004 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1005 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1002 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1006 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1010 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1011 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1013 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1014 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1015 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1012 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1016 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1020 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1021 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1023 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1024 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1025 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1022 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1026 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1030 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1031 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1033 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1034 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1035 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1032 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1036 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1040 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1041 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1043 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1044 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1045 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1042 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1046 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 71 {
+    Phase Gas
+    Temperature 1073 K
+}
+

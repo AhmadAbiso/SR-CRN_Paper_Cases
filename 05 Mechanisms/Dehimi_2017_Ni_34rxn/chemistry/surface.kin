@@ -1,0 +1,97 @@
+!---------------------------------------------------------------------!
+!***********************************************************************
+!****  Converted from NetSMOKE .nsmk file
+!---------------------------------------------------------------------!
+!***********************************************************************
+!****                                                                  *
+!****     DRM SURFACE MECHANISM ON Ni/Al2O3 (Dehimi et al. 2017)       *
+!****                                                                  *
+!****     Reference:                                                   *
+!****     L. Dehimi, Y. Benguerba, M. Virginie, H. Hijazi.             *
+!****     Int. J. Hydrogen Energy 42 (2017) 18930-18940.               *
+!****                                                                  *
+!****     Kinetic data:                                                *
+!***********************************************************************
+!****  k = A * T**b * exp(-Ea/RT)    A(cm,mol,s)  b   Ea(J/mol)
+!****  Surface site density: 2.66E-09 mol/cm**2
+!***********************************************************************
+
+MATERIAL CATALYST
+
+SITE/NI_surface/    SDEN/2.66E-9/
+   NI(s)
+   CO2(s)
+   CH4(s)
+   CO(s)
+   H(s)
+   H2O(s)
+   CH3(s)
+   CH2(s)
+   CH(s)
+   C(s)
+   O(s)
+   OH(s)
+   HCO(s)
+END
+
+REACTIONS      JOULES/MOLE
+
+ ! CO2 adsorption: Dehimi pressure law mapped to STICK, P in bar
+ CO2 + NI(s) => CO2(s)   6.977630758E-07  0.500   0.0
+	STICK
+ ! CO2 desorption
+ CO2(s) => NI(s) + CO2   1.0000E+13  0.000   56900.0
+ ! CH4 adsorption: Dehimi pressure law mapped to STICK, P in bar
+ CH4 + NI(s) => CH4(s)   6.988863914E-07  0.500   0.0
+	STICK
+ ! CH4 desorption
+ CH4(s) => NI(s) + CH4   1.0000E+13  0.000   38500.0
+ ! CO adsorption: Dehimi pressure law mapped to STICK, P in bar
+ CO + NI(s) => CO(s)   6.982416114E-07  0.500   0.0
+	STICK
+ ! CO desorption
+ CO(s) => NI(s) + CO   1.0000E+13  0.000   42300.0
+ ! H2 adsorption: Dehimi pressure law mapped to STICK, P in bar
+ H2 + NI(s) + NI(s) => H(s) + H(s)   1.614219569E-12  0.500   0.0
+	STICK
+ ! H2 desorption
+ H(s) + H(s) => NI(s) + NI(s) + H2   1.0400E+10  0.000   45900.0
+ ! H2O adsorption: Dehimi pressure law mapped to STICK, P in bar
+ H2O + NI(s) => H2O(s)   6.967435159E-07  0.500   0.0
+	STICK
+ ! H2O desorption
+ H2O(s) => NI(s) + H2O   1.0000E+13  0.000   54600.0
+ ! CO2 dissociation
+ CO2(s) + NI(s) => CO(s) + O(s)   1.0400E+15  0.000   145200.0
+ CO(s) + O(s) => CO2(s) + NI(s)   1.0400E+13  0.000   125800.0
+ ! CH4 dehydrogenation chain
+ CH4(s) + NI(s) => CH3(s) + H(s)   2.9800E+12  0.000   61000.0
+ CH3(s) + H(s) => CH4(s) + NI(s)   2.9800E+12  0.000   51000.0
+ CH3(s) + NI(s) => CH2(s) + H(s)   2.9800E+15  0.000   100000.0
+ CH2(s) + H(s) => CH3(s) + NI(s)   2.9800E+12  0.000   49800.0
+ CH2(s) + NI(s) => CH(s) + H(s)   2.9800E+15  0.000   97100.0
+ CH(s) + H(s) => CH2(s) + NI(s)   2.9800E+15  0.000   73600.0
+ CH(s) + NI(s) => C(s) + H(s)   2.9800E+12  0.000   18800.0
+ C(s) + H(s) => CH(s) + NI(s)   2.9800E+12  0.000   173600.0
+ ! C oxidation
+ C(s) + O(s) => CO(s) + NI(s)   4.1900E+14  0.000   148000.0
+ CO(s) + NI(s) => C(s) + O(s)   1.0800E+13  -3.000   116000.0
+ ! OH chemistry
+ O(s) + H(s) => OH(s) + NI(s)   1.0400E+13  0.000   45500.0
+ OH(s) + NI(s) => O(s) + H(s)   3.1700E+08  0.000   51300.0
+ OH(s) + H(s) => H2O(s) + NI(s)   1.0400E+10  0.000   49300.0
+ H2O(s) + NI(s) => OH(s) + H(s)   1.9300E+06  0.000   20700.0
+ ! C hydroxylation
+ C(s) + OH(s) => CH(s) + O(s)   2.9800E+12  0.000   139700.0
+ CH(s) + O(s) => C(s) + OH(s)   2.9800E+12  0.000   48100.0
+ ! HCO formation
+ CO(s) + H(s) => HCO(s) + NI(s)   1.0400E+13  0.000   69300.0
+ HCO(s) + NI(s) => CO(s) + H(s)   9.3200E+05  0.000   104300.0
+ ! Carbon gasification
+ C(s) + H2O(s) => CH(s) + OH(s)   1.8400E+10  0.090   65200.0
+ CH(s) + OH(s) => C(s) + H2O(s)   4.7600E+13  -0.090   122470.0
+ ! HCO decomposition
+ HCO(s) + NI(s) => C(s) + OH(s)   4.0300E+06  0.000   61700.0
+ C(s) + OH(s) => HCO(s) + NI(s)   1.0400E+13  0.000   121000.0
+
+END

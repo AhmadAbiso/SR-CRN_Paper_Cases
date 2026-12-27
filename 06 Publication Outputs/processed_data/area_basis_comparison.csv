@@ -1,0 +1,7 @@
+basis,area_m2,ratio_to_406,ratio_to_11_34,ratio_to_fitted_delgado,fraction_of_BET,note
+chemisorption reported (factor 1),74.0664,0.18222745394736842,6.531428571428572,42.97088245522829,0.0010026315789473685,"instrument result, stoichiometry factor 1.0 substituted"
+chemisorption factor-2 sensitivity,148.1328,0.36445490789473683,13.062857142857144,85.94176491045658,0.002005263157894737,if two surface Ni sites per adsorbed H2
+historical geometric 3.04 wt% 24.5 nm,406.450281752782,1.0,35.84217652140935,235.80904811214285,0.00550208850109354,previous independent area; upper-bound sphere calculation
+historical geometric 4.01 wt% 24.5 nm,536.1400098120578,1.3190789473684208,47.27866047725377,311.0507509637147,0.007257689108350359,alternative Table 1 loading interpretation; not a measurement
+historical calibrated 11.34,11.34,0.027900091374269003,1.0,6.579093989208181,0.00015350877192982457,old manuscript calibrated effective area
+reconciled fitted Delgado 1.7236,1.7236415863037111,0.004240719378691668,0.15199661254882815,1.0,2.3332813329863968e-05,2026-10-26 reassessment fit; Appari/Janardhanan fits are 1.6940/1.7061 m2

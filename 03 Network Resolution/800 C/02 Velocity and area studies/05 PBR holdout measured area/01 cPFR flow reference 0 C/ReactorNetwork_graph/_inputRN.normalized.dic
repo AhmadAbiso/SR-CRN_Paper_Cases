@@ -1,0 +1,36 @@
+
+
+
+
+
+
+@GeneralOptions  
+    SystemPressure 1 atm
+    TearStream automatic
+    StreamsToMonitor 1 2
+
+//
+@Reactor R1  
+    Type PFR
+    Phase Catalytic
+    Cross_section_over_2p 5.3007750060570192e-06
+    Energy Isothermal
+    Temperature 1073.1500000000001 K
+    Length 0.20000000000000001 m
+    Diameter 0.0060000000000000001 m
+    Inlet_stream 1
+    Outlet_stream 2
+
+//
+@Stream 1  
+    Phase Gas
+    MassFlowRate 1.0564989215961089e-06 kg/s
+    Temperature 1073.1500000000001 K
+    MassFraction CH4 0.056456834258244812
+                  CO2 0.15487183162162391
+                  N2 0.78867133412013135;
+
+//
+
+
+

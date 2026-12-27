@@ -1,0 +1,63 @@
+// NetSMOKE 2.0 - Hecht_2005_Ni_42rxn (original DETCHEM reactions)
+// T=1073K P=1atm L=1.0cm D=1.0cm mdot=0.024978g/s
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type          PFR
+    Phase         Catalytic
+    Catalytic_area   0.000314
+    Energy        Isothermal
+    Temperature   1073 K
+    Length        1.0 cm
+    Diameter      1.0 cm
+    Inlet_stream  1
+    Outlet_stream 2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.024978 g/s
+    Temperature   1073 K
+    MassFraction  CH4  0.029412
+                  CO2  0.080882
+                  H2O  0.066176
+                  N2  0.823530;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions    sPFROptions;
+    @surfPFRDaeOptions    surfPFRDaeOptions;
+}
+
+@Dictionary sPFROptions {
+    @RelativeTolerance 1.0e-4;
+    @AbsoluteTolerance 1.0e-8;
+    @MaximumNumberOfSteps 50000000;
+    @InitialStep       1.e-12;
+    @MinimumStep       1.e-16;
+    @MaximumOrder      3;
+}
+
+@Dictionary surfPFRDaeOptions {
+    @DaeSolver          OpenSMOKE;
+    @RelativeTolerance 1.0e-4;
+    @AbsoluteTolerance 1.0e-8;
+    @MaximumNumberOfSteps 50000000;
+    @InitialStep       1.e-12;
+    @MinimumStep       1.e-16;
+    @MaximumOrder      3;
+    @FullPivoting       true;
+}

@@ -1,0 +1,39 @@
+// s03_zero_area — §3.1.4 Limiting behavior: zero catalytic area
+// Same as s01 but with Catalytic_area = 0
+// Should recover gas-only PSR behavior (no heterogeneous reaction)
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type           PSR
+    Phase          Gas
+    Energy         Isothermal
+    Temperature    973 K
+    ResidenceTime  0.5 s
+    Inlet_stream   1
+    Outlet_stream  2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+}

@@ -1,0 +1,140 @@
+! Reconciled candidate. Provenance/status: ../../CANDIDATE.json
+MATERIAL CATALYST
+SITE/NI_surface/ SDEN/2.6599999999999999e-09/
+  NI(s)
+  H2O(s)
+  H(s)
+  COOH(s)
+  OH(s)
+  CO(s)
+  C(s)
+  CH3(s)
+  CH2(s)
+  CH(s)
+  CH4(s)
+  O(s)
+  CO2(s)
+  HCO(s)
+  C-C(s)
+END
+REACTIONS JOULES/MOLE MWOFF
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:205
+H2 + 2 NI(s) => 2 H(s)  0.029999999999999999 0 5000
+  STICK
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:206
+2 H(s) => H2 + 2 NI(s)  2.54e+20 0 95209
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:207
+2 NI(s) + O2 => 2 O(s)  0.0436 -0.20599999999999999 1511
+  STICK
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:208
+2 O(s) => 2 NI(s) + O2  1.19e+21 0.82299999999999995 468907
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:209
+CH4 + NI(s) => CH4(s)  0.0080000000000000002 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:210
+CH4(s) => CH4 + NI(s)  8710000000000000 0 37550
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:211
+H2O + NI(s) => H2O(s)  0.10000000000000001 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:212
+H2O(s) => H2O + NI(s)  3730000000000 0 60791
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:213
+CO2 + NI(s) => CO2(s)  6.9999999999999999e-06 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:214
+CO2(s) => CO2 + NI(s)  64400000 0 25979
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:215
+CO + NI(s) => CO(s)  0.5 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:216
+CO(s) => CO + NI(s)  357000000000 0 111271
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:217
+H(s) + O(s) => NI(s) + OH(s)  3.9499999999999999e+23 -0.188 104346
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:218
+NI(s) + OH(s) => H(s) + O(s)  2.25e+20 0.188 29644
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:219
+H(s) + OH(s) => H2O(s) + NI(s)  1.85e+20 0.085999999999999993 41517
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:220
+H2O(s) + NI(s) => H(s) + OH(s)  3.67e+21 -0.085999999999999993 92943
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:221
+2 OH(s) => H2O(s) + O(s)  2.35e+20 0.27400000000000002 92366
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:222
+H2O(s) + O(s) => 2 OH(s)  8.1500000000000001e+24 -0.27400000000000002 218494
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:223
+C(s) + O(s) => CO(s) + NI(s)  3.3999999999999999e+23 0 148001
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:224
+CO(s) + NI(s) => C(s) + O(s)  17600000000000 0 116239
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:225
+CO(s) + O(s) => CO2(s) + NI(s)  2e+19 0 123601
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:226
+CO2(s) + NI(s) => CO(s) + O(s)  4.6499999999999999e+23 -1 89319
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:227
+HCO(s) + NI(s) => CO(s) + H(s)  3.71e+21 0 3
+  COV / CO(s) 0 0 50000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:228
+CO(s) + H(s) => HCO(s) + NI(s)  4.01e+20 -1 132227
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:229
+HCO(s) + NI(s) => CH(s) + O(s)  380000000000000 0 81911
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:230
+CH(s) + O(s) => HCO(s) + NI(s)  4.6e+20 0 109969
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:231
+CH4(s) + NI(s) => CH3(s) + H(s)  1.55e+21 0.086999999999999994 55825
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:232
+CH3(s) + H(s) => CH4(s) + NI(s)  1.44e+22 -0.086999999999999994 63455
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:233
+CH3(s) + NI(s) => CH2(s) + H(s)  1.5500000000000001e+24 0.086999999999999994 98125
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:234
+CH2(s) + H(s) => CH3(s) + NI(s)  3.0900000000000001e+23 -0.086999999999999994 57205
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:235
+CH2(s) + NI(s) => CH(s) + H(s)  1.5500000000000001e+24 0.086999999999999994 95225
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:236
+CH(s) + H(s) => CH2(s) + NI(s)  9.770000000000001e+24 -0.086999999999999994 81055
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:237
+CH(s) + NI(s) => C(s) + H(s)  9.89e+20 0.5 21991
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:238
+C(s) + H(s) => CH(s) + NI(s)  1.71e+24 -0.5 157919
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:239
+CH4(s) + O(s) => CH3(s) + OH(s)  5.6199999999999997e+24 -0.10100000000000001 87872
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:240
+CH3(s) + OH(s) => CH4(s) + O(s)  2.9900000000000001e+22 0.10100000000000001 25798
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:241
+CH3(s) + O(s) => CH2(s) + OH(s)  1.22e+25 -0.10100000000000001 130672
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:242
+CH2(s) + OH(s) => CH3(s) + O(s)  1.39e+21 0.10100000000000001 19048
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:243
+CH2(s) + O(s) => CH(s) + OH(s)  1.22e+25 -0.10100000000000001 131372
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:244
+CH(s) + OH(s) => CH2(s) + O(s)  4.4099999999999999e+22 0.10100000000000001 42498
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:245
+CH(s) + O(s) => C(s) + OH(s)  2.47e+21 0.312 57742
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:246
+C(s) + OH(s) => CH(s) + O(s)  2.43e+21 -0.312 118968
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:247
+2 CO(s) => C(s) + CO2(s)  162000000000000 0.5 241761
+  COV / CO(s) 0 0 -100000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:248
+C(s) + CO2(s) => 2 CO(s)  7.2900000000000004e+28 -0.5 239239
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:249
+COOH(s) + NI(s) => CO2(s) + H(s)  3.74e+20 0.47499999999999998 33656
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:250
+CO2(s) + H(s) => COOH(s) + NI(s)  6.2500000000000003e+24 -0.47499999999999998 117344
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:251
+COOH(s) + NI(s) => CO(s) + OH(s)  1.4600000000000001e+24 -0.21299999999999999 54366
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:252
+CO(s) + OH(s) => COOH(s) + NI(s)  6e+20 0.21299999999999999 97634
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:253
+C(s) + OH(s) => CO(s) + H(s)  3.8899999999999998e+25 0.188 62555
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:254
+CO(s) + H(s) => C(s) + OH(s)  3.52e+18 -0.188 105495
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:255
+COOH(s) + H(s) => HCO(s) + OH(s)  6e+22 -1.163 104878
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:256
+HCO(s) + OH(s) => COOH(s) + H(s)  2.28e+20 0.26300000000000001 15922
+! Source validation\paper4\05_mechanisms\choi_coking\paper.md:257
+2 C(s) + C-C(s) => 2 C-C(s) + NI(s)  4.36e+30 0 136770
+END

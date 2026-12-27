@@ -1,0 +1,68 @@
+// NetSMOKE 2.0 - Goldsmith_2017_RMGCAT_Ni_65rxn
+// T=1000K P=1atm surface PFR, L=2.7cm D=1.0cm (geometry as in Delgado PFR)
+// Catalytic_area = pi*D*L = 8.48e-4 m2
+//
+// Mechanism data repaired 2026-08-20 (see fix_goldsmith_kinetics.py):
+//  1. surface.kin REACTIONS header KJOULES/MOLE -> JOULES/MOLE (E values are
+//     J/mol; the wrong keyword made the preprocessor store E/R x1000, so every
+//     Ea>0 reaction rate underflowed to zero -> frozen surface -> 0 conversion).
+//  2. Adsorption pre-exponentials recomputed from the documented STICK gamma
+//     with OpenSMOKE's exact relation A = gamma*sqrt(RT/2piM)/Gamma^n at 1000K.
+//  3. Six C2/C3 surface species (CH3C, CH3CH, CH3CH2, CH3CH2CH2, CH3CHCH3,
+//     CH3CO) filled from RMG-database SurfaceThermoPt111 (Pt(111) DFT values,
+//     Blondal/Jelic 2019; Kreitz 2022) - Ni(111) C2/C3 data do not exist there.
+// PSR batch variant: inputRN.psr.dic (long-time PSR steady state is
+// ethylidyne-poisoned, an intrinsic property of the auto-generated C2 topology).
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type          PFR
+    Phase         Catalytic
+    Catalytic_area   0.000848
+    Energy        Isothermal
+    Temperature   1000 K
+    Length        2.7 cm
+    Diameter      1.0 cm
+    Inlet_stream  1
+    Outlet_stream 2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.026801 g/s
+    Temperature   1000 K
+    MassFraction  CH4  0.056338
+                  CO2  0.154930
+                  N2  0.788732;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions    sPFROptions;
+    @surfPFRDaeOptions    surfPFRDaeOptions;
+}
+
+@Dictionary sPFROptions {
+    @RelativeTolerance 1.0e-6;
+    @AbsoluteTolerance 1.0e-10;
+    @MaximumNumberOfSteps 1000000;
+}
+
+@Dictionary surfPFRDaeOptions {
+    @RelativeTolerance 1.0e-4;
+    @AbsoluteTolerance 1.0e-8;
+    @MaximumNumberOfSteps 10000000;
+    @FullPivoting       true;
+}

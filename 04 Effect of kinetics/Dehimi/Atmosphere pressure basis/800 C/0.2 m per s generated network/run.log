@@ -1,0 +1,840 @@
+NetSMOKE 2.0 -- Run started: 2026-12-23 22:32:59
+NetSMOKE 2.0 curly-brace input format detected.
+
+[CHEMKIN_PreProcessor] Generating kinetics from:
+    Thermodynamics : C:\Users\Administrator\NetSMOKE\validation\SR-CRN paper cases - FBR fitted measured area\04 Mechanism comparison 800 C measured area\Dehimi concentration atm\0.2 m per s generated network\chemistry/thermo.ckt
+    Transport      : C:\Users\Administrator\NetSMOKE\validation\SR-CRN paper cases - FBR fitted measured area\04 Mechanism comparison 800 C measured area\Dehimi concentration atm\0.2 m per s generated network\chemistry/transport.tra
+    Kinetics       : C:\Users\Administrator\NetSMOKE\validation\SR-CRN paper cases - FBR fitted measured area\04 Mechanism comparison 800 C measured area\Dehimi concentration atm\0.2 m per s generated network\chemistry/homogeneous.kin
+    Output         : C:\Users\Administrator\NetSMOKE\validation\SR-CRN paper cases - FBR fitted measured area\04 Mechanism comparison 800 C measured area\Dehimi concentration atm\0.2 m per s generated network\kinetics
+ * Reading kinetic file... 
+ * Reading thermodynamic file... 
+ * Analyzing thermodynamic file... 
+     number of species available: 22
+ * Reading transport file... 
+ * Fitting viscosity...
+ * Fitting thermal conductivity...
+ * Fitting mass diffusivity...
+ * Fitting thermal diffusion ratios...
+ * Transport properties fitted in: 0 s
+ * Looking for duplicate reactions... 
+ * Reactions correctly imported!
+ * Writing the interpreted kinetic file in XML format...
+ * Reading thermodynamic coefficients of species from XML file...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of third body reactions...
+ * Reading kinetic parameters of pressure-dependent reactions...
+ * Reading kinetic parameters of additional reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 6 /27 (22.2222%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 3 /27 (11.1111%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:        9
+ Total number of reactions:      3
+   Reversible reactions:         0 (0%)
+    * by thermodynamics:         0 (0%)
+    * by Arrhenius' law:         0 (0%)
+   Pressure dependent reactions: 0 (0%)
+    * fall-off reactions:        0 (0%)
+      ** lindemann form:         0 (0%)
+      ** troe form:              0 (0%)
+      ** sri form:               0 (0%)
+    * cabr reactions:            0 (0%)
+   Chebyshev reactions:          0 (0%)
+   Pressure-Log reactions:       0 (0%)
+   Ext-Pressure-Log reactions:   0 (0%)
+   Ext-Falloff reactions:        0 (0%)
+   Fit1 reactions:               0 (0%)
+   Janev-Langer reactions:       0 (0%)
+   Landau-Teller reactions:      0 (0%)
+ Negative frequency factors:     0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+    Surface        : C:\Users\Administrator\NetSMOKE\validation\SR-CRN paper cases - FBR fitted measured area\04 Mechanism comparison 800 C measured area\Dehimi concentration atm\0.2 m per s generated network\chemistry/surface.kin
+ * Reading kinetic file... 
+ * Extracting 22 species from thermodynamic database: %%%%%%%%%%%%%%%%%%%%%%
+ * Parsing 34 reactions: %%%%%%
+ * Looking for duplicate reactions... 
+ * Writing the interpreted kinetic file in XML format...
+ * Writing the summary of surface-phase kinetic mechanism...
+[CHEMKIN_PreProcessor] kinetics.surface.xml generated successfully.
+[CHEMKIN_PreProcessor] kinetics.xml generated successfully.
+
+ * Reading thermodynamic coefficients of species from XML file...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of third body reactions...
+ * Reading kinetic parameters of pressure-dependent reactions...
+ * Reading kinetic parameters of additional reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 6 /27 (22.2222%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 3 /27 (11.1111%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:        9
+ Total number of reactions:      3
+   Reversible reactions:         0 (0%)
+    * by thermodynamics:         0 (0%)
+    * by Arrhenius' law:         0 (0%)
+   Pressure dependent reactions: 0 (0%)
+    * fall-off reactions:        0 (0%)
+      ** lindemann form:         0 (0%)
+      ** troe form:              0 (0%)
+      ** sri form:               0 (0%)
+    * cabr reactions:            0 (0%)
+   Chebyshev reactions:          0 (0%)
+   Pressure-Log reactions:       0 (0%)
+   Ext-Pressure-Log reactions:   0 (0%)
+   Ext-Falloff reactions:        0 (0%)
+   Fit1 reactions:               0 (0%)
+   Janev-Langer reactions:       0 (0%)
+   Landau-Teller reactions:      0 (0%)
+ Negative frequency factors:     0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+Surface (catalytic) kinetics will be used
+Reading material description... 
+Reading site... 
+ * Reading thermodynamic coefficients of species from XML file...
+Reading number of species...
+Reading number of reactions...
+Reading irreversible...
+Reading reversible...
+Reading reversible thermodynamics...
+Reading reversible explicit...
+Reading stick reactions...
+Reading coverage dependent reactions...
+Reading Langmuir-Hinshelwood reactions...
+Reading Lumped reactions...
+Reading type of kinetic scheme...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of stick reactions...
+ * Reading kinetic parameters of coverage dependent reactions...
+ * Reading kinetic parameters of Langmuir-Hinshelwood reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 126 /748 (16.8449%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 63 /748 (8.42246%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:          22
+ Total number of reactions:        34
+   Reversible reactions:           0 (0%)
+    * by thermodynamics:           0 (0%)
+    * by Arrhenius' law:           0 (0%)
+   Stick reactions:                5 (14.7059%)
+   Coverage dependent reactions:   0 (0%)
+   Langmuir-Hinshelwood reactions: 0 (0%)
+   Lumped reactions:               0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+Catalytic FBR input found (inputCatalyticFBR.dic): the reactor network will be GENERATED automatically.
+ * Reading transport properties from XML file...
+Loni's input generator is called!
+
+=== Catalytic FBR Input Summary ===
+  T_bed = 1073 K, P = 101325 Pa
+  m_gas = 0.000130808 kg/s
+  D_bed = 0.0508 m, H_bed = 0.2 m
+  d_p = 7e-05 m, rho_p = 2500 kg/m3
+  Catalyst mass = 0.486 kg, total area = 74.0664 m2
+  n_bubble = 5, splash fraction = 0.05, wake recycle = 0
+  [Generator] u_mf override: 0.00171803 -> 0.1 m/s (measured)
+  [Generator] @BedHeight override: H_mf forced to 0.2 m (inventory-derived H_mf ignored).
+
+=== Fluidization Parameters ===
+  rho_gas = 0.322739 kg/m3, mu_gas = 4.23362e-05 Pa·s
+  Ar = 1.51452, Re_mf = 0.000916788
+  u_mf = 0.1 m/s, u_0 = 0.2 m/s
+  epsilon_mf = 0.5, epsilon_e = 0.5
+  H_mf = 0.2 m, H_ex = 0.270745 m
+  delta_bubble = 0.261298
+  Q_e = 0.000202683 m3/s, Q_b = 0.000202683 m3/s
+  tau_emulsion = 1 s
+  tau_freeboard = 0.5 s
+  Bubble split (fraction to bubble path) = 0.5
+  Bubble segments:
+    [0] z~0.0270745 m, d_b_unc=0.010311 m, d_b=0.010311 m, u_b=0.326128 m/s, tau=0.166036 s, K_be=79.7323 1/s, V_seg=2.86777e-05 m3
+    [1] z~0.0812235 m, d_b_unc=0.0205159 m, d_b=0.0205159 m, u_b=0.41897 m/s, tau=0.129243 s, K_be=37.2059 1/s, V_seg=2.86777e-05 m3
+    [2] z~0.135373 m, d_b_unc=0.0295339 m, d_b=0.0295339 m, u_b=0.482705 m/s, tau=0.112178 s, K_be=24.9218 1/s, V_seg=2.86777e-05 m3
+    [3] z~0.189522 m, d_b_unc=0.0378996 m, d_b=0.03048 m, u_b=0.488787 m/s, tau=0.110782 s, K_be=24.0745 1/s, V_seg=2.86777e-05 m3
+    [4] z~0.243671 m, d_b_unc=0.0458232 m, d_b=0.03048 m, u_b=0.488787 m/s, tau=0.110782 s, K_be=24.0745 1/s, V_seg=2.86777e-05 m3
+
+=== Catalytic FBR Network written to inputRN.dic ===
+
+Reading solver options from input
+Options Reader is called
+Reading from the input file 
+
+
+
+
+Stream 1:
+Phase-> Gas, Temperature-> 1073 K, m-> 0.000130808 kg/s
+MassFractionGas:
+0.05646 0.154879 0 0 0 0.788661 0 0 0 
+
+
+Stream 2:
+Phase-> Gas, Temperature-> 1073 K, m-> 6.5404e-05 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 3:
+Phase-> Gas, Temperature-> 1073 K, m-> 6.5404e-05 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 10:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 11:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 12:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 13:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 14:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 30:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 31:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 32:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 33:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 34:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 80:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 300:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 81:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 301:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 82:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 302:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 83:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 303:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 84:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 304:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 400:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 401:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 402:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 403:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 404:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 50:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 51:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 7:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 70:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 71:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+Stream 72:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 0 0 
+
+
+[OK] ReadAndDraw returned
+
+
+
+The input reader memory is being released. The associated object is now destroyed. 
+
+
+Graph:
+E1 --> R2 M7 
+E2 --> R3 M7 
+E3 --> R4 M7 
+E4 --> R5 M7 
+E5 --> R6 M7 
+INPUT --> S1 
+M1 --> R1 
+M2 --> E1 
+M3 --> E2 
+M4 --> E3 
+M5 --> E4 
+M6 --> E5 
+M7 --> R7 
+OUTPUT --> 
+R1 --> S2 
+R2 --> M3 
+R3 --> M4 
+R4 --> M5 
+R5 --> M6 
+R6 --> M7 
+R7 --> R8 
+R8 --> OUTPUT 
+S1 --> M2 M1 
+S2 --> M7 E1 E2 E3 E4 E5 
+
+
+num_verts: 24
+num_edges: 34
+
+SCC condensation order: 23 22 18 21 20 19 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0 
+
+
+Graph:
+E1 --> R2 M7 
+E2 --> R3 M7 
+E3 --> R4 M7 
+E4 --> R5 M7 
+E5 --> R6 M7 
+INPUT --> S1 
+M1 --> R1 
+M2 --> E1 
+M3 --> E2 
+M4 --> E3 
+M5 --> E4 
+M6 --> E5 
+M7 --> R7 
+OUTPUT --> 
+R1 --> S2 
+R2 --> M3 
+R3 --> M4 
+R4 --> M5 
+R5 --> M6 
+R6 --> M7 
+R7 --> R8 
+R8 --> OUTPUT 
+S1 --> M2 M1 
+S2 --> M7 E1 E2 E3 E4 E5 
+
+
+num_verts: 24
+num_edges: 34
+
+SCC condensation order: 23 22 18 21 20 19 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0 
+Network source: AUTOMATICALLY GENERATED from inputCatalyticFBR.dic
+[CPPDEBUG] SCC 23 contains no real unit (pseudo SCC): skipped
+[CPPDEBUG] Solving SCC index 22 (SCC_number=24, order 1/24)
+[CPPDEBUG] About to call RN.Solve(tf) #1
+[DEBUG] ComputeOutput: S1
+[CPPDEBUG] RN.Solve returned for SCC 22
+[CPPDEBUG] Solving SCC index 18 (SCC_number=24, order 2/24)
+[CPPDEBUG] About to call RN.Solve(tf) #2
+[DEBUG] ComputeOutput: M2
+[CPPDEBUG] RN.Solve returned for SCC 18
+[CPPDEBUG] Solving SCC index 21 (SCC_number=24, order 3/24)
+[CPPDEBUG] About to call RN.Solve(tf) #3
+[DEBUG] ComputeOutput: M1
+[CPPDEBUG] RN.Solve returned for SCC 21
+[CPPDEBUG] Solving SCC index 20 (SCC_number=24, order 4/24)
+[CPPDEBUG] About to call RN.Solve(tf) #4
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=9 inlet known=1 inlet mfr=6.5404e-05
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=6
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.000265584e-09 max_scaled=5.236781089e+10 worst=3
+[SURFPSR_INLET_RELAX] window=2 status=2 t=5.874390575e-08 max_scaled=93789360.81 worst=6
+[SURFPSR_INLET_RELAX] window=3 status=2 t=6.332416039e-06 max_scaled=92758577.48 worst=6
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.263385868e-05 max_scaled=91742342.17 worst=6
+[SURFPSR_INLET_RELAX] window=5 status=2 t=2.525045727e-05 max_scaled=89763211.95 worst=6
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001570548204 max_scaled=72699983.32 worst=6
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001303150405 max_scaled=49955623.51 worst=10
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.011589511 max_scaled=8019909.64 worst=8
+[SURFPSR_INLET_RELAX] window=9 status=2 t=0.1118143238 max_scaled=767453.6433 worst=9
+[SURFPSR_INLET_RELAX] window=10 status=2 t=1.121637421 max_scaled=33945.55521 worst=12
+[SURFPSR_INLET_RELAX] window=11 status=2 t=11.30339997 max_scaled=1260.593242 worst=6
+[SURFPSR_INLET_RELAX] window=12 status=2 t=115.0422454 max_scaled=520.055175 worst=6
+[SURFPSR_INLET_RELAX] window=13 status=2 t=1115.251097 max_scaled=93.44452621 worst=13
+[SURFPSR_INLET_RELAX] window=14 status=2 t=11150.53005 max_scaled=1.153045531 worst=6
+[SURFPSR_INLET_RELAX] window=15 status=2 t=113930.3487 max_scaled=0.1328775354 worst=13
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=113930 windows=15 max_scaled=0.132878 worst=13
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=1.000000, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=1.000000, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.5404e-05 mdot_in=6.5404e-05 mdot_out=6.5404e-05 mdot_surf_loss=2.302652997e-17
+[CPPDEBUG] RN.Solve returned for SCC 20
+[CPPDEBUG] Solving SCC index 19 (SCC_number=24, order 5/24)
+[CPPDEBUG] About to call RN.Solve(tf) #5
+[DEBUG] ComputeOutput: S2
+[CPPDEBUG] RN.Solve returned for SCC 19
+[CPPDEBUG] Solving SCC index 17 (SCC_number=24, order 6/24)
+[CPPDEBUG] About to call RN.Solve(tf) #6
+[DEBUG] ComputeOutput: E1
+[CPPDEBUG] RN.Solve returned for SCC 17
+[CPPDEBUG] Solving SCC index 16 (SCC_number=24, order 7/24)
+[CPPDEBUG] About to call RN.Solve(tf) #7
+[DEBUG] ComputeOutput: R2
+[CPPDEBUG] RN.Solve returned for SCC 16
+[CPPDEBUG] Solving SCC index 15 (SCC_number=24, order 8/24)
+[CPPDEBUG] About to call RN.Solve(tf) #8
+[DEBUG] ComputeOutput: M3
+[CPPDEBUG] RN.Solve returned for SCC 15
+[CPPDEBUG] Solving SCC index 14 (SCC_number=24, order 9/24)
+[CPPDEBUG] About to call RN.Solve(tf) #9
+[DEBUG] ComputeOutput: E2
+[CPPDEBUG] RN.Solve returned for SCC 14
+[CPPDEBUG] Solving SCC index 13 (SCC_number=24, order 10/24)
+[CPPDEBUG] About to call RN.Solve(tf) #10
+[DEBUG] ComputeOutput: R3
+[CPPDEBUG] RN.Solve returned for SCC 13
+[CPPDEBUG] Solving SCC index 12 (SCC_number=24, order 11/24)
+[CPPDEBUG] About to call RN.Solve(tf) #11
+[DEBUG] ComputeOutput: M4
+[CPPDEBUG] RN.Solve returned for SCC 12
+[CPPDEBUG] Solving SCC index 11 (SCC_number=24, order 12/24)
+[CPPDEBUG] About to call RN.Solve(tf) #12
+[DEBUG] ComputeOutput: E3
+[CPPDEBUG] RN.Solve returned for SCC 11
+[CPPDEBUG] Solving SCC index 10 (SCC_number=24, order 13/24)
+[CPPDEBUG] About to call RN.Solve(tf) #13
+[DEBUG] ComputeOutput: R4
+[CPPDEBUG] RN.Solve returned for SCC 10
+[CPPDEBUG] Solving SCC index 9 (SCC_number=24, order 14/24)
+[CPPDEBUG] About to call RN.Solve(tf) #14
+[DEBUG] ComputeOutput: M5
+[CPPDEBUG] RN.Solve returned for SCC 9
+[CPPDEBUG] Solving SCC index 8 (SCC_number=24, order 15/24)
+[CPPDEBUG] About to call RN.Solve(tf) #15
+[DEBUG] ComputeOutput: E4
+[CPPDEBUG] RN.Solve returned for SCC 8
+[CPPDEBUG] Solving SCC index 7 (SCC_number=24, order 16/24)
+[CPPDEBUG] About to call RN.Solve(tf) #16
+[DEBUG] ComputeOutput: R5
+[CPPDEBUG] RN.Solve returned for SCC 7
+[CPPDEBUG] Solving SCC index 6 (SCC_number=24, order 17/24)
+[CPPDEBUG] About to call RN.Solve(tf) #17
+[DEBUG] ComputeOutput: M6
+[CPPDEBUG] RN.Solve returned for SCC 6
+[CPPDEBUG] Solving SCC index 5 (SCC_number=24, order 18/24)
+[CPPDEBUG] About to call RN.Solve(tf) #18
+[DEBUG] ComputeOutput: E5
+[CPPDEBUG] RN.Solve returned for SCC 5
+[CPPDEBUG] Solving SCC index 4 (SCC_number=24, order 19/24)
+[CPPDEBUG] About to call RN.Solve(tf) #19
+[DEBUG] ComputeOutput: R6
+[CPPDEBUG] RN.Solve returned for SCC 4
+[CPPDEBUG] Solving SCC index 3 (SCC_number=24, order 20/24)
+[CPPDEBUG] About to call RN.Solve(tf) #20
+[DEBUG] ComputeOutput: M7
+[CPPDEBUG] RN.Solve returned for SCC 3
+[CPPDEBUG] Solving SCC index 2 (SCC_number=24, order 21/24)
+[CPPDEBUG] About to call RN.Solve(tf) #21
+[DEBUG] ComputeOutput: R7
+[SURFPSR_DIAG] R7 inlet omega sum=1 N_species=9 inlet known=1 inlet mfr=0.000130808
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=6
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.000265584e-09 max_scaled=5.236781104e+10 worst=3
+[SURFPSR_INLET_RELAX] window=2 status=2 t=5.874390488e-08 max_scaled=93789360.81 worst=6
+[SURFPSR_INLET_RELAX] window=3 status=2 t=6.332416038e-06 max_scaled=92758577.48 worst=6
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.263385868e-05 max_scaled=91742342.17 worst=6
+[SURFPSR_INLET_RELAX] window=5 status=2 t=2.525045727e-05 max_scaled=89763211.95 worst=6
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001570548204 max_scaled=72699983.32 worst=6
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001303150405 max_scaled=49955623.51 worst=10
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.011589511 max_scaled=8019909.64 worst=8
+[SURFPSR_INLET_RELAX] window=9 status=2 t=0.1118143238 max_scaled=767453.6433 worst=9
+[SURFPSR_INLET_RELAX] window=10 status=2 t=1.121637421 max_scaled=33945.55521 worst=12
+[SURFPSR_INLET_RELAX] window=11 status=2 t=11.30339998 max_scaled=1260.593242 worst=6
+[SURFPSR_INLET_RELAX] window=12 status=2 t=115.0422418 max_scaled=520.0551853 worst=6
+[SURFPSR_INLET_RELAX] window=13 status=2 t=1115.251052 max_scaled=93.44452751 worst=13
+[SURFPSR_INLET_RELAX] window=14 status=2 t=11150.52952 max_scaled=1.153045733 worst=6
+[SURFPSR_INLET_RELAX] window=15 status=2 t=113937.5341 max_scaled=0.1328767129 worst=13
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=113938 windows=15 max_scaled=0.132877 worst=13
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.100000, mdot_out=0.000131, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.100000, mdot_out=0.000131, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R7 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.30808e-05 mdot_in=0.000130808 mdot_out=0.000130808 mdot_surf_loss=1.182982588e-15
+[CPPDEBUG] RN.Solve returned for SCC 2
+[CPPDEBUG] Solving SCC index 1 (SCC_number=24, order 22/24)
+[CPPDEBUG] About to call RN.Solve(tf) #22
+[DEBUG] ComputeOutput: R8
+[CPPDEBUG] RN.Solve returned for SCC 1
+[CPPDEBUG] SCC 0 contains no real unit (pseudo SCC): skipped
+[CPPDEBUG] Solved 22 SCC(s) with real units
+[CPPDEBUG] All 34 streams are known after the SCC solution phase.
+
+Generating summary file for each reactor...
+
+Generating Streams summary file...
+
+
+ FINAL PRINT STREAMS! 
+
+
+
+
+Stream 1:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.05646 0.154879 0 0 0 0.788661 0 0 0 
+
+
+Stream 2:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0.788661 0 0 0 
+
+
+Stream 3:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0.788661 0 0 0 
+
+
+Stream 10:
+Phase-> Gas, Temperature-> 1073, m_gas-> 8.233515785e-06
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 11:
+Phase-> Gas, Temperature-> 1073, m_gas-> 3.842054119e-06
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 12:
+Phase-> Gas, Temperature-> 1073, m_gas-> 2.573540594e-06
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 13:
+Phase-> Gas, Temperature-> 1073, m_gas-> 2.486044751e-06
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 14:
+Phase-> Gas, Temperature-> 1073, m_gas-> 2.486044751e-06
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 30:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0.788661 0 0 0 
+
+
+Stream 31:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 1.649666242e-19 9.010148117e-20 1.002131668e-29 0.788661 0 0 0 
+
+
+Stream 32:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 2.410774151e-19 1.316716777e-19 1.464486002e-29 0.788661 0 0 0 
+
+
+Stream 33:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 2.91790631e-19 1.593702251e-19 1.772556315e-29 0.788661 0 0 0 
+
+
+Stream 34:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 3.406069161e-19 1.860327068e-19 2.069103241e-29 0.788661 0 0 0 
+
+
+Stream 80:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 1.649666242e-19 9.010148117e-20 1.002131668e-29 0.788661 0 0 0 
+
+
+Stream 300:
+Phase-> Gas, Temperature-> 1073, m_gas-> 8.233515785e-06
+MassFractionGas:
+0.05646 0.154879 1.331034981e-17 7.269847695e-18 8.085710134e-28 0.788661 0 0 0 
+
+
+Stream 81:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 2.410774151e-19 1.316716777e-19 1.464486002e-29 0.788661 0 0 0 
+
+
+Stream 301:
+Phase-> Gas, Temperature-> 1073, m_gas-> 3.842054119e-06
+MassFractionGas:
+0.05646 0.154879 1.332513547e-17 7.277923324e-18 8.094692054e-28 0.788661 0 0 0 
+
+
+Stream 82:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 2.91790631e-19 1.593702251e-19 1.772556315e-29 0.788661 0 0 0 
+
+
+Stream 302:
+Phase-> Gas, Temperature-> 1073, m_gas-> 2.573540594e-06
+MassFractionGas:
+0.05646 0.154879 1.333195714e-17 7.281649184e-18 8.098836051e-28 0.788661 0 0 0 
+
+
+Stream 83:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 3.406069161e-19 1.860327068e-19 2.069103241e-29 0.788661 0 0 0 
+
+
+Stream 303:
+Phase-> Gas, Temperature-> 1073, m_gas-> 2.486044751e-06
+MassFractionGas:
+0.05646 0.154879 1.333650247e-17 7.284131753e-18 8.101597228e-28 0.788661 0 0 0 
+
+
+Stream 84:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 3.892568931e-19 2.126043542e-19 2.364639885e-29 0.788661 0 0 0 
+
+
+Stream 304:
+Phase-> Gas, Temperature-> 1073, m_gas-> 2.486044751e-06
+MassFractionGas:
+0.05646 0.154879 1.334087778e-17 7.286521462e-18 8.104255123e-28 0.788661 0 0 0 
+
+
+Stream 400:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 1.649666242e-19 9.010148117e-20 1.002131668e-29 0.788661 0 0 0 
+
+
+Stream 401:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 2.410774151e-19 1.316716777e-19 1.464486002e-29 0.788661 0 0 0 
+
+
+Stream 402:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 2.91790631e-19 1.593702251e-19 1.772556315e-29 0.788661 0 0 0 
+
+
+Stream 403:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 3.406069161e-19 1.860327068e-19 2.069103241e-29 0.788661 0 0 0 
+
+
+Stream 404:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 3.892568931e-19 2.126043542e-19 2.364639885e-29 0.788661 0 0 0 
+
+
+Stream 50:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0.788661 0 0 0 
+
+
+Stream 51:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 7:
+Phase-> Gas, Temperature-> 1073, m_gas-> 4.57828e-05
+MassFractionGas:
+0.05646 0.154879 1.462078358e-17 7.985580491e-18 8.881766415e-28 0.788661 0 0 0 
+
+
+Stream 70:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.05646 0.154879 7.310391789e-18 3.992790245e-18 4.440883207e-28 0.788661 0 0 0 
+
+
+Stream 71:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.05646 0.154879 7.69457684e-18 4.202650139e-18 4.705247762e-28 0.788661 0 0 1.405516469e-69 
+
+
+Stream 72:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.05646 0.154879 7.69457684e-18 4.202650139e-18 4.705247762e-28 0.788661 0 0 1.405516469e-69 
+
+
+
+
+
+Run finished: 2026-12-23 22:33:00  |  Elapsed: 0.5 s
+
+FINISH DESTRUCTION OF RN

@@ -1,0 +1,240 @@
+// AxialCells: local reacting emulsion and bubble exchange; no axial dispersion
+@GeneralOptions {
+    SystemPressure 101325 Pa
+}
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics chemistry/thermo.ckt;
+    @Transport chemistry/transport.tra;
+    @Kinetics chemistry/homogeneous.kin;
+    @Surface chemistry/surface.kin;
+    @Output kinetics;
+}
+
+@SolverOptions {
+    @SolutionSequence SEQSUB+ OSppNLS;
+}
+
+@Splitter S1 {
+    Inlet_stream 1
+    Outlet_stream 2,0.5
+                  3,0.5;
+}
+
+@Reactor R1 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 3
+    Outlet_stream 1002
+}
+
+@Reactor R6 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.16603629384682664 s
+    Inlet_stream 2
+    Outlet_stream 1006
+}
+
+@Reactor R2 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1002
+    Outlet_stream 1012
+}
+
+@Reactor R7 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.12924322686882794 s
+    Inlet_stream 1006
+    Outlet_stream 1016
+}
+
+@Reactor R3 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1012
+    Outlet_stream 1022
+}
+
+@Reactor R8 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.11217827820450146 s
+    Inlet_stream 1016
+    Outlet_stream 1026
+}
+
+@Reactor R4 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1022
+    Outlet_stream 1032
+}
+
+@Reactor R9 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.11078248126277636 s
+    Inlet_stream 1026
+    Outlet_stream 1036
+}
+
+@Reactor R5 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    Volume 4.0536598327799828e-05 m3
+    Catalytic_area 14.072616
+    Inlet_stream 1032
+    Outlet_stream 1042
+}
+
+@Reactor R10 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.11078248126277636 s
+    Inlet_stream 1036
+    Outlet_stream 1046
+}
+
+@Mixer M6 {
+    Energy Isothermal
+    Temperature 1073 K
+    Inlet_stream 1042,1046;
+    Outlet_stream 70
+}
+
+@Reactor R11 {
+    Type PSR
+    Phase Catalytic
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.10000000000000003 s
+    Catalytic_area 3.7033200000000002
+    Inlet_stream 70
+    Outlet_stream 71
+}
+
+@Reactor R12 {
+    Type PFR
+    Phase Gas
+    Energy Isothermal
+    Temperature 1073 K
+    ResidenceTime 0.50000000000000011 s
+    Inlet_stream 71
+    Outlet_stream 72
+}
+
+@Stream 1 {
+    Phase Gas
+    Temperature 1073 K
+    MassFlowRate 0.000130808 kg/s
+    MassFraction CH4 0.056460000000000003
+                 CO2 0.15487899999999999
+                 N2 0.78866099999999995;
+}
+
+@Stream 2 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 3 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 70 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 72 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1002 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1006 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1012 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1016 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1022 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1026 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1032 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1036 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1042 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 1046 {
+    Phase Gas
+    Temperature 1073 K
+}
+
+@Stream 71 {
+    Phase Gas
+    Temperature 1073 K
+}
+

@@ -1,0 +1,47 @@
+// Dehimi 2017 (34rxn) — surface PSR, 973 K, tau=0.5 s — Paper 4 Section 3.2 cross-platform case (NetSMOKE++)
+// Conditions matched to the Delgado/Dehimi verification set:
+// T=973 K, P=1 atm, tau=0.5 s, A_cat=8.48e-4 m2, feed 0.011396/0.031339/0.957265.
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type           PSR
+    Phase          Catalytic
+    Catalytic_area    0.000848
+    Energy         Isothermal
+    Temperature    973 K
+    ResidenceTime  0.5 s
+    Inlet_stream   1
+    Outlet_stream  2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPSROdeOptions sPSROptions;
+}
+
+@Dictionary sPSROptions {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 1000000;
+}

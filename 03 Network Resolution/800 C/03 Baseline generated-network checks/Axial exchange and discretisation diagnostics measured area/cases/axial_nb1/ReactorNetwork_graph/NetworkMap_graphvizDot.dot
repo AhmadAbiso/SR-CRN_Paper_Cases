@@ -1,0 +1,32 @@
+digraph ReactorNetwork { 
+size = "8,11";
+edge [fontsize = 400, style = "setlinewidth(11)",arrowsize = 20];
+node [fontsize = 400];
+ratio = fill;
+ranksep = 12;
+nodesep = 1;
+INPUT[shape = polygon,sides = 5,peripheries = 3,color = lightblue,style = filled,height = 32,width = 32,rank = source];
+OUTPUT[shape = polygon,sides = 5,peripheries = 3,color = lightblue,style = filled,height = 32,width = 32,rank = sink];
+S1 [shape=triangle];
+M1 [shape=invtriangle,color = blue, label = " M1\n1073.0 K"];
+S2 [shape=triangle];
+E1 [shape=hexagon,color = darkgreen, label = " E1\nKbe 6.55e+00 1/s\nV 1.43e-04 m3"];
+R1 [shape=circle,height =40,label = "R1\n\n1073.00 K", color = blue];
+R2 [shape=box,height = 48,width = 32,label = "R2\n5.6e-01 s\n1073.0 K", color = blue];
+M2 [shape=invtriangle,color = blue, label = " M2\n1073.0 K"];
+R3 [shape=circle,height =40,label = "R3\n1.0e-01 s\n1073.0 K", color = blue];
+R4 [shape=box,height = 48,width = 32,label = "R4\n5.0e-01 s\n1073.0 K", color = blue];
+INPUT -> S1[ color = orange, label =" 1 " ];
+S1 -> E1[ color = orange, label =" 2, 0.5 " ];
+S1 -> M1[ color = orange, label =" 3, 0.5 " ];
+E1 -> M1[ color = orange, label =" 1004 " ];
+M1 -> R1[ color = orange, label =" 1000 " ];
+R1 -> S2[ color = orange, label =" 1001 " ];
+S2 -> M2[ color = orange, label =" 1002, 0.33 " ];
+S2 -> E1[ color = orange, label =" 1003, 0.67 " ];
+E1 -> R2[ color = orange, label =" 1005 " ];
+R2 -> M2[ color = orange, label =" 1006 " ];
+M2 -> R3[ color = orange, label =" 70 " ];
+R3 -> R4[ color = orange, label =" 71 " ];
+R4 -> OUTPUT[ color = orange, label =" 72 " ];
+}

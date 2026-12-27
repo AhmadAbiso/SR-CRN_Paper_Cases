@@ -1,0 +1,55 @@
+// Delgado 2015 (52rxn) — surface PFR, 973 K, L=0.027 m (corrected) — Paper 4 Section 3.2 cross-platform case (NetSMOKE++)
+// CORRECTED geometry: L = 0.027 m, D = 0.010 m, A_cat = pi*D*L = 8.48e-4 m2.
+// (The pre-2026-08-20 runs interpreted 2.7 cm as 2.7 m; this input uses SI.)
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area    0.000848
+    Energy         Isothermal
+    Temperature    973 K
+    Length         0.027 m
+    Diameter       0.010 m
+    Inlet_stream   1
+    Outlet_stream  2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions sPFROdeOpts;
+    @surfPFRDaeOptions sPFRDaeOpts;
+}
+
+@Dictionary sPFROdeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}
+
+@Dictionary sPFRDaeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}

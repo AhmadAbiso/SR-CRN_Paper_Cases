@@ -1,0 +1,37 @@
+Dictionary SolverOptions
+{
+
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions    sPFROptions;
+    @surfPFRDaeOptions    sPFRDaeOpts;
+    @surfPSROdeOptions    sPSROptions;
+
+}
+
+Dictionary sPFROptions
+{
+
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+
+}
+
+Dictionary sPFRDaeOpts
+{
+
+    @RelativeTolerance 1.0e-6;
+    @AbsoluteTolerance 1.0e-10;
+    @MaximumNumberOfSteps 1000000;
+
+}
+
+Dictionary sPSROptions
+{
+
+    @RelativeTolerance 1.0e-6;
+    @AbsoluteTolerance 1.0e-10;
+    @MaximumNumberOfSteps 1000000;
+
+}
+

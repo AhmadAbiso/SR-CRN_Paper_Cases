@@ -1,0 +1,137 @@
+! Reconciled candidate. Provenance/status: ../../CANDIDATE.json
+MATERIAL CATALYST
+SITE/NI_surface/ SDEN/2.6599999999999999e-09/
+  NI(s)
+  H2O(s)
+  H(s)
+  COOH(s)
+  OH(s)
+  CO(s)
+  C(s)
+  CH3(s)
+  CH2(s)
+  CH(s)
+  CH4(s)
+  O(s)
+  CO2(s)
+  HCO(s)
+END
+REACTIONS JOULES/MOLE MWOFF
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:2
+H2 + 2 NI(s) => 2 H(s)  0.029999999999999999 -0 5000
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:4
+2 H(s) => H2 + 2 NI(s)  2.544e+20 0 95209
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:5
+2 NI(s) + O2 => 2 O(s)  0.043580000000000001 -0.20599999999999999 1511
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:7
+2 O(s) => 2 NI(s) + O2  1.188e+21 0.82299999999999995 468907
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:8
+CH4 + NI(s) => CH4(s)  0.0080000000000000002 0 -0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:10
+CH4(s) => CH4 + NI(s)  8705000000000000 -0 37550
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:11
+H2O + NI(s) => H2O(s)  0.099989999999999996 0 -0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:13
+H2O(s) => H2O + NI(s)  3734000000000 -0 60791
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:14
+CO2 + NI(s) => CO2(s)  7.0010000000000004e-06 -0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:16
+CO2(s) => CO2 + NI(s)  64420000 0 25979
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:17
+CO + NI(s) => CO(s)  0.49990000000000001 0 -0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:19
+CO(s) => CO + NI(s)  356600000000 -0 111271
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:21
+H(s) + O(s) => NI(s) + OH(s)  3.951e+23 -0.188 104346
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:22
+NI(s) + OH(s) => H(s) + O(s)  2.254e+20 0.188 29644
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:23
+H(s) + OH(s) => H2O(s) + NI(s)  1.854e+20 0.085999999999999993 41517
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:24
+H2O(s) + NI(s) => H(s) + OH(s)  3.674e+21 -0.085999999999999993 92943
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:25
+2 OH(s) => H2O(s) + O(s)  2.346e+20 0.27400000000000002 92366
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:26
+H2O(s) + O(s) => 2 OH(s)  8.1480000000000001e+24 -0.27400000000000002 218494
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:27
+C(s) + O(s) => CO(s) + NI(s)  3.4020000000000002e+23 -0 148001
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:28
+CO(s) + NI(s) => C(s) + O(s)  17580000000000 0 116239
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:30
+CO(s) + O(s) => CO2(s) + NI(s)  2.002e+19 -0 123601
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:32
+CO2(s) + NI(s) => CO(s) + O(s)  4.6480000000000003e+23 -1 89319
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:33
+HCO(s) + NI(s) => CO(s) + H(s)  3.71e+21 -0 3
+  COV / CO(s) 0 0 50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:35
+CO(s) + H(s) => HCO(s) + NI(s)  4.009e+20 -1 132227
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:36
+HCO(s) + NI(s) => CH(s) + O(s)  379600000000000 -0 81911
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:37
+CH(s) + O(s) => HCO(s) + NI(s)  4.599e+20 0 109969
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:38
+CH4(s) + NI(s) => CH3(s) + H(s)  1.548e+21 0.086999999999999994 55825
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:39
+CH3(s) + H(s) => CH4(s) + NI(s)  1.4430000000000001e+22 -0.086999999999999994 63455
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:40
+CH3(s) + NI(s) => CH2(s) + H(s)  1.548e+24 0.086999999999999994 98125
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:41
+CH2(s) + H(s) => CH3(s) + NI(s)  3.0910000000000003e+23 -0.086999999999999994 57205
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:42
+CH2(s) + NI(s) => CH(s) + H(s)  1.548e+24 0.086999999999999994 95225
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:43
+CH(s) + H(s) => CH2(s) + NI(s)  9.7740000000000011e+24 -0.086999999999999994 81055
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:44
+CH(s) + NI(s) => C(s) + H(s)  9.888e+20 0.5 21991
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:45
+C(s) + H(s) => CH(s) + NI(s)  1.7069999999999999e+24 -0.5 157919
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:46
+CH4(s) + O(s) => CH3(s) + OH(s)  5.6210000000000003e+24 -0.10100000000000001 87872
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:47
+CH3(s) + OH(s) => CH4(s) + O(s)  2.9870000000000001e+22 0.10100000000000001 25798
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:48
+CH3(s) + O(s) => CH2(s) + OH(s)  1.223e+25 -0.10100000000000001 130672
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:49
+CH2(s) + OH(s) => CH3(s) + O(s)  1.393e+21 0.10100000000000001 19048
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:50
+CH2(s) + O(s) => CH(s) + OH(s)  1.223e+25 -0.10100000000000001 131372
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:51
+CH(s) + OH(s) => CH2(s) + O(s)  4.4070000000000003e+22 0.10100000000000001 42498
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:52
+CH(s) + O(s) => C(s) + OH(s)  2.4710000000000003e+21 0.312 57742
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:53
+C(s) + OH(s) => CH(s) + O(s)  2.4329999999999997e+21 -0.312 118968
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:54
+2 CO(s) => C(s) + CO2(s)  162400000000000 0.5 241761
+  COV / CO(s) 0 0 -100000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:57
+C(s) + CO2(s) => 2 CO(s)  7.2939999999999998e+28 -0.5 239239
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:58
+COOH(s) + NI(s) => CO2(s) + H(s)  3.737e+20 0.47499999999999998 33656
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:59
+CO2(s) + H(s) => COOH(s) + NI(s)  6.2500000000000003e+24 -0.47499999999999998 117344
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:60
+COOH(s) + NI(s) => CO(s) + OH(s)  1.4609999999999999e+24 -0.21299999999999999 54366
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:61
+CO(s) + OH(s) => COOH(s) + NI(s)  6.003e+20 0.21299999999999999 97634
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:63
+C(s) + OH(s) => CO(s) + H(s)  3.8880000000000004e+25 0.188 62555
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:64
+CO(s) + H(s) => C(s) + OH(s)  3.522e+18 -0.188 105495
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:66
+COOH(s) + H(s) => HCO(s) + OH(s)  6e+22 -1.163 104878
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\delgado_sm_CH4_O2_H2O_CO2_Ni_2015_chemkin.txt:67
+HCO(s) + OH(s) => COOH(s) + H(s)  2.282e+20 0.26300000000000001 15922
+END

@@ -1,0 +1,147 @@
+!---------------------------------------------------------------------!
+!***********************************************************************
+!****  Converted from NetSMOKE .nsmk file
+!---------------------------------------------------------------------!
+!***********************************************************************
+!****                                                                  *
+!****     DRM ON Ni(111) - RMG-CAT AUTO-GENERATED (Goldsmith 2017)     *
+!****                                                                  *
+!****     Reference:                                                   *
+!****     C.F. Goldsmith, R.H. West.                                    *
+!****     J. Phys. Chem. C 121 (2017) 9970-9981.                       *
+!****                                                                  *
+!****     Kinetic data:                                                *
+!***********************************************************************
+!****  k = A * T**b * exp(-Ea/RT)    A(cm,mol,s)  b   Ea(J/mol)
+!****  Surface site density: 2.66E-09 mol/cm**2
+!***********************************************************************
+
+MATERIAL CATALYST
+
+SITE/NI_surface/    SDEN/2.66E-9/
+   NI(s)
+   H(s)
+   C(s)
+   CH(s)
+   CH2(s)
+   CH3(s)
+   O(s)
+   OH(s)
+   CO(s)
+   HCO(s)
+   COOH(s)
+   CH4(s)
+   CH3CH2(s)
+   CH3CH(s)
+   CH3C(s)
+   CH3CO(s)
+   CH3CH2CH2(s)
+   CH3CHCH3(s)
+END
+
+REACTIONS  JOULES/MOLE  MWOFF
+ ! H2 adsorption/desorption (reversible, Arrhenius from STICK S0=0.03)
+ H2 + NI(s) + NI(s) <=> H(s) + H(s)   3.4487E+20  0.000   5000.0
+ ! CO adsorption/desorption (reversible, Arrhenius from STICK S0=0.5)
+ CO + NI(s) <=> CO(s)   4.0862E+12  0.000   0.0
+ ! CH4 dissociative adsorption/desorption (reversible, Arrhenius from STICK S0=1e-6)
+ CH4 + NI(s) + NI(s) <=> CH3(s) + H(s)   4.0644E+15  0.000   0.000
+ ! CH2 + H <=> CH3 + * (reversible, RMG thermo)
+ CH2(s) + H(s) <=> CH3(s) + NI(s)   3.0900E+19  -0.087   57200.0
+ ! CH + H <=> CH2 + * (reversible, RMG thermo)
+ CH(s) + H(s) <=> CH2(s) + NI(s)   9.7700E+20  -0.087   81000.0
+ ! CH2 + CH2 <=> CH + CH3
+ CH2(s) + CH2(s) <=> CH(s) + CH3(s)   2.0000E+17  0.000   40000.0
+ ! H + C <=> CH + * (reversible, RMG thermo)
+ H(s) + C(s) <=> CH(s) + NI(s)   1.7000E+20  -0.500   157900.0
+ ! CH3 + C <=> CH2 + CH
+ CH3(s) + C(s) <=> CH2(s) + CH(s)   3.0000E+17  0.000   40000.0
+ ! CH2 + C <=> CH + CH
+ CH2(s) + C(s) <=> CH(s) + CH(s)   2.0000E+17  0.000   40000.0
+ ! COOH + * <=> CO2 + H + * (reversible)
+ COOH(s) + NI(s) <=> CO2 + H(s) + NI(s)   3.7300E+16  0.475   33600.0
+ ! 2CO <=> CO2 + * + C
+ CO(s) + CO(s) <=> CO2 + NI(s) + C(s)   1.6200E+10  0.500   241700.0
+ ! C + OH <=> CO + H
+ C(s) + OH(s) <=> CO(s) + H(s)   3.8800E+21  0.188   62500.0
+ ! COOH + * <=> CO + OH
+ COOH(s) + NI(s) <=> CO(s) + OH(s)   1.4600E+20  -0.213   54300.0
+ ! CH3 + OH <=> CH4 + O + *
+ CH3(s) + OH(s) <=> CH4 + O(s) + NI(s)   2.9800E+18  0.101   25800.0
+ ! CO + * <=> C + O
+ CO(s) + NI(s) <=> C(s) + O(s)   1.7500E+09  0.000   116200.0
+ ! O + CO <=> CO2 + *
+ O(s) + CO(s) <=> CO2 + 2NI(s)   2.1500E+15  0.000   123600.0
+ ! OH + * <=> H + O
+ OH(s) + NI(s) <=> H(s) + O(s)   2.2500E+16  0.188   29600.0
+ ! CH2 + OH <=> CH3 + O
+ CH2(s) + OH(s) <=> CH3(s) + O(s)   1.3900E+17  0.101   19000.0
+ ! CH + OH <=> CH2 + O
+ CH(s) + OH(s) <=> CH2(s) + O(s)   4.4000E+18  0.101   42400.0
+ ! C + OH <=> CH + O
+ C(s) + OH(s) <=> CH(s) + O(s)   2.4300E+17  -0.312   118900.0
+ ! CH + O <=> HCO + *
+ CH(s) + O(s) <=> HCO(s) + NI(s)   4.5900E+16  0.000   109900.0
+ ! HCO + OH <=> COOH + H
+ HCO(s) + OH(s) <=> COOH(s) + H(s)   2.2800E+16  0.263   15900.0
+ ! H + OH <=> H2O + 2* (reversible)
+ H(s) + OH(s) <=> NI(s) + NI(s) + H2O   1.8500E+16  0.086   41500.0
+ ! H2O + 2* <=> H + OH (reversible, Arrhenius from STICK S0=0.1)
+ H2O + NI(s) + NI(s) <=> H(s) + OH(s)   3.8319E+20  0.000   0.0
+ ! OH + OH <=> H2O + O + *
+ OH(s) + OH(s) <=> H2O + O(s) + NI(s)   2.3400E+16  0.274   92300.0
+ ! HCO dissociation
+ HCO(s) + NI(s) <=> CO(s) + H(s)   3.7100E+17  0.000   0.0
+ ! HCO abstractions
+ HCO(s) + CH2(s) <=> CO(s) + CH3(s)   1.0000E+17  0.000   40000.0
+ HCO(s) + CH(s) <=> CO(s) + CH2(s)   1.0000E+17  0.000   40000.0
+ HCO(s) + C(s) <=> CO(s) + CH(s)   1.0000E+17  0.000   40000.0
+ HCO(s) + O(s) <=> CO(s) + OH(s)   1.0000E+17  0.000   40000.0
+ ! C2 chemistry - ethyl
+ CH3CH2(s) + NI(s) <=> CH2(s) + CH3(s)   1.0000E+17  0.000   117700.0
+ ! C2H6 adsorption (reversible, Arrhenius from STICK S0=0.02)
+ C2H6 + NI(s) + NI(s) <=> CH3(s) + CH3(s)   5.9364E+19  0.000   41800.0
+ ! C2H6 <=> ethyl + H (reversible, Arrhenius from STICK S0=0.12)
+ C2H6 + NI(s) + NI(s) <=> CH3CH2(s) + H(s)   3.5618E+20  0.000   41800.0
+ ! Ethyl dehydrogenation
+ CH3CH2(s) + NI(s) <=> CH3CH(s) + H(s)   2.0000E+17  0.000   180200.0
+ ! CH3CH dissociation
+ CH3CH(s) + NI(s) <=> CH3(s) + CH(s)   1.0000E+17  0.000   148700.0
+ ! CH3CH abstractions
+ CH3CH(s) + OH(s) <=> CH3CH2(s) + O(s)   1.0000E+17  0.000   40000.0
+ CH3CH(s) + HCO(s) <=> CH3CH2(s) + CO(s)   1.0000E+17  0.000   40000.0
+ CH2(s) + CH3CH2(s) <=> CH3(s) + CH3CH(s)   2.0000E+17  0.000   40000.0
+ CH2(s) + CH3CH(s) <=> CH(s) + CH3CH2(s)   2.0000E+17  0.000   40000.0
+ C(s) + CH3CH2(s) <=> CH(s) + CH3CH(s)   2.0000E+17  0.000   40000.0
+ C(s) + CH3CH2(s) <=> CH2(s) + CH3C(s)   1.0000E+15  0.000   80000.0
+ ! CH3C dissociation
+ CH3C(s) + NI(s) <=> CH3(s) + C(s)   1.0000E+17  0.000   604300.0
+ CH3CH(s) + NI(s) <=> CH3C(s) + H(s)   1.0000E+17  0.000   0.0
+ ! CH3C abstractions
+ O(s) + CH3CH(s) <=> OH(s) + CH3C(s)   1.0000E+17  0.000   40000.0
+ CO(s) + CH3CH(s) <=> HCO(s) + CH3C(s)   1.0000E+17  0.000   40000.0
+ CH2(s) + CH3CH(s) <=> CH3(s) + CH3C(s)   1.0000E+17  0.000   40000.0
+ CH(s) + CH3CH(s) <=> CH2(s) + CH3C(s)   1.0000E+17  0.000   40000.0
+ CH(s) + CH3C(s) <=> C(s) + CH3CH(s)   1.0000E+17  0.000   40000.0
+ CH3CH(s) + CH3CH(s) <=> CH3CH2(s) + CH3C(s)   1.0000E+17  0.000   40000.0
+ ! CH3 radical adsorption (reversible, Arrhenius from STICK S0=0.01)
+ CH3 + NI(s) <=> CH3(s)   1.1166E+11  0.000   16000.0
+ ! CH3CO chemistry
+ CH3CO(s) + NI(s) <=> CH3(s) + CO(s)   1.0000E+17  0.000   316800.0
+ CO(s) + CH3CH2(s) <=> CH3CO(s) + CH2(s)   1.0000E+15  0.000   80000.0
+ CO(s) + CH3CH(s) <=> CH3CO(s) + CH(s)   1.0000E+15  0.000   80000.0
+ CH3CO(s) + C(s) <=> CO(s) + CH3C(s)   1.0000E+15  0.000   80000.0
+ ! C3H8 adsorption (reversible, Arrhenius from STICK)
+ C3H8 + NI(s) + NI(s) <=> CH3(s) + CH3CH2(s)   4.0000E+17  0.000   71100.0
+ C3H8 + NI(s) + NI(s) <=> H(s) + CH3CH2CH2(s)   1.2000E+18  0.000   41800.0
+ ! ... remaining C3 reactions (reversible)
+ CH3CH2CH2(s) + NI(s) <=> CH2(s) + CH3CH2(s)   1.0000E+17  0.000   215700.0
+ CH3CHCH3(s) + NI(s) <=> CH3(s) + CH3CH(s)   2.0000E+17  0.000   220800.0
+ CH3CH2(s) + CH3CH(s) <=> CH2(s) + CH3CHCH3(s)   1.0000E+15  0.000   80000.0
+ CH3CH(s) + CH3CH(s) <=> CH(s) + CH3CHCH3(s)   1.0000E+15  0.000   80000.0
+ C(s) + CH3CHCH3(s) <=> CH3C(s) + CH3CH(s)   2.0000E+15  0.000   80000.0
+ C3H8 + NI(s) + NI(s) <=> H(s) + CH3CHCH3(s)   4.0000E+17  0.000   41800.0
+! C3 + CO coupling (reversible)
+ CO(s) + CH3CHCH3(s) <=> CH3CO(s) + CH3CH(s)   2.0000E+15  0.000   80000.0
+
+END

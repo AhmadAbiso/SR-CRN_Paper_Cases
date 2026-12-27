@@ -1,0 +1,52 @@
+// Yu-condition rebuild (2026-09-01) - spfr_a406
+// Single sPFR at the Yu conditions (whole bed as a catalytic plug-flow region)
+// T=973 K, 1 atm, CH4:CO2:N2 = 1:1:8, bed 0.0508 m x 0.2 m
+// Effective catalytic area 406.0 m2 via Cross_section_over_2p = V_bed/A = 9.984384e-07 m (independent basis)
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+}
+@Reactor R1 {
+    Type           PFR
+    Phase          Catalytic
+    Energy         Isothermal
+    Temperature    973 K
+    Length         0.2 m
+    Diameter       0.0508 m
+    Cross_section_over_2p  5.4730078740157475e-06
+    Inlet_stream   1
+    Outlet_stream  2
+}
+@Stream 1 {
+    Phase         Gas
+    Temperature   973 K
+    MassFlowRate  6.5404e-05 kg/s
+    MassFraction  CH4 0.056460
+                  CO2 0.154879
+                  N2  0.788661;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions sPFROdeOpts;
+    @surfPFRDaeOptions sPFRDaeOpts;
+}
+
+@Dictionary sPFROdeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}
+
+@Dictionary sPFRDaeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}

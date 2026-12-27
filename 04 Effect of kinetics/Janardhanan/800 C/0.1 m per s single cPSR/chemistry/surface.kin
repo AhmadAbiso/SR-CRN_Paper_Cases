@@ -1,0 +1,113 @@
+! Reconciled candidate. Provenance/status: ../../CANDIDATE.json
+MATERIAL CATALYST
+SITE/NI_surface/ SDEN/2.6599999999999999e-09/
+  NI(s)
+  H(s)
+  O(s)
+  OH(s)
+  H2O(s)
+  C(s)
+  CH(s)
+  CH2(s)
+  CH3(s)
+  CH4(s)
+  CO(s)
+  CO2(s)
+  HCO(s)
+END
+REACTIONS JOULES/MOLE MWOFF
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:137
+H2 + 2 NI(s) => 2 H(s)  0.01 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:139
+2 H(s) => H2 + 2 NI(s)  2.545e+19 0 81200
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:140
+2 NI(s) + O2 => 2 O(s)  0.01 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:142
+2 O(s) => 2 NI(s) + O2  4.2829999999999999e+23 0 474900
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:143
+CH4 + NI(s) => CH4(s)  0.0080000000000000002 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:145
+CH4(s) => CH4 + NI(s)  8705000000000000 0 37500
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:146
+H2O + NI(s) => H2O(s)  0.10000000000000001 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:148
+H2O(s) => H2O + NI(s)  3732000000000 0 60800
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:149
+CO2 + NI(s) => CO2(s)  1.0000000000000001e-05 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:151
+CO2(s) => CO2 + NI(s)  64470000 0 26000
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:152
+CO + NI(s) => CO(s)  0.5 0 0
+  STICK
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:154
+CO(s) => CO + NI(s)  356300000000 0 111300
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:156
+H(s) + O(s) => NI(s) + OH(s)  4.9999999999999996e+22 0 97900
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:157
+NI(s) + OH(s) => H(s) + O(s)  1.781e+21 0 36100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:158
+H(s) + OH(s) => H2O(s) + NI(s)  3e+20 0 42700
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:159
+H2O(s) + NI(s) => H(s) + OH(s)  2.271e+21 0 91800
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:160
+2 OH(s) => H2O(s) + O(s)  3e+21 0 100000
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:161
+H2O(s) + O(s) => 2 OH(s)  6.3730000000000005e+23 0 210900
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:162
+C(s) + O(s) => CO(s) + NI(s)  5.1999999999999998e+23 0 148100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:163
+CO(s) + NI(s) => C(s) + O(s)  1.3539999999999999e+22 -3 116100
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:165
+CO(s) + O(s) => CO2(s) + NI(s)  2e+19 0 123600
+  COV / CO(s) 0 0 -50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:167
+CO2(s) + NI(s) => CO(s) + O(s)  4.6529999999999997e+23 -1 89300
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:168
+HCO(s) + NI(s) => CO(s) + H(s)  3.7e+21 0 0
+  COV / CO(s) 0 0 50000 /
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:170
+CO(s) + H(s) => HCO(s) + NI(s)  4.019e+20 -1 132200
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:171
+HCO(s) + NI(s) => CH(s) + O(s)  3.7e+24 -3 95800
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:172
+CH(s) + O(s) => HCO(s) + NI(s)  4.604e+20 0 110000
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:173
+CH4(s) + NI(s) => CH3(s) + H(s)  3.7e+21 0 57700
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:174
+CH3(s) + H(s) => CH4(s) + NI(s)  6.0339999999999995e+21 0 61600
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:175
+CH3(s) + NI(s) => CH2(s) + H(s)  3.7e+24 0 100000
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:176
+CH2(s) + H(s) => CH3(s) + NI(s)  1.293e+23 0 55300
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:177
+CH2(s) + NI(s) => CH(s) + H(s)  3.7e+24 0 97100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:178
+CH(s) + H(s) => CH2(s) + NI(s)  4.0889999999999998e+24 0 79200
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:179
+CH(s) + NI(s) => C(s) + H(s)  3.7e+21 0 18800
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:180
+C(s) + H(s) => CH(s) + NI(s)  4.5620000000000003e+22 0 161100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:181
+CH4(s) + O(s) => CH3(s) + OH(s)  1.7e+24 0 88300
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:182
+CH3(s) + OH(s) => CH4(s) + O(s)  9.8759999999999998e+22 0 30400
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:183
+CH3(s) + O(s) => CH2(s) + OH(s)  3.7e+24 0 130100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:184
+CH2(s) + OH(s) => CH3(s) + O(s)  4.6070000000000003e+21 0 23600
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:185
+CH2(s) + O(s) => CH(s) + OH(s)  3.7e+24 0 126800
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:186
+CH(s) + OH(s) => CH2(s) + O(s)  1.457e+23 0 47100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:187
+CH(s) + O(s) => C(s) + OH(s)  3.7e+21 0 48100
+! Source validation\paper4\05_mechanisms\reconciliation_20261026\sources\janardhanan_sm_CH4_H2O_CO2_Ni_2006_chemkin.txt:188
+C(s) + OH(s) => CH(s) + O(s)  1.625e+21 0 128600
+END

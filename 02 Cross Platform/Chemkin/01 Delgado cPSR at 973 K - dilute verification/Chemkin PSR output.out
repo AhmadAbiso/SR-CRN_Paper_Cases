@@ -1,0 +1,361 @@
+
+
+     *****************************************************************
+     *                     ANSYS Chemkin 2026 R1                     *
+     *                      AURORA Application                       *
+     *         PERFECTLY STIRRED OR PLUG FLOW REACTOR MODEL          *
+     *        Copyright(c) 2026 Synopsys, Inc and ANSYS, Inc.        *       
+     *Run Date and Time: Aug 26, 2026   01:14:37     480 min from UTC*
+     *****************************************************************
+
+
+
+Running Chemkin
+Running Multi-threaded mode
+
+                WORKING SPACE REQUIREMENTS
+                 PROVIDED        REQUIRED 
+ LOGICAL               84             84
+ INTEGER             3817           3817
+ REAL                4433           4433
+ CHARACTER             75             75
+
+This problem requires      0.034MB of memory for the REAL array.
+
+Initializing Chemkin Gas-phase Library a component of ANSYS Chemkin 2026 R1, Build date: Jan 12, 2026
+This and All Other Chemkin(R) Libraries are Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.  Unauthorized use, distribution, or duplication is prohibited.  This product is subject to U.S. laws governing export and re-export.  For full Legal Notice, see documentation.
+
+
+LICENSE INFORMATION: 
+ 
+
+LicNum: 1055371.  License for AhmadAbiso-Administrator-48316-000002 is obtained from the ANSYS license service running on AhmadAbiso.
+                                                                                                                                                                                                                                                                                                                                                                                          
+
+Initializing SURFACE Chemkin Library a component of ANSYS Chemkin 2026 R1, Build date: Jan 12, 2026
+This and All Other Chemkin(R) Libraries are Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.  Unauthorized use, distribution, or duplication is prohibited.  This product is subject to U.S. laws governing export and re-export.  For full Legal Notice, see documentation.
+
+Surface material name: CATALYST        
+
+
+           KEYWORD INPUT 
+
+          ! Delgado_2015_Ni_52rxn - matched NetSMOKE sPSR reference (CKReactorGenericPSR)
+          ! Isothermal, 973 K, 1 atm, tau=0.5 s, catalytic area 8.48 cm2 (8.48e-4 m2)
+          
+          TGIV   ! Fix Gas Temperature
+          PRES 1.0
+          TEMP 973
+          FLRT 0.076299
+          TAU 0.5
+  WARNING...BOTH TAU AND FLRT/SCCM ARE DEFINED;
+  ASSUMING VARIABLE VOLUME FORMULATION
+          AREA 8.48
+          REAC CO2 0.020003
+          REAC N2 0.960039
+          REAC CH4 0.019958
+          SURF NI(s) 1.0
+          ATOL 1.0E-10
+          RTOL 1.0E-6
+          GFAC 1.0
+          SFAC 1.0
+          END
+
+ FIRST SOLUTION ESTIMATE FOR PSR #  1 IS EQUILIBRIUM 
+
+
+========================================================================================================================
+     KINETICS MECHANISM:
+        Total number of gas phase species     =    7
+        Total number of gas phase reactions   =    1
+        Total number of surface materials =    1
+
+        Material:  CATALYST  
+          Total number of surface phase species =   14
+          Total number of surface phases =    1
+               Number of species in phase, NI_surface =   14
+          Total number of bulk phase species =    0
+          Total number of bulk phases =    0
+          Total number of surface phase reactions =   52
+========================================================================================================================
+
+
+========================================================================================================================
+     REACTOR #    1 CONDITIONS FOR INLET NAMED: INLET1
+          Inlet mass flow rate =   7.630E-02 gm/sec
+               (which, based on an estimated reactor density =   3.388E-04 gm/cm^3 
+                       and  on a residence time  =   0.500     sec
+                      produces an estimated reactor volume) =    113.     cm^3 
+
+
+          Inlet temperature =   298.15     Kelvin
+          Inlet pressure (assumed equal to reactor pressure) =    1.00     atm
+          Inlet density =  1.14833E-03 gm/cm^3 
+          Inlet mean molecular weight =   28.094     gm/mole
+          Inlet molar flow rate      =  2.71580E-03 moles/sec
+          Inlet volumetric flow rate =   66.443     cm^3/sec 
+               (based on reactor pressure and inlet temperature)
+                                     =   3986.6     SCCM
+                                     =   3.9866     SLPM
+
+     INLET CONDITIONS FOR GAS PHASE MOLECULAR SPECIES IN INLET1
+
+   Species        mole_frac     moles/sec       gm/sec       cm^3/sec        SCCM            SLPM
+------------------------------------------------------------------------------------------------------
+    CH4         1.99580E-002  5.42020E-005  8.69564E-004   1.3261        79.564       7.95645E-002
+    CO2         2.00030E-002  5.43242E-005  2.39080E-003   1.3291        79.744       7.97439E-002
+    CO           0.0000        0.0000        0.0000        0.0000        0.0000        0.0000     
+    H2           0.0000        0.0000        0.0000        0.0000        0.0000        0.0000     
+    H2O          0.0000        0.0000        0.0000        0.0000        0.0000        0.0000     
+    O2           0.0000        0.0000        0.0000        0.0000        0.0000        0.0000     
+    N2          0.96004       2.60727E-003  7.30386E-002   63.788        3827.3        3.8273     
+
+========================================================================================================================
+
+
+
+ TWOPNT:  DOUBLE PRECISION (TWO POINT BOUNDARY VALUE PROBLEM) SOLVER,
+          VERSION 3.30 OF APRIL 1998 BY DR. JOSEPH F. GRCAR.
+
+ TWOPNT:  INITIAL GUESS:
+
+
+========================================================================================================================
+                              PSPRNT: Printing of current solution from TWOPNT:
+========================================================================================================================
+
+
+               RESIDENCE TIME                  5.0000E-01  SEC
+               MASS FLOW RATE                  7.6299E-02  GM/SEC
+               PRESSURE                        1.000      ATM
+               MASS DENSITY                   3.3879E-04  GM/CM^3
+               VOLUME                          112.6      CM^3
+               TOTAL MASS                     3.8150E-02  G
+               TOTAL SURFACE AREA              8.480      CM^2
+               TOTAL SURFACE TO VOLUME RATIO  7.5308E-02  CM-1
+               GAS CHEM HEAT PRODUCTION        0.0000E+00  CAL/S/CM^3
+               TEMPERATURE (FIXED)              973.0000  K
+               SURF TEMP, CATALYST              973.0000  K  (same as gas temp)
+               SURF CHEM HEAT PRODUCTION, 
+                          CATALYST             1.5086E+02  CAL/S/CM^2
+
+
+   INLET  GAS PHASE MOLE FRACTIONS 
+
+    CH4             =  1.9958E-002       CO2             =  2.0003E-002       CO              =  0.0000E+000
+    H2              =  0.0000E+000       H2O             =  0.0000E+000       O2              =  0.0000E+000
+    N2              =  9.6004E-001
+
+
+   EXIT    GAS PHASE MOLE FRACTIONS 
+
+    CH4             =  6.2230E-004       CO2             =  4.1419E-004       CO              =  3.7438E-002
+    H2              =  3.6936E-002       H2O             =  2.5144E-004       O2              =  6.6477E-026
+    N2              =  9.2434E-001
+ 
+   Unburned Hydrocarbons      (ppm):   622.3    
+ 
+   CO                       (ppmvd): 3.7448E+04
+   CO                (ppmvd 15% O2): 1.0699E+04
+
+                     SURFACE SITE FRACTIONS IN SURFACE PHASE, NI_surface
+                                   Site density =  2.6600E-09 mole/cm^2 
+                                   Standard State Site density =  2.6600E-09 mole/cm^2 
+                                   Rate of change of site density =   0.000     mole/(cm^2*sec) 
+
+    NI(s)           =  1.0000E+000       H2O(s)          =  0.0000E+000       H(s)            =  0.0000E+000
+    COOH(s)         =  0.0000E+000       OH(s)           =  0.0000E+000       CO(s)           =  0.0000E+000
+    C(s)            =  0.0000E+000       CH3(s)          =  0.0000E+000       CH2(s)          =  0.0000E+000
+    CH(s)           =  0.0000E+000       CH4(s)          =  0.0000E+000       O(s)            =  0.0000E+000
+    CO2(s)          =  0.0000E+000       HCO(s)          =  0.0000E+000
+
+========================================================================================================================
+
+
+
+ TWOPNT:  SOLVE THE PROBLEM.
+
+                      LOG10   LOG10          
+              TASK   NORM F  COND J   REMARK 
+
+  FATAL ERROR, SINGULAR JACOBIAN: start diagnostics 
+
+
+========================================================================================================================
+                              SINGULAR JACOBIAN DIAGNOSTICS ROUTINE
+------------------------------------------------------------------------------------------------------------------------
+
+          LIST OF ZERO ROWS:
+         NONE
+
+
+          LIST OF ZERO COLUMNS:
+         NONE
+
+
+          DIAGNOSTICS ON NUMERICAL JACOBIAN:
+               Print out of the condition number
+                    (A value of zero indicates a singular jacobian)
+               BASE RELATIVE DELTA =   1.000E-10
+               BASE ABSOLUTE DELTA =   1.490E-08
+
+                      RELAT =  1.490E-09  RELAT =  1.490E-08  RELAT =  1.490E-07  RELAT =  1.490E-06  RELAT =  1.490E-05
+ -----------------------------------------------------------------------------------------------------------------------
+ ABSOL =  5.000E-12|     0.0000              0.0000              0.0000              0.0000              0.0000    
+ ABSOL =  1.000E-10|     0.0000              0.0000              0.0000              0.0000              0.0000    
+ ABSOL =  2.000E-09|    9.73999E+21         9.73999E+21         9.73999E+21         9.73999E+21         9.73999E+21
+ ABSOL =  4.000E-08|    5.28217E+20         5.28217E+20         5.28217E+20         5.28217E+20         5.28217E+20
+ ABSOL =  8.000E-07|    8.85992E+19         8.85992E+19         8.85992E+19         8.85992E+19         8.85992E+19
+
+                    PSFIXJ: RETURNING TO TWOPOINT PROBLEM AFTER HAVING SUCCESSFULLY FOUND NON-SINGULAR JACOBIAN
+                         New ABSOL =    4.0000E-08
+                         New RELAT =    1.4901E-09
+                         New value of condition number =   5.282E+20
+
+
+
+========================================================================================================================
+
+
+             START     6.37            
+            SEARCH     8.63    4.47   DIVERGING
+            EVOLVE    -0.55   17.47   100 TIME STEPS, 3.6E-06 LAST STRIDE
+            SEARCH    -8.44   23.16   45 SEARCH STEPS
+
+ TWOPNT:  FINAL SOLUTION:
+
+
+========================================================================================================================
+                              PSPRNT: Printing of current solution from TWOPNT:
+========================================================================================================================
+
+
+               RESIDENCE TIME                  5.0000E-01  SEC
+               MASS FLOW RATE                  7.6299E-02  GM/SEC
+               PRESSURE                        1.000      ATM
+               MASS DENSITY                   3.5186E-04  GM/CM^3
+               VOLUME                          108.4      CM^3
+               TOTAL MASS                     3.8150E-02  G
+               TOTAL SURFACE AREA              8.480      CM^2
+               TOTAL SURFACE TO VOLUME RATIO  7.8213E-02  CM-1
+               GAS CHEM HEAT PRODUCTION        0.0000E+00  CAL/S/CM^3
+               TEMPERATURE (FIXED)              973.0000  K
+               SURF TEMP, CATALYST              973.0000  K  (same as gas temp)
+               SURF CHEM HEAT PRODUCTION, 
+                          CATALYST            -5.8430E-04  CAL/S/CM^2
+
+
+   EXIT    GAS PHASE MOLE FRACTIONS 
+
+    CH4             =  1.9934E-002       CO2             =  1.9935E-002       CO              =  9.0234E-005
+    H2              =  3.6910E-006       H2O             =  4.3271E-005       O2              =  3.1942E-019
+    N2              =  9.5999E-001
+ 
+   Unburned Hydrocarbons      (ppm):  1.9934E+04
+ 
+   CO                       (ppmvd):  90.24    
+   CO                (ppmvd 15% O2):  25.78    
+
+                     SURFACE SITE FRACTIONS IN SURFACE PHASE, NI_surface
+                                   Site density =  2.6600E-09 mole/cm^2 
+                                   Standard State Site density =  2.6600E-09 mole/cm^2 
+                                   Rate of change of site density =   0.000     mole/(cm^2*sec) 
+
+    NI(s)           =  9.2143E-001       H2O(s)          =  2.4906E-007       H(s)            =  1.9294E-003
+    COOH(s)         =  9.6765E-013       OH(s)           =  1.7685E-006       CO(s)           =  1.1094E-002
+    C(s)            =  9.9948E-009       CH3(s)          =  7.6152E-011       CH2(s)          =  2.2160E-011
+    CH(s)           =  5.6642E-013       CH4(s)          =  2.3346E-010       O(s)            =  6.5547E-002
+    CO2(s)          =  8.9344E-007       HCO(s)          =  2.0644E-016
+
+========================================================================================================================
+
+
+
+ TWOPNT:  SUCCESS.  PROBLEM SOLVED.
+
+========================================================================================================================
+     OUTLET CONDITIONS:
+          Specified inlet mass flow rate =   7.630E-02 gm/sec
+          Rate of Mass Loss to the walls =  -3.062E-13 gm/sec
+          Outlet mass flow rate          =   7.630E-02 gm/sec
+               (which, based on an reactor density =   3.519E-04 gm/cm^3 
+                   and on a residence time =   0.500     sec,
+                   produces a reactor volume) =    108.     cm^3 
+
+
+          Outlet and reactor temperature =   973.00     Kelvin
+          Outlet and reactor pressure    =    1.00     atm
+          Outlet and reactor density     =  3.51860E-04 gm/cm^3 
+          Outlet and reactor mean molecular weight =   28.093     gm/mole
+          Outlet molar flow rate         =  2.71593E-03 moles/sec
+          Outlet volumetric flow rate    =   216.84     cm^3/sec 
+               (based on reactor pressure and temperature)
+                                         =   3986.8     SCCM
+                                         =   3.9868     SLPM
+
+     OUTLET CONDITIONS FOR GAS PHASE MOLECULAR SPECIES:
+
+   Species        mole_frac     #/cm^3       moles/sec       gm/sec       cm^3/sec        SCCM
+------------------------------------------------------------------------------------------------------
+    CH4          1.99336E-02   1.50351E+17   5.41382E-05   8.68540E-04    4.3225        79.471    
+    CO2          1.99353E-02   1.50364E+17   5.41429E-05   2.38283E-03    4.3229        79.478    
+    CO           9.02339E-05   6.80597E+14   2.45069E-07   6.86452E-06   1.95668E-02   0.35974    
+    H2           3.69102E-06   2.78398E+13   1.00245E-08   2.02089E-08   8.00378E-04   1.47153E-02
+    H2O          4.32715E-05   3.26379E+14   1.17522E-07   2.11720E-06   9.38320E-03   0.17251    
+    O2           3.19420E-19    2.4093       8.67523E-22   2.77597E-20   6.92647E-17   1.27346E-15
+    N2           0.95999       7.24083E+18   2.60727E-03   7.30386E-02    208.17        3827.3    
+
+========================================================================================================================
+
+
+
+========================================================================================================================
+
+                         DETAILED SPECIES BALANCE
+                                   (all rates are in moles per sec)
+
+   SPECIES           INLET_FR    OUTLET_FR  GAS_PROD_RATE  GAS_DEST_RATE   SURF_NET_PROD    TOTAL_NET
+----------------------------------------------------------------------------------------------------------------------------------
+ CH4                  5.420E-05     5.414E-05      0.00          0.00        -6.377E-08     7.890E-17
+ CO2                  5.432E-05     5.414E-05      0.00          0.00        -1.813E-07    -2.178E-16
+ CO                    0.00         2.451E-07      0.00          0.00         2.451E-07     1.143E-14
+ H2                    0.00         1.002E-08      0.00          0.00         1.002E-08    -9.488E-14
+ H2O                   0.00         1.175E-07      0.00          0.00         1.175E-07     9.573E-15
+ O2                    0.00         8.675E-22      0.00          0.00         8.675E-22    -1.996E-28
+ N2                   2.607E-03     2.607E-03     1.304E-03     1.304E-03      0.00        -1.046E-14
+ NI(s)                 0.00          0.00          0.00          0.00         1.922E-10     1.922E-10
+ H2O(s)                0.00          0.00          0.00          0.00        -8.576E-14    -8.576E-14
+ H(s)                  0.00          0.00          0.00          0.00        -1.929E-10    -1.929E-10
+ COOH(s)               0.00          0.00          0.00          0.00         3.682E-16     3.682E-16
+ OH(s)                 0.00          0.00          0.00          0.00         1.933E-10     1.933E-10
+ CO(s)                 0.00          0.00          0.00          0.00        -8.164E-13    -8.164E-13
+ C(s)                  0.00          0.00          0.00          0.00         8.048E-13     8.048E-13
+ CH3(s)                0.00          0.00          0.00          0.00         1.395E-17     1.395E-17
+ CH2(s)                0.00          0.00          0.00          0.00        -1.483E-17    -1.483E-17
+ CH(s)                 0.00          0.00          0.00          0.00        -6.714E-18    -6.714E-18
+ CH4(s)                0.00          0.00          0.00          0.00        -3.361E-16    -3.361E-16
+ O(s)                  0.00          0.00          0.00          0.00        -1.924E-10    -1.924E-10
+ CO2(s)                0.00          0.00          0.00          0.00        -1.487E-16    -1.487E-16
+ HCO(s)                0.00          0.00          0.00          0.00        -2.936E-19    -2.936E-19
+
+
+========================================================================================================================
+
+                         DETAILED ELEMENT BALANCES
+                                   (all rates are in moles per sec)
+
+ ELEMENT          INLET_FR      OUTLET_FR    TOTAL_NET                                                                  
+------------------------------------------------------------------------------------------------------------------------
+ O                  1.086E-04     1.086E-04    -4.360E-16
+ H                  2.168E-04     2.168E-04    -8.703E-16
+ C                  1.085E-04     1.085E-04    -4.356E-16
+ N                  5.215E-03     5.215E-03    -2.093E-14
+ NI                  0.00          0.00          0.00    
+
+========================================================================================================================
+
+
+
+***NOTE:  There are WARNING messages in the printout above***
+
+ Total CPUtime: 1.276 (seconds)

@@ -1,0 +1,15 @@
+mechanism,label,u_m_s,kind,CH4_pct,CO2_pct,H2CO,case_folder
+Delgado FBR-fitted,Delgado (FBR-fitted),0.1,single cPSR,41.492579,56.758708,0.689253,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR
+Delgado FBR-fitted,Delgado (FBR-fitted),0.2,generated network,22.102303,33.719743,0.583778,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.2 m per s generated network
+Delgado source parameters,Delgado (source),0.1,single cPSR,93.426443,96.295507,0.969765,04 Effect of kinetics/Delgado/Source parameters/800 C/0.1 m per s single cPSR
+Delgado source parameters,Delgado (source),0.2,generated network,66.702072,78.700805,0.834968,04 Effect of kinetics/Delgado/Source parameters/800 C/0.2 m per s generated network
+Dehimi concentration bar,Dehimi (bar),0.1,single cPSR,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR
+Dehimi concentration bar,Dehimi (bar),0.2,generated network,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.2 m per s generated network
+Dehimi concentration atm,Dehimi (atm),0.1,single cPSR,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/800 C/0.1 m per s single cPSR
+Dehimi concentration atm,Dehimi (atm),0.2,generated network,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/800 C/0.2 m per s generated network
+Janardhanan,Janardhanan,0.1,single cPSR,91.914169,95.509525,0.961643,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR
+Janardhanan,Janardhanan,0.2,generated network,65.958927,78.634308,0.824685,04 Effect of kinetics/Janardhanan/800 C/0.2 m per s generated network
+Choi,Choi,0.1,single cPSR,0.379614,1.115839,0.015365,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR
+Choi,Choi,0.2,generated network,1.437708,4.107787,0.037033,04 Effect of kinetics/Choi/800 C/0.2 m per s generated network
+Appari,Appari,0.1,single cPSR,91.982405,95.593203,0.961510,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR
+Appari,Appari,0.2,generated network,66.054729,78.840598,0.823526,04 Effect of kinetics/Appari/800 C/0.2 m per s generated network

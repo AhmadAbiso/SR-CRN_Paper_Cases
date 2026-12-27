@@ -1,0 +1,36 @@
+Dictionary SurfacePlugFlowReactor
+{
+	@KineticsFolder		kinetics-Choi_2026_Ni_Coke_53rxn;
+	@Type			NonIsothermal;
+	@ConstantPressure	true;
+	@InletStatus		inlet-mixture;
+	@Length			1.0 cm;
+	@Diameter		1.0 cm;
+	@Velocity		10 cm/s;
+	@OdeParameters		ode-parameters;
+	@DaeParameters		dae-parameters;
+}
+
+Dictionary inlet-mixture
+{
+	@MoleFractions		CH4	0.10
+				CO2	0.10
+				N2	0.80;
+	@Temperature		973 K;
+	@Pressure		1 atm;
+}
+
+Dictionary Surface-NI_surface
+{
+	@SurfaceFractions	NI(s)	1;
+}
+
+Dictionary ode-parameters
+{
+	@OdeSolver DASPK;
+}
+
+Dictionary dae-parameters
+{
+	@DaeSolver DASPK;
+}

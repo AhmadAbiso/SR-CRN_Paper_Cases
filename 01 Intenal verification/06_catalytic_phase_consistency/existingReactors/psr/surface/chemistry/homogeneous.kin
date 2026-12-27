@@ -1,0 +1,17 @@
+! Simplified one-step H2 combustion mechanism
+! Reference: standard engineering approximation
+
+ELEMENTS
+H O N PT
+END
+
+SPECIES
+H2 O2 H2O N2 H O OH
+END
+
+REACTIONS  CAL/MOLE
+
+! One-step H2 combustion: A=5.0e12 cm3/mol/s, n=0, Ea=32300 cal/mol
+H2 + 0.5O2 = H2O                                 5.0000E+12    0.000     32300.0
+
+END

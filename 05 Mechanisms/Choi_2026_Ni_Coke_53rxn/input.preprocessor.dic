@@ -1,0 +1,8 @@
+Dictionary CHEMKIN_PreProcessor
+{
+    @Thermodynamics chemistry/thermo.ckt;
+    @Transport      chemistry/transport.tra;
+    @Kinetics       chemistry/homogeneous.kin;
+    @Surface        chemistry/surface.kin;
+    @Output         kinetics;
+}

@@ -1,0 +1,92 @@
+! Reconciled candidate. Provenance/status: ../../CANDIDATE.json
+MATERIAL CATALYST
+SITE/NI_surface/ SDEN/2.6599999999999999e-09/
+  NI(s)
+  CO2(s)
+  CH4(s)
+  CO(s)
+  H(s)
+  H2O(s)
+  CH3(s)
+  CH2(s)
+  CH(s)
+  C(s)
+  O(s)
+  OH(s)
+  HCO(s)
+END
+REACTIONS JOULES/MOLE MWOFF
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO2 + NI(s) => CO2(s)  6.8863467194525822e-07 0.5 0
+  STICK
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO2(s) => CO2 + NI(s)  10000000000000 0 56900
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH4 + NI(s) => CH4(s)  6.8975796216049339e-07 0.5 0
+  STICK
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH4(s) => CH4 + NI(s)  10000000000000 0 38500
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO + NI(s) => CO(s)  6.8910963159938729e-07 0.5 0
+  STICK
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO(s) => CO + NI(s)  10000000000000 0 42300
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+H2 + 2 NI(s) => 2 H(s)  1.5931582296880288e-12 0.5 0
+  STICK
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+2 H(s) => H2 + 2 NI(s)  10400000000 0 45900
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+H2O + NI(s) => H2O(s)  6.876270145225676e-07 0.5 0
+  STICK
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+H2O(s) => H2O + NI(s)  10000000000000 0 54600
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO2(s) + NI(s) => CO(s) + O(s)  1040000000000000 0 145200
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO(s) + O(s) => CO2(s) + NI(s)  10400000000000 0 125800
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH4(s) + NI(s) => CH3(s) + H(s)  2980000000000 0 61000
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH3(s) + H(s) => CH4(s) + NI(s)  2980000000000 0 51000
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH3(s) + NI(s) => CH2(s) + H(s)  2980000000000000 0 100000
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH2(s) + H(s) => CH3(s) + NI(s)  2980000000000 0 49800
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH2(s) + NI(s) => CH(s) + H(s)  2980000000000000 0 97100
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH(s) + H(s) => CH2(s) + NI(s)  2980000000000000 0 73600
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH(s) + NI(s) => C(s) + H(s)  2980000000000 0 18800
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+C(s) + H(s) => CH(s) + NI(s)  2980000000000 0 173600
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+C(s) + O(s) => CO(s) + NI(s)  419000000000000.06 0 148000
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO(s) + NI(s) => C(s) + O(s)  10800000000000 -3 116000
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+H(s) + O(s) => NI(s) + OH(s)  10400000000000 0 45500
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+NI(s) + OH(s) => H(s) + O(s)  317000000 0 51300
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+H(s) + OH(s) => H2O(s) + NI(s)  10400000000 0 49300
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+H2O(s) + NI(s) => H(s) + OH(s)  1930000 0 20700
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+C(s) + OH(s) => CH(s) + O(s)  2980000000000 0 139700
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH(s) + O(s) => C(s) + OH(s)  2980000000000 0 48100
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CO(s) + H(s) => HCO(s) + NI(s)  10400000000000 0 69300
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+HCO(s) + NI(s) => CO(s) + H(s)  932000 0 104300
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+C(s) + H2O(s) => CH(s) + OH(s)  18400000000 0.089999999999999997 65200
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+CH(s) + OH(s) => C(s) + H2O(s)  47600000000000 -0.089999999999999997 122470
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+HCO(s) + NI(s) => C(s) + OH(s)  4030000.0000000005 0 61700
+! Source validation\paper4\05_mechanisms\dehimi\paper.md:184
+C(s) + OH(s) => HCO(s) + NI(s)  10400000000000 0 121000
+END

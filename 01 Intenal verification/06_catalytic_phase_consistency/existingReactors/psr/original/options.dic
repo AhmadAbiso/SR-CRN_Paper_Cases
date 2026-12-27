@@ -1,0 +1,12 @@
+Dictionary SolverOptions
+{
+        @SolutionSequence       SEQSUB+;
+        @PFROdeOptions          PFROpts;
+}
+
+@Dictionary PFROpts
+{
+        @FullPivoting           true;
+        @RelativeTolerance      1.0e-6;
+        @AbsoluteTolerance      1.0e-12;
+}

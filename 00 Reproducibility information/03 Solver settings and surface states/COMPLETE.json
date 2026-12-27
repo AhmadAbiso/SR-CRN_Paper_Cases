@@ -1,0 +1,9 @@
+{
+  "runs": 8,
+  "exe_sha256": "D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5",
+  "statuses": {
+    "PASS": 8
+  },
+  "checks_total": 115,
+  "checks_pass": 115
+}

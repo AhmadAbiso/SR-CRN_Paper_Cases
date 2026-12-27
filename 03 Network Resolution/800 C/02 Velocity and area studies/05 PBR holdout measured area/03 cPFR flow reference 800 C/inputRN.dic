@@ -1,0 +1,51 @@
+// Yu PBR CONDITIONAL sensitivity: volumetric flows defined at 1073.15 K, 1 atm.
+// Flow reference temperature is NOT specified by the paper; explicit user-selected assumption.
+// Geometry/feed: Yu extracted text lines325-338: 6mm ID, approximately20cm bed,7gNi/FCC,800C,5/5/40mLmin.
+// Chemistry: existing Delgado Ni model, not a Ni/FCC-specific mechanism.
+// Unfitted spherical Ni area model, not measured active area. Not a20-hour aging simulation.
+@CHEMKIN_PreProcessor {
+    @Thermodynamics chemistry/thermo.ckt;
+    @Transport chemistry/transport.tra;
+    @Kinetics chemistry/homogeneous.kin;
+    @Surface chemistry/surface.kin;
+    @Output kinetics;
+}
+@GeneralOptions {
+    SystemPressure 1 atm
+    TearStream automatic
+    StreamsToMonitor 1 2
+}
+@Reactor R1 {
+    Type PFR
+    Phase Catalytic
+    Cross_section_over_2p 5.3007750060570192e-06
+    Energy Isothermal
+    Temperature 1073.1500000000001 K
+    Length 0.20000000000000001 m
+    Diameter 0.0060000000000000001 m
+    Inlet_stream 1
+    Outlet_stream 2
+}
+@Stream 1 {
+    Phase Gas
+    MassFlowRate 2.6891178347293211E-07 kg/s
+    Temperature 1073.1500000000001 K
+    MassFraction CH4 0.056456834258244812
+                  CO2 0.15487183162162391
+                  N2 0.78867133412013135;
+}
+@SolverOptions {
+    @SolutionSequence SEQSUB+;
+    @surfPFROdeOptions sPFROptions;
+    @surfPFRDaeOptions sPFRDaeOpts;
+}
+@Dictionary sPFROptions {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}
+@Dictionary sPFRDaeOpts {
+    @RelativeTolerance 1.0e-6;
+    @AbsoluteTolerance 1.0e-10;
+    @MaximumNumberOfSteps 1000000;
+}

@@ -1,0 +1,33 @@
+Dictionary CatalyticFluidizedBed
+{
+        @InletStatusGas         inletGas;
+        @MassFlowRateGas        0.065404 g/s;
+
+        @BedDiameter            0.0508 m;
+        @BedHeight              0.20 m;
+        @FreeboardDiameter      0.0508 m;
+        @FreeboardHeight        0.10 m;
+
+        @ParticleDiameter       70 um;
+        @ParticleDensity        2500 kg/m3;
+        @VoidageMinFluid 0.5;
+        @EmulsionVoidage 0.5;
+
+        @CatalystMass           0.486 kg;
+        @ActiveAreaPerMass      152.40000000000001 m2/kg;
+
+        @BedTemperature         873 K;
+
+        @SuperficialVelocity    0.1 m/s;
+        @MinimumFluidizationVelocity 0.1 m/s;
+        @BubbleNumber           5;
+        @SplashCatalystFraction 0.05;
+        @DistributorHoleArea    1.0e-5 m2;
+}
+
+Dictionary inletGas
+{
+        @Temperature            873 K;
+        @Pressure               1 atm;
+        @MassFractions          CH4 0.056460    CO2 0.154879    N2 0.788661;
+}

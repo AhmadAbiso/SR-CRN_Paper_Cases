@@ -1,0 +1,5 @@
+case,T_C,mass_flow_kg_s,catalyst_mass_kg,cross_section_m2,bed_volume_m3,superficial_velocity_m_s,space_time_Vbed_over_Q_s,catalyst_W_over_F_kgcat_s_per_kg,model_residence_time_s,note
+FBR single sPSR 0.1 m/s,799.85,6.5404e-05,0.486,0.0020268299163899908,0.0004053659832779982,0.0999850904838942,2.0002982347874796,7430.7381811509995,1.0,PSR input ResidenceTime=1.0 s; empty-bed V/Q=2.0 s (voidage 0.5 gives void residence 1.0 s)
+FBR generated network 0.2 m/s,799.85,0.000130808,0.486,0.0020268299163899908,0.0004053659832779982,0.1999701809677884,1.0001491173937398,3715.3690905754997,,total flow twice the 0.1 m/s case; bubble path carries excess flow
+PBR ref 0.00 C,800.0000000000001,1.056498921596109e-06,0.007,2.8274333882308137e-05,5.6548667764616275e-06,0.11579388466513012,1.7272069296093622,6625.657496578159,,PFR model uses empty V/Q; packed-bed voidage not separately input
+PBR ref 25.00 C,800.0000000000001,9.679110529397188e-07,0.007,2.8274333882308137e-05,5.6548667764616275e-06,0.10608451986007142,1.8852892039649691,7232.069495166678,,PFR model uses empty V/Q; packed-bed voidage not separately input

@@ -1,0 +1,47 @@
+// s01_spsr_standalone — §3.1.2 sPSR verification
+// T=973K, P=1atm, tau=0.5s, V=1e-6 m3, A_cat=0.000848 m2
+// Compares sPSR against independent catalytic PSR calculation
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+
+@Reactor R1 {
+    Type           PSR
+    Phase          Catalytic
+    Catalytic_area    0.000848
+    Energy         Isothermal
+    Temperature    973 K
+    ResidenceTime  0.5 s
+    Inlet_stream   1
+    Outlet_stream  2
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPSROdeOptions sPSROptions;
+}
+
+@Dictionary sPSROptions {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 1000000;
+}

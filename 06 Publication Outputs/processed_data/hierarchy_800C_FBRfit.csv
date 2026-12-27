@@ -1,0 +1,11 @@
+u_m_s,level,status,CH4_pct,CO2_pct,H2CO,case_folder
+0.1,Single cPSR,PASS,41.492579,56.758708,0.689253,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.1 m per s/01 Single cPSR
+0.1,Single cPFR,PASS,56.517340,70.157801,0.784649,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.1 m per s/02 Single cPFR
+0.1,Series cPSR-cPFR-cPSR,PASS,51.676443,66.254244,0.752783,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.1 m per s/03 Series cPSR-cPFR-cPSR
+0.1,Bubble-emulsion network,PASS,32.405339,42.699027,0.725654,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.1 m per s/04 Bubble-emulsion network
+0.1,Generated network,PASS,41.492579,56.758708,0.689253,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.1 m per s/05 Generated network
+0.2,Single cPSR,FAILED_STEADY_CHECK,,,,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.2 m per s/01 Single cPSR
+0.2,Single cPFR,PASS,39.670351,55.979920,0.658985,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.2 m per s/02 Single cPFR
+0.2,Series cPSR-cPFR-cPSR,PASS,36.248583,52.678924,0.630487,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.2 m per s/03 Series cPSR-cPFR-cPSR
+0.2,Bubble-emulsion network,PASS,19.769803,27.481988,0.673547,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.2 m per s/04 Bubble-emulsion network
+0.2,Generated network,PASS,22.102303,33.719743,0.583778,03 Network Resolution/800 C/01 Reactor and network hierarchy/0.2 m per s/05 Generated network

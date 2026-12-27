@@ -1,0 +1,55 @@
+! ==========================================================================
+!  surfacePSR ? Catalytic PSR with inert catalyst surface kinetics
+!  Topology: two inlet streams mixed by M1, then Catalytic PSR R1
+!  (EXACT same topology as run_orig, only Phase changed to Catalytic)
+! ==========================================================================
+
+@GeneralOptions {
+    SystemPressure      1 atm
+    TearStream          automatic
+    StreamsToMonitor    4
+}
+
+@Reactor    R1 {
+    Type                PSR
+    Phase               Catalytic
+    Energy              Isothermal
+    Temperature         700 K
+    ResidenceTime       0.103636 s
+    Catalytic_area      1e-12 m2
+    Inlet_stream        3
+    Outlet_stream       4
+}
+
+@Mixer    M1 {
+    Energy              Isothermal
+    Temperature         700 K
+    Inlet_stream        1, 2
+    Outlet_stream       3
+}
+
+@Stream 1 {
+    Phase               Gas
+    MassFlowRate        2 g/s
+    Temperature         700 K
+    MassFraction        H2 1.;
+}
+
+@Stream 2 {
+    Phase               Gas
+    MassFlowRate        56 g/s
+    Temperature         700 K
+    MassFraction        O2 0.29
+                        N2 0.71;
+}
+
+@SolverOptions {
+    @SolutionSequence   SEQSUB+;
+    @PFROdeOptions      PFROpts;
+}
+
+@Dictionary PFROpts {
+    @FullPivoting        true;
+    @RelativeTolerance   1.0e-6;
+    @AbsoluteTolerance   1.0e-12;
+}

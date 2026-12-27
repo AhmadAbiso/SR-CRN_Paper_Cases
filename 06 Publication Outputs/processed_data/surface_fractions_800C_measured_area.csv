@@ -1,0 +1,74 @@
+mechanism,label,species,Z
+Delgado FBR-fitted,Delgado (FBR-fitted),NI(s),5.894532e-01
+Delgado FBR-fitted,Delgado (FBR-fitted),H2O(s),3.223431e-05
+Delgado FBR-fitted,Delgado (FBR-fitted),H(s),9.219369e-02
+Delgado FBR-fitted,Delgado (FBR-fitted),COOH(s),7.762550e-10
+Delgado FBR-fitted,Delgado (FBR-fitted),OH(s),3.859474e-06
+Delgado FBR-fitted,Delgado (FBR-fitted),CO(s),3.174715e-01
+Delgado FBR-fitted,Delgado (FBR-fitted),C(s),2.399562e-06
+Delgado FBR-fitted,Delgado (FBR-fitted),CH3(s),4.844565e-11
+Delgado FBR-fitted,Delgado (FBR-fitted),CH2(s),2.166945e-11
+Delgado FBR-fitted,Delgado (FBR-fitted),CH(s),6.413139e-13
+Delgado FBR-fitted,Delgado (FBR-fitted),CH4(s),2.501334e-10
+Delgado FBR-fitted,Delgado (FBR-fitted),O(s),8.404706e-04
+Delgado FBR-fitted,Delgado (FBR-fitted),CO2(s),2.683005e-06
+Delgado FBR-fitted,Delgado (FBR-fitted),HCO(s),1.084132e-11
+Dehimi concentration bar,Dehimi (bar),NI(s),6.020150e-05
+Dehimi concentration bar,Dehimi (bar),CO2(s),6.212714e-13
+Dehimi concentration bar,Dehimi (bar),CH4(s),1.310417e-13
+Dehimi concentration bar,Dehimi (bar),CO(s),2.255980e-28
+Dehimi concentration bar,Dehimi (bar),H(s),2.883530e-08
+Dehimi concentration bar,Dehimi (bar),H2O(s),9.214578e-38
+Dehimi concentration bar,Dehimi (bar),CH3(s),1.038565e-14
+Dehimi concentration bar,Dehimi (bar),CH2(s),1.000528e-13
+Dehimi concentration bar,Dehimi (bar),CH(s),1.391587e-11
+Dehimi concentration bar,Dehimi (bar),C(s),9.999398e-01
+Dehimi concentration bar,Dehimi (bar),O(s),1.270809e-16
+Dehimi concentration bar,Dehimi (bar),OH(s),5.084593e-19
+Dehimi concentration bar,Dehimi (bar),HCO(s),2.832026e-11
+Janardhanan,Janardhanan,NI(s),5.010461e-01
+Janardhanan,Janardhanan,H(s),1.347182e-01
+Janardhanan,Janardhanan,O(s),6.897370e-05
+Janardhanan,Janardhanan,OH(s),5.106403e-07
+Janardhanan,Janardhanan,H2O(s),4.454009e-06
+Janardhanan,Janardhanan,C(s),3.373299e-05
+Janardhanan,Janardhanan,CH(s),1.340411e-11
+Janardhanan,Janardhanan,CH2(s),3.078015e-11
+Janardhanan,Janardhanan,CH3(s),4.497905e-11
+Janardhanan,Janardhanan,CH4(s),2.673172e-11
+Janardhanan,Janardhanan,CO(s),3.641276e-01
+Janardhanan,Janardhanan,CO2(s),3.849377e-07
+Janardhanan,Janardhanan,HCO(s),2.798409e-11
+Appari,Appari,NI(s),5.000547e-01
+Appari,Appari,H(s),1.356950e-01
+Appari,Appari,O(s),6.725520e-05
+Appari,Appari,OH(s),5.014021e-07
+Appari,Appari,H2O(s),4.448101e-06
+Appari,Appari,C(s),3.540657e-05
+Appari,Appari,CH(s),1.415864e-11
+Appari,Appari,CH2(s),3.242800e-11
+Appari,Appari,CH3(s),4.700730e-11
+Appari,Appari,CH4(s),2.796475e-11
+Appari,Appari,CO(s),3.641423e-01
+Appari,Appari,CO2(s),3.806916e-07
+Appari,Appari,HCO(s),2.743108e-11
+Appari,Appari,H2S(s),0.000000e+00
+Appari,Appari,SO2(s),0.000000e+00
+Appari,Appari,SH(s),0.000000e+00
+Appari,Appari,S(s),0.000000e+00
+Appari,Appari,SO(s),0.000000e+00
+Choi,Choi,NI(s),2.426992e-03
+Choi,Choi,H2O(s),5.225255e-09
+Choi,Choi,H(s),7.396241e-06
+Choi,Choi,COOH(s),1.644523e-13
+Choi,Choi,OH(s),4.574592e-08
+Choi,Choi,CO(s),1.273725e-04
+Choi,Choi,C(s),2.904614e-11
+Choi,Choi,CH3(s),1.446052e-12
+Choi,Choi,CH2(s),1.036186e-12
+Choi,Choi,CH(s),2.488021e-14
+Choi,Choi,CH4(s),1.896712e-12
+Choi,Choi,O(s),5.105448e-04
+Choi,Choi,CO2(s),3.639926e-08
+Choi,Choi,HCO(s),1.431935e-17
+Choi,Choi,C-C(s),9.969276e-01

@@ -1,0 +1,33 @@
+! Delgado_2015_Ni_52rxn - converted from NetSMOKE inputRN.dic
+! DRM over Ni catalyst, isothermal
+
+PLUG   ! Plug Flow Reactor
+TGIV   ! Fix Gas Temperature
+RTIME ON   ! Residence Time
+
+PRES 1.0   ! Pressure (atm)
+FLRT 0.076299   ! Mass Flow Rate (g/sec)
+TEMP 973   ! Temperature (K)
+
+DIAM 1   ! Diameter (cm)
+XEND 2.7   ! Ending Axial Position (cm)
+XSTR 0.0   ! Starting Axial Position (cm)
+
+! species property
+
+REAC CO2 0.020003   ! Reactant Mole Fraction
+REAC N2 0.960039   ! Reactant Mole Fraction
+REAC CH4 0.019958   ! Reactant Mole Fraction
+SURF NI(s) 1.0   ! Surface Site Fraction (all empty)
+
+! solver control
+
+ATOL 1.0E-10   ! Absolute Tolerance
+RTOL 1.0E-6   ! Relative Tolerance
+ADAP   ! Save Adaptive Points
+
+! misc
+
+GFAC 1.0   ! Gas Reaction Rate Multiplier
+SFAC 1.0   ! Surface Reaction Rate Multiplier
+END

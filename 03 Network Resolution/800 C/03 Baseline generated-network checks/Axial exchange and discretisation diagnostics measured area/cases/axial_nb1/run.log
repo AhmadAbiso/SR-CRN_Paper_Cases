@@ -1,0 +1,1477 @@
+NetSMOKE 2.0 -- Run started: 2026-12-25 00:47:13
+[FreshFBR] kinetics/ not present; running in-process CHEMKIN pre-processor from chemistry/ ...
+
+[CHEMKIN_PreProcessor] Generating kinetics from:
+    Thermodynamics : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_nb1\chemistry\thermo.ckt
+    Transport      : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_nb1\chemistry\transport.tra
+    Kinetics       : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_nb1\chemistry\homogeneous.kin
+    Output         : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_nb1\kinetics
+ * Reading kinetic file... 
+ * Reading thermodynamic file... 
+ * Analyzing thermodynamic file... 
+     number of species available: 21
+ * Reading transport file... 
+ * Fitting viscosity...
+ * Fitting thermal conductivity...
+ * Fitting mass diffusivity...
+ * Fitting thermal diffusion ratios...
+ * Transport properties fitted in: 0 s
+ * Looking for duplicate reactions... 
+ * Reactions correctly imported!
+ * Writing the interpreted kinetic file in XML format...
+ * Reading thermodynamic coefficients of species from XML file...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of third body reactions...
+ * Reading kinetic parameters of pressure-dependent reactions...
+ * Reading kinetic parameters of additional reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 2 /7 (28.5714%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 1 /7 (14.2857%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:        7
+ Total number of reactions:      1
+   Reversible reactions:         0 (0%)
+    * by thermodynamics:         0 (0%)
+    * by Arrhenius' law:         0 (0%)
+   Pressure dependent reactions: 0 (0%)
+    * fall-off reactions:        0 (0%)
+      ** lindemann form:         0 (0%)
+      ** troe form:              0 (0%)
+      ** sri form:               0 (0%)
+    * cabr reactions:            0 (0%)
+   Chebyshev reactions:          0 (0%)
+   Pressure-Log reactions:       0 (0%)
+   Ext-Pressure-Log reactions:   0 (0%)
+   Ext-Falloff reactions:        0 (0%)
+   Fit1 reactions:               0 (0%)
+   Janev-Langer reactions:       0 (0%)
+   Landau-Teller reactions:      0 (0%)
+ Negative frequency factors:     0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+    Surface        : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_nb1\chemistry\surface.kin
+ * Reading kinetic file... 
+ * Extracting 21 species from thermodynamic database: %%%%%%%%%%%%%%%%%%%%%
+ * Parsing 52 reactions: %%%%%%
+ * Looking for duplicate reactions... 
+ * Writing the interpreted kinetic file in XML format...
+ * Writing the summary of surface-phase kinetic mechanism...
+[CHEMKIN_PreProcessor] kinetics.surface.xml generated successfully.
+[CHEMKIN_PreProcessor] kinetics.xml generated successfully.
+
+[FreshFBR] CHEMKIN pre-processor done.
+ * Reading thermodynamic coefficients of species from XML file...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of third body reactions...
+ * Reading kinetic parameters of pressure-dependent reactions...
+ * Reading kinetic parameters of additional reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 2 /7 (28.5714%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 1 /7 (14.2857%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:        7
+ Total number of reactions:      1
+   Reversible reactions:         0 (0%)
+    * by thermodynamics:         0 (0%)
+    * by Arrhenius' law:         0 (0%)
+   Pressure dependent reactions: 0 (0%)
+    * fall-off reactions:        0 (0%)
+      ** lindemann form:         0 (0%)
+      ** troe form:              0 (0%)
+      ** sri form:               0 (0%)
+    * cabr reactions:            0 (0%)
+   Chebyshev reactions:          0 (0%)
+   Pressure-Log reactions:       0 (0%)
+   Ext-Pressure-Log reactions:   0 (0%)
+   Ext-Falloff reactions:        0 (0%)
+   Fit1 reactions:               0 (0%)
+   Janev-Langer reactions:       0 (0%)
+   Landau-Teller reactions:      0 (0%)
+ Negative frequency factors:     0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+Surface (catalytic) kinetics will be used
+Reading material description... 
+Reading site... 
+ * Reading thermodynamic coefficients of species from XML file...
+Reading number of species...
+Reading number of reactions...
+Reading irreversible...
+Reading reversible...
+Reading reversible thermodynamics...
+Reading reversible explicit...
+Reading stick reactions...
+Reading coverage dependent reactions...
+Reading Langmuir-Hinshelwood reactions...
+Reading Lumped reactions...
+Reading type of kinetic scheme...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of stick reactions...
+ * Reading kinetic parameters of coverage dependent reactions...
+ * Reading kinetic parameters of Langmuir-Hinshelwood reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 192 /1092 (17.5824%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 96 /1092 (8.79121%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:          21
+ Total number of reactions:        52
+   Reversible reactions:           0 (0%)
+    * by thermodynamics:           0 (0%)
+    * by Arrhenius' law:           0 (0%)
+   Stick reactions:                6 (11.5385%)
+   Coverage dependent reactions:   7 (13.4615%)
+   Langmuir-Hinshelwood reactions: 0 (0%)
+   Lumped reactions:               0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+Catalytic FBR input found (inputCatalyticFBR.dic): the reactor network will be GENERATED automatically.
+ * Reading transport properties from XML file...
+Loni's input generator is called!
+
+=== Catalytic FBR Input Summary ===
+  T_bed = 1073 K, P = 101325 Pa
+  m_gas = 0.000130808 kg/s
+  D_bed = 0.0508 m, H_bed = 0.2 m
+  d_p = 7e-05 m, rho_p = 2500 kg/m3
+  Catalyst mass = 0.486 kg, total area = 74.0664 m2
+  n_bubble = 1, splash fraction = 0.05, wake recycle = 0
+  [Generator] u_mf override: 0.00171803 -> 0.1 m/s (measured)
+  [Generator] @BedHeight override: H_mf forced to 0.2 m (inventory-derived H_mf ignored).
+  [Generator] Interphase diffusivity source=MixtureAveraged, D=0.0001764797322519089 m2/s at bed T/P; common scalar equimolar exchange
+
+=== Fluidization Parameters ===
+  rho_gas = 0.322739 kg/m3, mu_gas = 4.23362e-05 Pa·s
+  Ar = 1.51452, Re_mf = 0.000916788
+  u_mf = 0.1 m/s, u_0 = 0.2 m/s
+  epsilon_mf = 0.5, epsilon_e = 0.5
+  H_mf = 0.2 m, H_ex = 0.270745 m
+  delta_bubble = 0.261298
+  Q_e = 0.000202683 m3/s, Q_b = 0.000202683 m3/s
+  tau_emulsion = 1 s
+  tau_freeboard = 0.5 s
+  Bubble split (fraction to bubble path) = 0.5
+  Bubble segments:
+    [0] z~0.135373 m, d_b_unc=0.0295339 m, d_b=0.0295339 m, u_b=0.482705 m/s, tau=0.560891 s, K_bc=26.4704, K_ce=8.70526, K_be(series, scaled)=6.55088 1/s, V_seg=0.000143388 m3
+=== AxialCells catalytic FBR network written to inputRN.dic ===
+Reading solver options from input
+Options Reader is called
+Reading from the input file 
+
+
+
+
+Stream 1:
+Phase-> Gas, Temperature-> 1073 K, m-> 0.000130808 kg/s
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 2:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 3:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 70:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 72:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1000:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1001:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1003:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1004:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1005:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1002:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1006:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 71:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+[OK] ReadAndDraw returned
+
+
+
+The input reader memory is being released. The associated object is now destroyed. 
+
+
+Graph:
+E1 --> M1 R2 
+INPUT --> S1 
+M1 --> R1 
+M2 --> R3 
+OUTPUT --> 
+R1 --> S2 
+R2 --> M2 
+R3 --> R4 
+R4 --> OUTPUT 
+S1 --> E1 M1 
+S2 --> M2 E1 
+
+
+num_verts: 11
+num_edges: 13
+
+SCC condensation order: 7 6 5 4 3 2 1 0 
+
+
+Graph:
+E1 --> M1 R2 
+INPUT --> S1 
+M1 --> R1 
+M2 --> R3 
+OUTPUT --> 
+R1 --> S2 
+R2 --> M2 
+R3 --> R4 
+R4 --> OUTPUT 
+S1 --> E1 M1 
+S2 --> M2 E1 
+
+
+num_verts: 11
+num_edges: 13
+
+SCC condensation order: 7 6 5 4 3 2 1 0 
+Network source: AUTOMATICALLY GENERATED from inputCatalyticFBR.dic
+[CPPDEBUG] SCC 7 contains no real unit (pseudo SCC): skipped
+[CPPDEBUG] Solving SCC index 6 (SCC_number=8, order 1/8)
+[CPPDEBUG] About to call RN.Solve(tf) #1
+[DEBUG] ComputeOutput: S1
+[CPPDEBUG] RN.Solve returned for SCC 6
+[CPPDEBUG] Solving SCC index 5 (SCC_number=8, order 2/8)
+[CPPDEBUG] About to call RN.Solve(tf) #2
+
+
+
+E1 --> M1 R2 
+INPUT --> S1 
+M1 --> R1 
+M2 --> R3 
+OUTPUT --> 
+R1 --> 
+R2 --> M2 
+R3 --> R4 
+R4 --> OUTPUT 
+S1 --> E1 M1 
+S2 --> M2 E1 
+
+
+
+
+Processing unit E1
+
+Mass Flow rate address is: 000002B9D6B92D90 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92D18 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92CA0 and its value is: 1
+
+Processing unit M1
+
+Mass Flow rate address is: 000002B9D6B92BB0 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92D18 and its value is: 1
+
+Processing unit R1
+
+Mass Flow rate address is: 000002B9D6B92BB0 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92C28 and its value is: 1
+
+Processing unit S2
+
+Mass Flow rate address is: 000002B9D6B92C28 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92E08 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92C28 and its value is: 1
+
+Mass Flow rate address is: 000002B9D6B92CA0 and its value is: 1
+
+Here is the matrix:
+       1        0        0        0        0        0
+       0        1       -1        0        0        0
+       0       -1        0        1        0        0
+       0        0        0        1       -1        0
+       0        0        0        0 0.333333       -1
+       0        0       -1        0 0.666667        0
+
+
+Here is the RHS vector:
+6.5404e-05
+         0
+6.5404e-05
+         0
+         0
+         0
+
+
+Here is the RHS vector:
+ 6.5404e-05
+0.000130808
+0.000130808
+0.000196212
+0.000196212
+ 6.5404e-05
+
+Error: dot: can't open C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_nb1\SCC_folder\5: Permission denied
+
+ADDRESSES SAVED
+
+000002B9D6B92D90
+
+000002B9D6B92D18
+
+000002B9D6B92CA0
+
+000002B9D6B92BB0
+
+000002B9D6B92C28
+
+000002B9D6B92E08
+
+
+
+E1 --> M1 R2 
+INPUT --> S1 
+M1 --> 
+M2 --> R3 
+OUTPUT --> 
+R1 --> S2 
+R2 --> M2 
+R3 --> R4 
+R4 --> OUTPUT 
+S1 --> E1 M1 
+S2 --> M2 E1 
+
+
+
+[DEBUG] SCC 5: torn, setting unit order...
+[DEBUG] SCC 5: sanitized order_, size=4
+[DEBUG] SCC 5: computing first guess...
+[DEBUG] SCC 5: first pass ComputeOutputs...
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=0 inlet mfr=0.000196212
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.01645258e-09 max_scaled=1.368179616e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135439434e-08 max_scaled=6.117715918e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.116404253e-07 max_scaled=1.262229489e+12 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.156565284e-06 max_scaled=2.942912681e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.16968075e-05 max_scaled=3212479916 worst=7
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001117713936 max_scaled=2524201479 worst=7
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001150835457 max_scaled=58212891.27 worst=13
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.0111904327 max_scaled=6666351.558 worst=13
+[SURFPSR_INLET_RELAX] window=9 status=2 t=0.1146305792 max_scaled=43413964.41 worst=6
+[SURFPSR_INLET_RELAX] window=10 status=2 t=1.210580606 max_scaled=0.6077030182 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.21058 windows=10 max_scaled=0.607703 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.318747, mdot_out=0.000196, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.318747, mdot_out=0.000196, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.25420837e-05 mdot_in=0.000196212 mdot_out=0.000196212 mdot_surf_loss=-6.356980609e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[DEBUG] SCC 5: first pass done.
+Solution order is: 
+SEQSUB+
+OSppNLS
+
+Order of resolution SEQSUB+:
+R1 S2 E1 M1 
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000198573731
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016451201e-09 max_scaled=1.368137146e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13539767e-08 max_scaled=6.084195583e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.119440912e-07 max_scaled=4.51237478e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.138944572e-06 max_scaled=3.379286869e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118299395e-05 max_scaled=2379450719 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001123235836 max_scaled=188196941.5 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001188431645 max_scaled=4.677672437 worst=13
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.7201924595 max_scaled=0.01235748617 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.720192 windows=8 max_scaled=0.0123575 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000002 (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000002, bulk=0.000000, tau=0.311750, mdot_out=0.000199, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.311750, mdot_out=0.000199, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.190532684e-05 mdot_in=0.000198573731 mdot_out=0.000198573731 mdot_surf_loss=5.689042772e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450823e-09 max_scaled=1.368127951e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135387769e-08 max_scaled=6.08211416e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121222617e-07 max_scaled=4.293626092e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.131166401e-06 max_scaled=3.419162901e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.151744773e-05 max_scaled=2033641208 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001122352928 max_scaled=114709161 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001124881958 max_scaled=1672.918924 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.378818906 max_scaled=0.08440260912 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.378819 windows=8 max_scaled=0.0844026 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.307699, mdot_out=0.000201, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.307699, mdot_out=0.000201, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000200671899
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450823e-09 max_scaled=1.368127951e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135387769e-08 max_scaled=6.08211416e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121222617e-07 max_scaled=4.293626092e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.131166401e-06 max_scaled=3.419162901e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.151744773e-05 max_scaled=2033641208 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001122352928 max_scaled=114709161 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001124881958 max_scaled=1672.918924 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.378818906 max_scaled=0.08440260912 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.378819 windows=8 max_scaled=0.0844026 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.307699, mdot_out=0.000201, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.307699, mdot_out=0.000201, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.174657742e-05 mdot_in=0.000200671899 mdot_out=0.000200671899 mdot_surf_loss=-9.597904725e-17
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450683e-09 max_scaled=1.368125311e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135384866e-08 max_scaled=6.081699157e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121584724e-07 max_scaled=4.252413128e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.133091533e-06 max_scaled=3.446441319e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.19443869e-05 max_scaled=1894948194 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001125787763 max_scaled=97417855.4 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001340673642 max_scaled=420.6654635 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.9163239959 max_scaled=0.03196323576 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.916324 windows=8 max_scaled=0.0319632 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.305168, mdot_out=0.000202, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.305168, mdot_out=0.000202, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002022012362
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450683e-09 max_scaled=1.368125311e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135384866e-08 max_scaled=6.081699157e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121584724e-07 max_scaled=4.252413128e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.133091533e-06 max_scaled=3.446441319e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.19443869e-05 max_scaled=1894948194 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001125787763 max_scaled=97417855.4 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001340673642 max_scaled=420.6654635 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.9163239959 max_scaled=0.03196323576 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.916324 windows=8 max_scaled=0.0319632 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.305168, mdot_out=0.000202, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.305168, mdot_out=0.000202, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.170529816e-05 mdot_in=0.0002022012362 mdot_out=0.0002022012362 mdot_surf_loss=-6.250375773e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450668e-09 max_scaled=1.368124368e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383881e-08 max_scaled=6.081454355e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121791819e-07 max_scaled=4.228165359e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.134106179e-06 max_scaled=3.458203139e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.160457814e-05 max_scaled=1901069754 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001154960934 max_scaled=85420892.39 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001144729657 max_scaled=124.4002771 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.149308575 max_scaled=0.01236631037 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.14931 windows=8 max_scaled=0.0123663 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.303532, mdot_out=0.000203, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.303532, mdot_out=0.000203, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002032547432
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450668e-09 max_scaled=1.368124368e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383881e-08 max_scaled=6.081454355e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121791819e-07 max_scaled=4.228165359e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.134106179e-06 max_scaled=3.458203139e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.160457814e-05 max_scaled=1901069754 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001154960934 max_scaled=85420892.39 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001144729657 max_scaled=124.4002771 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.149308575 max_scaled=0.01236631037 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.14931 windows=8 max_scaled=0.0123663 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000002, bulk=0.000000, tau=0.303532, mdot_out=0.000203, surface_mass_ratio=0.000001, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.303532, mdot_out=0.000203, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169434233e-05 mdot_in=0.0002032547432 mdot_out=0.0002032547432 mdot_surf_loss=7.268911293e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450622e-09 max_scaled=1.368123964e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383425e-08 max_scaled=6.081285954e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121931798e-07 max_scaled=4.211524809e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.134758974e-06 max_scaled=3.464650352e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.20294015e-05 max_scaled=1852660809 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001163003955 max_scaled=82003330.98 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001149909344 max_scaled=126.3943095 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.154508981 max_scaled=0.03435698077 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.15451 windows=8 max_scaled=0.034357 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.302459, mdot_out=0.000204, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.302459, mdot_out=0.000204, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002039660914
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450622e-09 max_scaled=1.368123964e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383425e-08 max_scaled=6.081285954e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.121931798e-07 max_scaled=4.211524809e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.134758974e-06 max_scaled=3.464650352e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.20294015e-05 max_scaled=1852660809 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001163003955 max_scaled=82003330.98 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001149909344 max_scaled=126.3943095 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.154508981 max_scaled=0.03435698077 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.15451 windows=8 max_scaled=0.034357 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000003, mass=0.000000, gamma=0.000000, surf=0.000005, bulk=0.000000, tau=0.302459, mdot_out=0.000204, surface_mass_ratio=0.000004, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.302459, mdot_out=0.000204, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16914003e-05 mdot_in=0.0002039660914 mdot_out=0.0002039660914 mdot_surf_loss=1.634353395e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450626e-09 max_scaled=1.368123744e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383213e-08 max_scaled=6.081171599e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122026151e-07 max_scaled=4.200261508e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135190498e-06 max_scaled=3.46859444e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.130835532e-05 max_scaled=1921287833 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.00011632253 max_scaled=81187915.64 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001149498932 max_scaled=126.3401133 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.154096928 max_scaled=0.008770715701 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.1541 windows=8 max_scaled=0.00877072 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301750, mdot_out=0.000204, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301750, mdot_out=0.000204, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002044427432
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450626e-09 max_scaled=1.368123744e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383213e-08 max_scaled=6.081171599e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122026151e-07 max_scaled=4.200261508e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135190498e-06 max_scaled=3.46859444e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.130835532e-05 max_scaled=1921287833 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.00011632253 max_scaled=81187915.64 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001149498932 max_scaled=126.3401133 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.154096928 max_scaled=0.008770715701 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.1541 windows=8 max_scaled=0.00877072 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000002, mass=0.000000, gamma=0.000000, surf=0.000004, bulk=0.000000, tau=0.301750, mdot_out=0.000204, surface_mass_ratio=0.000002, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301750, mdot_out=0.000204, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16906045e-05 mdot_in=0.0002044427432 mdot_out=0.0002044427432 mdot_surf_loss=-1.274277103e-15
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450611e-09 max_scaled=1.368123618e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383074e-08 max_scaled=6.081094853e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122089278e-07 max_scaled=4.192723401e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135477104e-06 max_scaled=3.471128661e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.161232883e-05 max_scaled=1889453554 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001134292308 max_scaled=87420614.73 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001217028417 max_scaled=426.2606842 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.22189653 max_scaled=0.002371210272 worst=12
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.2219 windows=8 max_scaled=0.00237121 worst=12
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301280, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301280, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002047611655
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450611e-09 max_scaled=1.368123618e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135383074e-08 max_scaled=6.081094853e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122089278e-07 max_scaled=4.192723401e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135477104e-06 max_scaled=3.471128661e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.161232883e-05 max_scaled=1889453554 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001134292308 max_scaled=87420614.73 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001217028417 max_scaled=426.2606842 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.22189653 max_scaled=0.002371210272 worst=12
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.2219 windows=8 max_scaled=0.00237121 worst=12
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301280, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.301280, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169038823e-05 mdot_in=0.0002047611655 mdot_out=0.0002047611655 mdot_surf_loss=-4.51311939e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450601e-09 max_scaled=1.368123538e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382986e-08 max_scaled=6.081043601e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122131378e-07 max_scaled=4.187699699e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135667754e-06 max_scaled=3.472791911e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.149474026e-05 max_scaled=1901010171 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001115088045 max_scaled=92006880.07 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001129530087 max_scaled=445.2909185 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.9559666904 max_scaled=0.01606877552 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.955967 windows=8 max_scaled=0.0160688 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300967, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300967, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002049736249
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450601e-09 max_scaled=1.368123538e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382986e-08 max_scaled=6.081043601e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122131378e-07 max_scaled=4.187699699e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135667754e-06 max_scaled=3.472791911e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.149474026e-05 max_scaled=1901010171 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001115088045 max_scaled=92006880.07 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001129530087 max_scaled=445.2909185 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.9559666904 max_scaled=0.01606877552 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.955967 windows=8 max_scaled=0.0160688 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300967, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300967, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169032927e-05 mdot_in=0.0002049736249 mdot_out=0.0002049736249 mdot_surf_loss=2.210235636e-15
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450573e-09 max_scaled=1.368123491e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13538291e-08 max_scaled=6.081009432e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122159438e-07 max_scaled=4.184355132e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135794686e-06 max_scaled=3.473893429e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.15645585e-05 max_scaled=1893793500 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001116492796 max_scaled=91470985.75 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001137796701 max_scaled=414.4805856 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.07386025 max_scaled=0.009099210884 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.07386 windows=8 max_scaled=0.00909921 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300759, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300759, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000205115313
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450573e-09 max_scaled=1.368123491e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13538291e-08 max_scaled=6.081009432e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122159438e-07 max_scaled=4.184355132e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135794686e-06 max_scaled=3.473893429e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.15645585e-05 max_scaled=1893793500 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001116492796 max_scaled=91470985.75 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001137796701 max_scaled=414.4805856 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.07386025 max_scaled=0.009099210884 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.07386 windows=8 max_scaled=0.00909921 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300759, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300759, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169031317e-05 mdot_in=0.000205115313 mdot_out=0.000205115313 mdot_surf_loss=1.140061248e-15
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450605e-09 max_scaled=1.368123448e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382902e-08 max_scaled=6.080986661e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122178116e-07 max_scaled=4.18212909e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135879216e-06 max_scaled=3.474625607e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.155718367e-05 max_scaled=1894456917 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001120570023 max_scaled=90332398.91 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001138438391 max_scaled=405.5463189 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.9183143901 max_scaled=0.0119434331 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.918314 windows=8 max_scaled=0.0119434 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300621, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300621, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000205209785
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450605e-09 max_scaled=1.368123448e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382902e-08 max_scaled=6.080986661e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122178116e-07 max_scaled=4.18212909e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135879216e-06 max_scaled=3.474625607e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.155718367e-05 max_scaled=1894456917 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001120570023 max_scaled=90332398.91 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001138438391 max_scaled=405.5463189 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.9183143901 max_scaled=0.0119434331 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.918314 windows=8 max_scaled=0.0119434 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000002, bulk=0.000000, tau=0.300621, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300621, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169030876e-05 mdot_in=0.000205209785 mdot_out=0.000205209785 mdot_surf_loss=1.208217631e-15
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450591e-09 max_scaled=1.368123427e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382868e-08 max_scaled=6.080971489e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122190566e-07 max_scaled=4.18064667e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135935538e-06 max_scaled=3.475113116e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.155239432e-05 max_scaled=1894891151 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001127134689 max_scaled=88639759.2 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001157905845 max_scaled=346.3982852 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.162537469 max_scaled=0.007849405162 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.16254 windows=8 max_scaled=0.00784941 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300528, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300528, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002052727699
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450591e-09 max_scaled=1.368123427e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382868e-08 max_scaled=6.080971489e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122190566e-07 max_scaled=4.18064667e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135935538e-06 max_scaled=3.475113116e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.155239432e-05 max_scaled=1894891151 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001127134689 max_scaled=88639759.2 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001157905845 max_scaled=346.3982852 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.162537469 max_scaled=0.007849405162 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.16254 windows=8 max_scaled=0.00784941 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.300528, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300528, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169030756e-05 mdot_in=0.0002052727699 mdot_out=0.0002052727699 mdot_surf_loss=5.413353867e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450609e-09 max_scaled=1.368123408e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382868e-08 max_scaled=6.080961378e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122198861e-07 max_scaled=4.17965926e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135973074e-06 max_scaled=3.475437946e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.119619398e-05 max_scaled=1931989924 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001169374243 max_scaled=78737767.67 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001168446282 max_scaled=126.8478209 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.173120067 max_scaled=0.01659006413 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17312 windows=8 max_scaled=0.0165901 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300467, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300467, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053147608
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450609e-09 max_scaled=1.368123408e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382868e-08 max_scaled=6.080961378e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122198861e-07 max_scaled=4.17965926e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135973074e-06 max_scaled=3.475437946e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.119619398e-05 max_scaled=1931989924 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001169374243 max_scaled=78737767.67 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001168446282 max_scaled=126.8478209 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.173120067 max_scaled=0.01659006413 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17312 windows=8 max_scaled=0.0165901 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.300467, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300467, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169030723e-05 mdot_in=0.0002053147608 mdot_out=0.0002053147608 mdot_surf_loss=9.676507644e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.01645059e-09 max_scaled=1.368123402e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382841e-08 max_scaled=6.08095464e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122204388e-07 max_scaled=4.179001415e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135998085e-06 max_scaled=3.475654413e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.119303085e-05 max_scaled=1932313949 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001169764455 max_scaled=78623628.97 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001169688086 max_scaled=126.743376 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.174366839 max_scaled=0.009124169071 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17437 windows=8 max_scaled=0.00912417 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300426, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300426, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053427551
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.01645059e-09 max_scaled=1.368123402e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382841e-08 max_scaled=6.08095464e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122204388e-07 max_scaled=4.179001415e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135998085e-06 max_scaled=3.475654413e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.119303085e-05 max_scaled=1932313949 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001169764455 max_scaled=78623628.97 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001169688086 max_scaled=126.743376 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.174366839 max_scaled=0.009124169071 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17437 windows=8 max_scaled=0.00912417 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000003, bulk=0.000000, tau=0.300426, mdot_out=0.000205, surface_mass_ratio=0.000002, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300426, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169030714e-05 mdot_in=0.0002053427551 mdot_out=0.0002053427551 mdot_surf_loss=4.336540615e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450583e-09 max_scaled=1.368123396e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382829e-08 max_scaled=6.080950149e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122208077e-07 max_scaled=4.178562913e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136014766e-06 max_scaled=3.475798743e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.119092199e-05 max_scaled=1932530196 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170029783 max_scaled=78546510.24 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001170530262 max_scaled=126.6815986 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.175212383 max_scaled=0.006869158724 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17521 windows=8 max_scaled=0.00686916 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300399, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300399, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000205361418
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450583e-09 max_scaled=1.368123396e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382829e-08 max_scaled=6.080950149e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122208077e-07 max_scaled=4.178562913e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136014766e-06 max_scaled=3.475798743e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.119092199e-05 max_scaled=1932530196 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170029783 max_scaled=78546510.24 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001170530262 max_scaled=126.6815986 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.175212383 max_scaled=0.006869158724 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17521 windows=8 max_scaled=0.00686916 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000002, bulk=0.000000, tau=0.300399, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300399, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.169030711e-05 mdot_in=0.000205361418 mdot_out=0.000205361418 mdot_surf_loss=3.086308105e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450599e-09 max_scaled=1.368123388e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382837e-08 max_scaled=6.080947155e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122210525e-07 max_scaled=4.178270938e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136025871e-06 max_scaled=3.475894902e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118952049e-05 max_scaled=1932673966 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170208545 max_scaled=78494733.82 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001171097044 max_scaled=126.5925274 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.175781432 max_scaled=0.01168661748 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17578 windows=8 max_scaled=0.0116866 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300381, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300381, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053738599
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450599e-09 max_scaled=1.368123388e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382837e-08 max_scaled=6.080947155e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122210525e-07 max_scaled=4.178270938e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136025871e-06 max_scaled=3.475894902e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118952049e-05 max_scaled=1932673966 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170208545 max_scaled=78494733.82 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001171097044 max_scaled=126.5925274 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.175781432 max_scaled=0.01168661748 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17578 windows=8 max_scaled=0.0116866 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.300381, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300381, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053738599 mdot_out=0.0002053738599 mdot_surf_loss=-2.389169419e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.01645059e-09 max_scaled=1.368123387e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382828e-08 max_scaled=6.080945159e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122212164e-07 max_scaled=4.178076144e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136033282e-06 max_scaled=3.475959034e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.11885844e-05 max_scaled=1932770034 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170328941 max_scaled=78459970.89 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001171478248 max_scaled=126.5494919 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.143738906 max_scaled=0.00465872557 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.14374 windows=8 max_scaled=0.00465873 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300368, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300368, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053821546
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.01645059e-09 max_scaled=1.368123387e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382828e-08 max_scaled=6.080945159e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122212164e-07 max_scaled=4.178076144e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136033282e-06 max_scaled=3.475959034e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.11885844e-05 max_scaled=1932770034 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170328941 max_scaled=78459970.89 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001171478248 max_scaled=126.5494919 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.143738906 max_scaled=0.00465872557 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.14374 windows=8 max_scaled=0.00465873 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300368, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300368, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053821546 mdot_out=0.0002053821546 mdot_surf_loss=-6.299948413e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450606e-09 max_scaled=1.368123381e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382838e-08 max_scaled=6.080943828e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122213258e-07 max_scaled=4.177946251e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136038228e-06 max_scaled=3.476001809e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118796001e-05 max_scaled=1932834129 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.000117040965 max_scaled=78436707.7 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117173364 max_scaled=126.530595 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176420575 max_scaled=0.003829962643 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17642 windows=8 max_scaled=0.00382996 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300360, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300360, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053876843
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450606e-09 max_scaled=1.368123381e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382838e-08 max_scaled=6.080943828e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122213258e-07 max_scaled=4.177946251e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136038228e-06 max_scaled=3.476001809e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118796001e-05 max_scaled=1932834129 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.000117040965 max_scaled=78436707.7 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117173364 max_scaled=126.530595 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176420575 max_scaled=0.003829962643 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17642 windows=8 max_scaled=0.00382996 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000004, mass=0.000000, gamma=0.000000, surf=0.000006, bulk=0.000000, tau=0.300360, mdot_out=0.000205, surface_mass_ratio=0.000004, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300360, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053876843 mdot_out=0.0002053876843 mdot_surf_loss=9.850883759e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450609e-09 max_scaled=1.368123379e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13538284e-08 max_scaled=6.080942941e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122213982e-07 max_scaled=4.177859826e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136041514e-06 max_scaled=3.476030285e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.11875465e-05 max_scaled=1932876568 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170463444 max_scaled=78421204.97 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117190394 max_scaled=126.4860644 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176591555 max_scaled=0.005730677124 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17659 windows=8 max_scaled=0.00573068 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300355, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300355, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053913708
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450609e-09 max_scaled=1.368123379e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13538284e-08 max_scaled=6.080942941e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122213982e-07 max_scaled=4.177859826e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136041514e-06 max_scaled=3.476030285e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.11875465e-05 max_scaled=1932876568 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170463444 max_scaled=78421204.97 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117190394 max_scaled=126.4860644 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176591555 max_scaled=0.005730677124 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17659 windows=8 max_scaled=0.00573068 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.300355, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300355, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053913708 mdot_out=0.0002053913708 mdot_surf_loss=1.163846709e-15
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450624e-09 max_scaled=1.368123375e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382852e-08 max_scaled=6.08094235e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122214466e-07 max_scaled=4.177802158e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136043712e-06 max_scaled=3.476049294e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118726722e-05 max_scaled=1932905252 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.000117049974 max_scaled=78410778.63 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172018597 max_scaled=126.4797061 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176706672 max_scaled=0.00414184149 worst=12
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17671 windows=8 max_scaled=0.00414184 worst=12
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300351, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300351, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053938285
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450624e-09 max_scaled=1.368123375e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382852e-08 max_scaled=6.08094235e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122214466e-07 max_scaled=4.177802158e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136043712e-06 max_scaled=3.476049294e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118726722e-05 max_scaled=1932905252 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.000117049974 max_scaled=78410778.63 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172018597 max_scaled=126.4797061 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176706672 max_scaled=0.00414184149 worst=12
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17671 windows=8 max_scaled=0.00414184 worst=12
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000003, mass=0.000000, gamma=0.000000, surf=0.000005, bulk=0.000000, tau=0.300351, mdot_out=0.000205, surface_mass_ratio=0.000003, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300351, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053938285 mdot_out=0.0002053938285 mdot_surf_loss=-2.572161903e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450596e-09 max_scaled=1.368123381e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382828e-08 max_scaled=6.080941956e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122214792e-07 max_scaled=4.177763621e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136045175e-06 max_scaled=3.476061958e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118708426e-05 max_scaled=1932924027 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170523679 max_scaled=78403883.31 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172094304 max_scaled=126.4524696 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176782681 max_scaled=0.0104175571 worst=12
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17678 windows=8 max_scaled=0.0104176 worst=12
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300349, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300349, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000205395467
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450596e-09 max_scaled=1.368123381e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382828e-08 max_scaled=6.080941956e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122214792e-07 max_scaled=4.177763621e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136045175e-06 max_scaled=3.476061958e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118708426e-05 max_scaled=1932924027 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170523679 max_scaled=78403883.31 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172094304 max_scaled=126.4524696 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176782681 max_scaled=0.0104175571 worst=12
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17678 windows=8 max_scaled=0.0104176 worst=12
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300349, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300349, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.000205395467 mdot_out=0.000205395467 mdot_surf_loss=-7.669937037e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450596e-09 max_scaled=1.36812338e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382827e-08 max_scaled=6.080941694e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215007e-07 max_scaled=4.177738024e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136046147e-06 max_scaled=3.476070392e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118696362e-05 max_scaled=1932936400 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170539432 max_scaled=78399331.74 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172144405 max_scaled=126.466702 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.161214892 max_scaled=0.004178039341 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.16121 windows=8 max_scaled=0.00417804 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300347, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300347, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053965593
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450596e-09 max_scaled=1.36812338e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382827e-08 max_scaled=6.080941694e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215007e-07 max_scaled=4.177738024e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136046147e-06 max_scaled=3.476070392e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118696362e-05 max_scaled=1932936400 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170539432 max_scaled=78399331.74 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172144405 max_scaled=126.466702 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.161214892 max_scaled=0.004178039341 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.16121 windows=8 max_scaled=0.00417804 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.300347, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300347, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053965593 mdot_out=0.0002053965593 mdot_surf_loss=2.39603944e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450602e-09 max_scaled=1.368123379e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382832e-08 max_scaled=6.080941518e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215149e-07 max_scaled=4.177720958e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136046799e-06 max_scaled=3.476076027e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118687958e-05 max_scaled=1932945039 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170550374 max_scaled=78396202.05 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117217876 max_scaled=126.4900739 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176867475 max_scaled=0.008116682792 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17687 windows=8 max_scaled=0.00811668 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053972875
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450602e-09 max_scaled=1.368123379e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382832e-08 max_scaled=6.080941518e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215149e-07 max_scaled=4.177720958e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136046799e-06 max_scaled=3.476076027e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118687958e-05 max_scaled=1932945039 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170550374 max_scaled=78396202.05 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117217876 max_scaled=126.4900739 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176867475 max_scaled=0.008116682792 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17687 windows=8 max_scaled=0.00811668 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000003, mass=0.000000, gamma=0.000000, surf=0.000005, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000003, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053972875 mdot_out=0.0002053972875 mdot_surf_loss=9.619545556e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450607e-09 max_scaled=1.368123377e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382836e-08 max_scaled=6.080941401e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215247e-07 max_scaled=4.177709528e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047234e-06 max_scaled=3.476079783e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118682457e-05 max_scaled=1932950690 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170557572 max_scaled=78394136.87 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117220151 max_scaled=126.4664014 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176890316 max_scaled=0.002892576461 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17689 windows=8 max_scaled=0.00289258 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053977729
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450607e-09 max_scaled=1.368123377e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382836e-08 max_scaled=6.080941401e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215247e-07 max_scaled=4.177709528e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047234e-06 max_scaled=3.476079783e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118682457e-05 max_scaled=1932950690 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170557572 max_scaled=78394136.87 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00117220151 max_scaled=126.4664014 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176890316 max_scaled=0.002892576461 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17689 windows=8 max_scaled=0.00289258 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000002, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000001, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300346, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053977729 mdot_out=0.0002053977729 mdot_surf_loss=-3.22475229e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450589e-09 max_scaled=1.368123381e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382821e-08 max_scaled=6.080941324e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215312e-07 max_scaled=4.177701886e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047523e-06 max_scaled=3.476082286e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.11867885e-05 max_scaled=1932954391 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170562292 max_scaled=78392777.53 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172216547 max_scaled=126.4714122 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176905414 max_scaled=0.001427042927 worst=3
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17691 windows=8 max_scaled=0.00142704 worst=3
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053980966
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450589e-09 max_scaled=1.368123381e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382821e-08 max_scaled=6.080941324e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215312e-07 max_scaled=4.177701886e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047523e-06 max_scaled=3.476082286e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.11867885e-05 max_scaled=1932954391 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170562292 max_scaled=78392777.53 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172216547 max_scaled=126.4714122 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176905414 max_scaled=0.001427042927 worst=3
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17691 windows=8 max_scaled=0.00142704 worst=3
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000002, mass=0.000000, gamma=0.000000, surf=0.000004, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000003, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053980966 mdot_out=0.0002053980966 mdot_surf_loss=5.226845924e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450564e-09 max_scaled=1.368123387e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.1353828e-08 max_scaled=6.080941273e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215358e-07 max_scaled=4.17769673e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047717e-06 max_scaled=3.47608396e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118676841e-05 max_scaled=1932956430 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170565034 max_scaled=78391958.06 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172225568 max_scaled=126.4586051 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.17691447 max_scaled=0.01178289696 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17691 windows=8 max_scaled=0.0117829 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0002053983123
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450564e-09 max_scaled=1.368123387e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.1353828e-08 max_scaled=6.080941273e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215358e-07 max_scaled=4.17769673e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047717e-06 max_scaled=3.47608396e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118676841e-05 max_scaled=1932956430 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170565034 max_scaled=78391958.06 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172225568 max_scaled=126.4586051 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.17691447 max_scaled=0.01178289696 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17691 windows=8 max_scaled=0.0117829 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=6.16903071e-05 mdot_in=0.0002053983123 mdot_out=0.0002053983123 mdot_surf_loss=-6.804002479e-16
+[DEBUG] ComputeOutput: S2
+[DEBUG] ComputeOutput: E1
+[DEBUG] ComputeOutput: M1
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450598e-09 max_scaled=1.368123379e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135382828e-08 max_scaled=6.080941237e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.122215384e-07 max_scaled=4.177693421e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.136047848e-06 max_scaled=3.47608508e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.118674777e-05 max_scaled=1932958573 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001170567619 max_scaled=78391248.14 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001172233222 max_scaled=126.4615964 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.176922155 max_scaled=0.005076551897 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.17692 windows=8 max_scaled=0.00507655 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.300345, mdot_out=0.000205, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+
+TIME FOR SEQSUB+: 908 ms
+[CPPDEBUG] RN.Solve returned for SCC 5
+[CPPDEBUG] Solving SCC index 4 (SCC_number=8, order 3/8)
+[CPPDEBUG] About to call RN.Solve(tf) #3
+[DEBUG] ComputeOutput: R2
+[CPPDEBUG] RN.Solve returned for SCC 4
+[CPPDEBUG] Solving SCC index 3 (SCC_number=8, order 4/8)
+[CPPDEBUG] About to call RN.Solve(tf) #4
+[DEBUG] ComputeOutput: M2
+[CPPDEBUG] RN.Solve returned for SCC 3
+[CPPDEBUG] Solving SCC index 2 (SCC_number=8, order 5/8)
+[CPPDEBUG] About to call RN.Solve(tf) #5
+[DEBUG] ComputeOutput: R3
+[SURFPSR_DIAG] R3 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.0001308078562
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016448414e-09 max_scaled=1.368060936e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13532016e-08 max_scaled=6.040438249e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.120862994e-07 max_scaled=2.47032146e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.125699044e-06 max_scaled=4.199002532e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.127398715e-05 max_scaled=1590169816 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.000112529091 max_scaled=10187621.78 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001442295103 max_scaled=0.01364602072 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.0014423 windows=7 max_scaled=0.013646 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.100000, mdot_out=0.000131, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.100000, mdot_out=0.000131, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R3 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.308078562e-05 mdot_in=0.0001308078562 mdot_out=0.0001308078562 mdot_surf_loss=1.121453077e-16
+[CPPDEBUG] RN.Solve returned for SCC 2
+[CPPDEBUG] Solving SCC index 1 (SCC_number=8, order 6/8)
+[CPPDEBUG] About to call RN.Solve(tf) #6
+[DEBUG] ComputeOutput: R4
+[CPPDEBUG] RN.Solve returned for SCC 1
+[CPPDEBUG] SCC 0 contains no real unit (pseudo SCC): skipped
+[CPPDEBUG] Solved 6 SCC(s) with real units
+[CPPDEBUG] All 13 streams are known after the SCC solution phase.
+
+Generating summary file for each reactor...
+
+Generating Streams summary file...
+
+
+ FINAL PRINT STREAMS! 
+
+
+
+
+Stream 1:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 2:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 3:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 70:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0001308078562
+MassFractionGas:
+0.04093383215 0.09027107255 0.06822805379 0.002893548748 0.00901249276 9.895514639e-20 0.788661 
+
+
+Stream 72:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0001308078562
+MassFractionGas:
+0.04008796661 0.08636231823 0.07219264678 0.003033373544 0.009662694842 1.13305891e-19 0.788661 
+
+
+Stream 1000:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0002053984562
+MassFractionGas:
+0.04930990867 0.1251258383 0.0314202977 0.001332533438 0.004150421855 4.557069983e-20 0.788661 
+
+
+Stream 1001:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0002053983123
+MassFractionGas:
+0.03942206813 0.08398027748 0.07487133615 0.00317529006 0.009890028185 1.085902883e-19 0.788661 
+
+
+Stream 1003:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0001369322082
+MassFractionGas:
+0.03942206813 0.08398027748 0.07487133615 0.00317529006 0.009890028185 1.085902883e-19 0.788661 
+
+
+Stream 1004:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0001399944562
+MassFractionGas:
+0.04596945801 0.1112254609 0.04609954435 0.00195507964 0.006089457146 6.686087183e-20 0.788661 
+
+
+Stream 1005:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.234175204e-05
+MassFractionGas:
+0.04259410941 0.09717986508 0.0609321462 0.00258412963 0.008048749686 8.837346388e-20 0.788661 
+
+
+Stream 1002:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.846610411e-05
+MassFractionGas:
+0.03942206813 0.08398027748 0.07487133615 0.00317529006 0.009890028185 1.085902883e-19 0.788661 
+
+
+Stream 1006:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.234175204e-05
+MassFractionGas:
+0.04259410941 0.09717986508 0.0609321462 0.00258412963 0.008048749686 8.837346388e-20 0.788661 
+
+
+Stream 71:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.0001308078562
+MassFractionGas:
+0.04008796661 0.08636231823 0.07219264678 0.003033373544 0.009662694842 1.13305891e-19 0.788661 
+
+
+
+
+
+Run finished: 2026-12-25 00:47:15  |  Elapsed: 1.4 s
+
+FINISH DESTRUCTION OF RN

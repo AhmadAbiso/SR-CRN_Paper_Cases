@@ -1,0 +1,47 @@
+// High-conversion matched Delgado 2015 cross-platform case: 1073 K, 1 atm, A=0.1 m2, 10/10/80 mol% CH4/CO2/N2
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 2
+}
+@Reactor R1 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area    0.1
+    Energy         Isothermal
+    Temperature    1073 K
+    Length         3.1831 m
+    Diameter       0.010 m
+    Inlet_stream   1
+    Outlet_stream  2
+}
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   1073 K
+    MassFraction  CH4  0.0564558961
+                  CO2  0.1548762320
+                  N2   0.7886678719;
+}
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+    @surfPFROdeOptions sPFROdeOpts;
+    @surfPFRDaeOptions sPFRDaeOpts;
+}
+@Dictionary sPFROdeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}
+@Dictionary sPFRDaeOpts {
+    @RelativeTolerance 1.0e-8;
+    @AbsoluteTolerance 1.0e-12;
+    @MaximumNumberOfSteps 2000000;
+}

@@ -1,0 +1,629 @@
+NetSMOKE 2.0 -- Run started: 2026-12-25 00:46:47
+[FreshFBR] kinetics/ not present; running in-process CHEMKIN pre-processor from chemistry/ ...
+
+[CHEMKIN_PreProcessor] Generating kinetics from:
+    Thermodynamics : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_kbe0\chemistry\thermo.ckt
+    Transport      : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_kbe0\chemistry\transport.tra
+    Kinetics       : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_kbe0\chemistry\homogeneous.kin
+    Output         : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_kbe0\kinetics
+ * Reading kinetic file... 
+ * Reading thermodynamic file... 
+ * Analyzing thermodynamic file... 
+     number of species available: 21
+ * Reading transport file... 
+ * Fitting viscosity...
+ * Fitting thermal conductivity...
+ * Fitting mass diffusivity...
+ * Fitting thermal diffusion ratios...
+ * Transport properties fitted in: 0 s
+ * Looking for duplicate reactions... 
+ * Reactions correctly imported!
+ * Writing the interpreted kinetic file in XML format...
+ * Reading thermodynamic coefficients of species from XML file...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of third body reactions...
+ * Reading kinetic parameters of pressure-dependent reactions...
+ * Reading kinetic parameters of additional reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 2 /7 (28.5714%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 1 /7 (14.2857%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:        7
+ Total number of reactions:      1
+   Reversible reactions:         0 (0%)
+    * by thermodynamics:         0 (0%)
+    * by Arrhenius' law:         0 (0%)
+   Pressure dependent reactions: 0 (0%)
+    * fall-off reactions:        0 (0%)
+      ** lindemann form:         0 (0%)
+      ** troe form:              0 (0%)
+      ** sri form:               0 (0%)
+    * cabr reactions:            0 (0%)
+   Chebyshev reactions:          0 (0%)
+   Pressure-Log reactions:       0 (0%)
+   Ext-Pressure-Log reactions:   0 (0%)
+   Ext-Falloff reactions:        0 (0%)
+   Fit1 reactions:               0 (0%)
+   Janev-Langer reactions:       0 (0%)
+   Landau-Teller reactions:      0 (0%)
+ Negative frequency factors:     0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+    Surface        : C:\Users\Administrator\NetSMOKE\build_tmp\doc_sync_20261225_b\diag_work\cases\axial_kbe0\chemistry\surface.kin
+ * Reading kinetic file... 
+ * Extracting 21 species from thermodynamic database: %%%%%%%%%%%%%%%%%%%%%
+ * Parsing 52 reactions: %%%%%%
+ * Looking for duplicate reactions... 
+ * Writing the interpreted kinetic file in XML format...
+ * Writing the summary of surface-phase kinetic mechanism...
+[CHEMKIN_PreProcessor] kinetics.surface.xml generated successfully.
+[CHEMKIN_PreProcessor] kinetics.xml generated successfully.
+
+[FreshFBR] CHEMKIN pre-processor done.
+ * Reading thermodynamic coefficients of species from XML file...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of third body reactions...
+ * Reading kinetic parameters of pressure-dependent reactions...
+ * Reading kinetic parameters of additional reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 2 /7 (28.5714%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 1 /7 (14.2857%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:        7
+ Total number of reactions:      1
+   Reversible reactions:         0 (0%)
+    * by thermodynamics:         0 (0%)
+    * by Arrhenius' law:         0 (0%)
+   Pressure dependent reactions: 0 (0%)
+    * fall-off reactions:        0 (0%)
+      ** lindemann form:         0 (0%)
+      ** troe form:              0 (0%)
+      ** sri form:               0 (0%)
+    * cabr reactions:            0 (0%)
+   Chebyshev reactions:          0 (0%)
+   Pressure-Log reactions:       0 (0%)
+   Ext-Pressure-Log reactions:   0 (0%)
+   Ext-Falloff reactions:        0 (0%)
+   Fit1 reactions:               0 (0%)
+   Janev-Langer reactions:       0 (0%)
+   Landau-Teller reactions:      0 (0%)
+ Negative frequency factors:     0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+Surface (catalytic) kinetics will be used
+Reading material description... 
+Reading site... 
+ * Reading thermodynamic coefficients of species from XML file...
+Reading number of species...
+Reading number of reactions...
+Reading irreversible...
+Reading reversible...
+Reading reversible thermodynamics...
+Reading reversible explicit...
+Reading stick reactions...
+Reading coverage dependent reactions...
+Reading Langmuir-Hinshelwood reactions...
+Reading Lumped reactions...
+Reading type of kinetic scheme...
+ * Reading kinetic parameters of reactions...
+ * Reading kinetic parameters of stick reactions...
+ * Reading kinetic parameters of coverage dependent reactions...
+ * Reading kinetic parameters of Langmuir-Hinshelwood reactions...
+ * Building stoichiometry...
+   non-zero stoichiometric coefficients: 192 /1092 (17.5824%)
+ * Building reaction orders...
+   non-zero reaction-order coefficients: 96 /1092 (8.79121%)
+ * Non elementary direct reactions:  0
+ * Non elementary reverse reactions: 0
+
+----------------------------------------------------------------------------
+ Kinetic Mechanism Summary
+----------------------------------------------------------------------------
+ Total number of species:          21
+ Total number of reactions:        52
+   Reversible reactions:           0 (0%)
+    * by thermodynamics:           0 (0%)
+    * by Arrhenius' law:           0 (0%)
+   Stick reactions:                6 (11.5385%)
+   Coverage dependent reactions:   7 (13.4615%)
+   Langmuir-Hinshelwood reactions: 0 (0%)
+   Lumped reactions:               0 (0%)
+
+----------------------------------------------------------------------------
+ Reversible reactions (by thermodynamics)    0
+----------------------------------------------------------------------------
+ Reactions without change of moles:        0 (0%)
+ Reactions with change of moles (+1):      0 (0%)
+ Reactions with change of moles (-1):      0 (0%)
+ Reactions with change of moles (other):   0 (0%)
+
+Catalytic FBR input found (inputCatalyticFBR.dic): the reactor network will be GENERATED automatically.
+ * Reading transport properties from XML file...
+Loni's input generator is called!
+
+=== Catalytic FBR Input Summary ===
+  T_bed = 1073 K, P = 101325 Pa
+  m_gas = 0.000130808 kg/s
+  D_bed = 0.0508 m, H_bed = 0.2 m
+  d_p = 7e-05 m, rho_p = 2500 kg/m3
+  Catalyst mass = 0.486 kg, total area = 74.0664 m2
+  n_bubble = 5, splash fraction = 0.05, wake recycle = 0
+  [Generator] u_mf override: 0.00171803 -> 0.1 m/s (measured)
+  [Generator] @BedHeight override: H_mf forced to 0.2 m (inventory-derived H_mf ignored).
+  [Generator] KbeFactor=0: interphase diffusion evaluation skipped
+
+=== Fluidization Parameters ===
+  rho_gas = 0.322739 kg/m3, mu_gas = 4.23362e-05 Pa·s
+  Ar = 1.51452, Re_mf = 0.000916788
+  u_mf = 0.1 m/s, u_0 = 0.2 m/s
+  epsilon_mf = 0.5, epsilon_e = 0.5
+  H_mf = 0.2 m, H_ex = 0.270745 m
+  delta_bubble = 0.261298
+  Q_e = 0.000202683 m3/s, Q_b = 0.000202683 m3/s
+  tau_emulsion = 1 s
+  tau_freeboard = 0.5 s
+  Bubble split (fraction to bubble path) = 0.5
+  Bubble segments:
+    [0] z~0.0270745 m, d_b_unc=0.010311 m, d_b=0.010311 m, u_b=0.326128 m/s, tau=0.166036 s, K_bc=0, K_ce=0, K_be(series, scaled)=0 1/s, V_seg=2.86777e-05 m3
+    [1] z~0.0812235 m, d_b_unc=0.0205159 m, d_b=0.0205159 m, u_b=0.41897 m/s, tau=0.129243 s, K_bc=0, K_ce=0, K_be(series, scaled)=0 1/s, V_seg=2.86777e-05 m3
+    [2] z~0.135373 m, d_b_unc=0.0295339 m, d_b=0.0295339 m, u_b=0.482705 m/s, tau=0.112178 s, K_bc=0, K_ce=0, K_be(series, scaled)=0 1/s, V_seg=2.86777e-05 m3
+    [3] z~0.189522 m, d_b_unc=0.0378996 m, d_b=0.03048 m, u_b=0.488787 m/s, tau=0.110782 s, K_bc=0, K_ce=0, K_be(series, scaled)=0 1/s, V_seg=2.86777e-05 m3
+    [4] z~0.243671 m, d_b_unc=0.0458232 m, d_b=0.03048 m, u_b=0.488787 m/s, tau=0.110782 s, K_bc=0, K_ce=0, K_be(series, scaled)=0 1/s, V_seg=2.86777e-05 m3
+=== AxialCells catalytic FBR network written to inputRN.dic ===
+Reading solver options from input
+Options Reader is called
+Reading from the input file 
+
+
+
+
+Stream 1:
+Phase-> Gas, Temperature-> 1073 K, m-> 0.000130808 kg/s
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 2:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 3:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 70:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 72:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1002:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1006:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1012:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1016:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1022:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1026:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1032:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1036:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1042:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 1046:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+Stream 71:
+Phase-> Gas, Temperature-> 1073 K, m-> 1 kg/s
+MassFractionGas:
+0 0 0 0 0 0 0 
+
+
+[OK] ReadAndDraw returned
+
+
+
+The input reader memory is being released. The associated object is now destroyed. 
+
+
+Graph:
+INPUT --> S1 
+M6 --> R11 
+OUTPUT --> 
+R1 --> R2 
+R10 --> M6 
+R11 --> R12 
+R12 --> OUTPUT 
+R2 --> R3 
+R3 --> R4 
+R4 --> R5 
+R5 --> M6 
+R6 --> R7 
+R7 --> R8 
+R8 --> R9 
+R9 --> R10 
+S1 --> R6 R1 
+
+
+num_verts: 16
+num_edges: 16
+
+SCC condensation order: 15 14 8 13 7 12 6 11 5 10 4 9 3 2 1 0 
+
+
+Graph:
+INPUT --> S1 
+M6 --> R11 
+OUTPUT --> 
+R1 --> R2 
+R10 --> M6 
+R11 --> R12 
+R12 --> OUTPUT 
+R2 --> R3 
+R3 --> R4 
+R4 --> R5 
+R5 --> M6 
+R6 --> R7 
+R7 --> R8 
+R8 --> R9 
+R9 --> R10 
+S1 --> R6 R1 
+
+
+num_verts: 16
+num_edges: 16
+
+SCC condensation order: 15 14 8 13 7 12 6 11 5 10 4 9 3 2 1 0 
+Network source: AUTOMATICALLY GENERATED from inputCatalyticFBR.dic
+[CPPDEBUG] SCC 15 contains no real unit (pseudo SCC): skipped
+[CPPDEBUG] Solving SCC index 14 (SCC_number=16, order 1/16)
+[CPPDEBUG] About to call RN.Solve(tf) #1
+[DEBUG] ComputeOutput: S1
+[CPPDEBUG] RN.Solve returned for SCC 14
+[CPPDEBUG] Solving SCC index 8 (SCC_number=16, order 2/16)
+[CPPDEBUG] About to call RN.Solve(tf) #2
+[DEBUG] ComputeOutput: R6
+[CPPDEBUG] RN.Solve returned for SCC 8
+[CPPDEBUG] Solving SCC index 13 (SCC_number=16, order 3/16)
+[CPPDEBUG] About to call RN.Solve(tf) #3
+[DEBUG] ComputeOutput: R1
+[SURFPSR_DIAG] R1 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=6.5404e-05
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.01645258e-09 max_scaled=1.368179616e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135439434e-08 max_scaled=6.117715918e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.116404253e-07 max_scaled=1.262229489e+12 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.156565284e-06 max_scaled=2.942912681e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.16968075e-05 max_scaled=3212479916 worst=7
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001117713936 max_scaled=2524201479 worst=7
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001150835457 max_scaled=58212891.27 worst=13
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.0111904327 max_scaled=6666351.558 worst=13
+[SURFPSR_INLET_RELAX] window=9 status=2 t=0.1146305792 max_scaled=43413964.41 worst=6
+[SURFPSR_INLET_RELAX] window=10 status=2 t=1.210580606 max_scaled=0.6077030182 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.21058 windows=10 max_scaled=0.607703 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.193467, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.193467, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R1 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.265348809e-05 mdot_in=6.5404e-05 mdot_out=6.5404e-05 mdot_surf_loss=-1.388094645e-16
+[CPPDEBUG] RN.Solve returned for SCC 13
+[CPPDEBUG] Solving SCC index 7 (SCC_number=16, order 4/16)
+[CPPDEBUG] About to call RN.Solve(tf) #4
+[DEBUG] ComputeOutput: R7
+[CPPDEBUG] RN.Solve returned for SCC 7
+[CPPDEBUG] Solving SCC index 12 (SCC_number=16, order 5/16)
+[CPPDEBUG] About to call RN.Solve(tf) #5
+[DEBUG] ComputeOutput: R2
+[SURFPSR_DIAG] R2 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=6.5404e-05
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016450181e-09 max_scaled=1.368099457e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.13536255e-08 max_scaled=6.043801719e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.118045861e-07 max_scaled=2.58626194e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.135458235e-06 max_scaled=3.93977799e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.166405491e-05 max_scaled=2709223953 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001131646599 max_scaled=96965764.42 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001123530459 max_scaled=1260.429938 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=0.7189801014 max_scaled=0.01662896866 worst=8
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.71898 windows=8 max_scaled=0.016629 worst=8
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.189226, mdot_out=0.000065, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.189226, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R2 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.237616937e-05 mdot_in=6.5404e-05 mdot_out=6.5404e-05 mdot_surf_loss=-8.344833843e-17
+[CPPDEBUG] RN.Solve returned for SCC 12
+[CPPDEBUG] Solving SCC index 6 (SCC_number=16, order 6/16)
+[CPPDEBUG] About to call RN.Solve(tf) #6
+[DEBUG] ComputeOutput: R8
+[CPPDEBUG] RN.Solve returned for SCC 6
+[CPPDEBUG] Solving SCC index 11 (SCC_number=16, order 7/16)
+[CPPDEBUG] About to call RN.Solve(tf) #7
+[DEBUG] ComputeOutput: R3
+[SURFPSR_DIAG] R3 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=6.5404e-05
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016448355e-09 max_scaled=1.368055091e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135315406e-08 max_scaled=6.030485901e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.12751181e-07 max_scaled=2.380960223e+11 worst=13
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.113011863e-06 max_scaled=4.238296903e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.12072476e-05 max_scaled=1781810192 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001115875988 max_scaled=11793620.5 worst=13
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001327189536 max_scaled=0.08689713847 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=0.00132719 windows=7 max_scaled=0.0868971 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.186095, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.186095, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R3 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.217137874e-05 mdot_in=6.5404e-05 mdot_out=6.5404e-05 mdot_surf_loss=-3.059850748e-16
+[CPPDEBUG] RN.Solve returned for SCC 11
+[CPPDEBUG] Solving SCC index 5 (SCC_number=16, order 8/16)
+[CPPDEBUG] About to call RN.Solve(tf) #8
+[DEBUG] ComputeOutput: R9
+[CPPDEBUG] RN.Solve returned for SCC 5
+[CPPDEBUG] Solving SCC index 10 (SCC_number=16, order 9/16)
+[CPPDEBUG] About to call RN.Solve(tf) #9
+[DEBUG] ComputeOutput: R4
+[SURFPSR_DIAG] R4 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=6.5404e-05
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016446947e-09 max_scaled=1.368024526e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135281378e-08 max_scaled=6.030744577e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.127909997e-07 max_scaled=2.397808416e+11 worst=13
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.131183267e-06 max_scaled=4.631278842e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.127733882e-05 max_scaled=903850091.1 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001142436626 max_scaled=8401494.763 worst=8
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001163668718 max_scaled=141.1284844 worst=8
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.168323393 max_scaled=0.003070886829 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.16832 windows=8 max_scaled=0.00307089 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=inf (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.183636, mdot_out=0.000065, surface_mass_ratio=0.000001, flow_physical=0) needs_original_continuation=1
+Warning message: The current step is equal to the minimum allowed step.
+[SURFPSR_POLISH] full original-system continuation raw_status=-6
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.183636, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R4 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.201055812e-05 mdot_in=6.5404e-05 mdot_out=6.5404e-05 mdot_surf_loss=-1.352432056e-16
+[CPPDEBUG] RN.Solve returned for SCC 10
+[CPPDEBUG] Solving SCC index 4 (SCC_number=16, order 10/16)
+[CPPDEBUG] About to call RN.Solve(tf) #10
+[DEBUG] ComputeOutput: R10
+[CPPDEBUG] RN.Solve returned for SCC 4
+[CPPDEBUG] Solving SCC index 9 (SCC_number=16, order 11/16)
+[CPPDEBUG] About to call RN.Solve(tf) #11
+[DEBUG] ComputeOutput: R5
+[SURFPSR_DIAG] R5 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=6.5404e-05
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016445701e-09 max_scaled=1.368001449e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135254884e-08 max_scaled=6.035069368e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.125447311e-07 max_scaled=2.411577517e+11 worst=13
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.118512467e-06 max_scaled=4.650910772e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.130945782e-05 max_scaled=154462387.9 worst=13
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001178453688 max_scaled=395249.3707 worst=6
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.001179772551 max_scaled=1.467625489 worst=6
+[SURFPSR_INLET_RELAX] window=8 status=2 t=1.184491642 max_scaled=0.002276899402 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=1.18449 windows=8 max_scaled=0.0022769 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000001 (gas=0.000001, mass=0.000000, gamma=0.000000, surf=0.000001, bulk=0.000000, tau=0.181635, mdot_out=0.000065, surface_mass_ratio=0.000001, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.181635, mdot_out=0.000065, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R5 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.187962408e-05 mdot_in=6.5404e-05 mdot_out=6.5404e-05 mdot_surf_loss=3.212294929e-16
+[CPPDEBUG] RN.Solve returned for SCC 9
+[CPPDEBUG] Solving SCC index 3 (SCC_number=16, order 12/16)
+[CPPDEBUG] About to call RN.Solve(tf) #12
+[DEBUG] ComputeOutput: M6
+[CPPDEBUG] RN.Solve returned for SCC 3
+[CPPDEBUG] Solving SCC index 2 (SCC_number=16, order 13/16)
+[CPPDEBUG] About to call RN.Solve(tf) #13
+[DEBUG] ComputeOutput: R11
+[SURFPSR_DIAG] R11 inlet omega sum=1 N_species=7 inlet known=1 inlet mfr=0.000130808
+[SURFPSR_GAS_CLOSURE] automatic species=N2 index=7
+[SURFPSR_SITE_CLOSURE] automatic phase1_index=1
+[SURFPSR_PSEUDOTRANSIENT] constant positive outlet flow enabled
+[SURFPSR_INLET_RELAX] window=1 status=2 t=1.016448472e-09 max_scaled=1.368076609e+14 worst=10
+[SURFPSR_INLET_RELAX] window=2 status=2 t=1.135331292e-08 max_scaled=6.07715169e+12 worst=3
+[SURFPSR_INLET_RELAX] window=3 status=2 t=1.125758736e-07 max_scaled=3.847847043e+11 worst=3
+[SURFPSR_INLET_RELAX] window=4 status=2 t=1.121012201e-06 max_scaled=3.748879324e+11 worst=8
+[SURFPSR_INLET_RELAX] window=5 status=2 t=1.169540312e-05 max_scaled=437944896.7 worst=7
+[SURFPSR_INLET_RELAX] window=6 status=2 t=0.0001159621525 max_scaled=11208645.34 worst=6
+[SURFPSR_INLET_RELAX] window=7 status=2 t=0.00199433336 max_scaled=37.30490498 worst=8
+[SURFPSR_INLET_RELAX] window=8 status=2 t=2.002310693 max_scaled=0.002787292709 worst=6
+[SURFPSR_INLET_RELAX] converged=1 status=2 t=2.00231 windows=8 max_scaled=0.00278729 worst=6
+[SURFPSR_POLISH] projected endpoint dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.100000, mdot_out=0.000131, surface_mass_ratio=0.000000, flow_physical=1) needs_original_continuation=0
+[SURFPSR_PSEUDOTRANSIENT_PHYSICAL_GATE] dimless steady residual=0.000000 (gas=0.000000, mass=0.000000, gamma=0.000000, surf=0.000000, bulk=0.000000, tau=0.100000, mdot_out=0.000131, surface_mass_ratio=0.000000, flow_physical=1) accepted=1
+[SURFPSR_DIAG] R11 outlet omega sum=1 Tfinal=1073 Pfinal=101325 reactor_mass=1.30808e-05 mdot_in=0.000130808 mdot_out=0.000130808 mdot_surf_loss=-6.922258205e-17
+[CPPDEBUG] RN.Solve returned for SCC 2
+[CPPDEBUG] Solving SCC index 1 (SCC_number=16, order 14/16)
+[CPPDEBUG] About to call RN.Solve(tf) #14
+[DEBUG] ComputeOutput: R12
+[CPPDEBUG] RN.Solve returned for SCC 1
+[CPPDEBUG] SCC 0 contains no real unit (pseudo SCC): skipped
+[CPPDEBUG] Solved 14 SCC(s) with real units
+[CPPDEBUG] All 16 streams are known after the SCC solution phase.
+
+Generating summary file for each reactor...
+
+Generating Streams summary file...
+
+
+ FINAL PRINT STREAMS! 
+
+
+
+
+Stream 1:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 2:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 3:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 70:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.0421655821 0.104221151 0.05719882415 0.003068231748 0.004685211014 1.355278434e-20 0.788661 
+
+
+Stream 72:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.04127583868 0.09573998813 0.0641501834 0.003015141316 0.007157848464 6.271743336e-20 0.788661 
+
+
+Stream 1002:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.04688358003 0.1079660534 0.04657803355 0.00146115806 0.00845017494 3.652517152e-19 0.788661 
+
+
+Stream 1006:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 1012:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.0403437224 0.08573791086 0.07214352513 0.002908353613 0.010205488 1.375908729e-19 0.788661 
+
+
+Stream 1016:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 1022:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.03532295987 0.0716325983 0.08988691649 0.004154967475 0.01034155787 7.032535065e-20 0.788661 
+
+
+Stream 1026:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 1032:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.03126016972 0.06144543818 0.1034640023 0.005219924258 0.009949465512 4.177993246e-20 0.788661 
+
+
+Stream 1036:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 1042:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.0278711642 0.05356330198 0.1143976483 0.006136463497 0.009370422028 2.710556869e-20 0.788661 
+
+
+Stream 1046:
+Phase-> Gas, Temperature-> 1073, m_gas-> 6.5404e-05
+MassFractionGas:
+0.05646 0.154879 0 0 0 0 0.788661 
+
+
+Stream 71:
+Phase-> Gas, Temperature-> 1073, m_gas-> 0.000130808
+MassFractionGas:
+0.04127583868 0.09573998813 0.0641501834 0.003015141316 0.007157848464 6.271743336e-20 0.788661 
+
+
+
+
+
+Run finished: 2026-12-25 00:46:47  |  Elapsed: 0.6 s
+
+FINISH DESTRUCTION OF RN

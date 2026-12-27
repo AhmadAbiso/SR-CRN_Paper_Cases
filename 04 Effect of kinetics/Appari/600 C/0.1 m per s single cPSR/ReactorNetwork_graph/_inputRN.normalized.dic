@@ -1,0 +1,37 @@
+
+
+
+
+
+@GeneralOptions  
+    SystemPressure    1 atm
+    TearStream        automatic
+
+//
+@Mixer M1  
+    Energy         Isothermal
+    Temperature    873 K
+    Inlet_stream   1;
+    Outlet_stream  10
+
+//
+@Reactor R1  
+    Type           PSR
+    Phase          Catalytic
+    Energy         Isothermal
+    Temperature    873 K
+    ResidenceTime  1.0 s
+    Catalytic_area 74.066400000000002
+    Inlet_stream   10
+    Outlet_stream  11
+
+//
+@Stream 1  
+    Phase         Gas
+    Temperature   873 K
+    MassFlowRate  6.5404e-05 kg/s
+    MassFraction  CH4 0.056460
+                  CO2 0.154879
+                  N2  0.788661;
+
+//

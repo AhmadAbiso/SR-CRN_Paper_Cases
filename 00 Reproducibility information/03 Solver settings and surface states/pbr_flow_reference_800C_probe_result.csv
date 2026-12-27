@@ -1,0 +1,2 @@
+case,T_reactor_C,flow_reference_C,mass_flow_kg_s,inlet_velocity_m_s,model_time_s,CH4_conversion_pct,CO2_conversion_pct,H2_CO
+pbr_ref1073p15,800,800,2.6891178347293211e-07,0.02947,6.01398,87.812985603336,92.267404395119,0.950528509949

@@ -1,0 +1,60 @@
+//-----------------------------------------------------------------//
+//     ____                    ______ __  __  ____  _  ________    //
+//    / __ \                  /  ___ |  \/  |/ __ \| |/ /  ____|   //
+//   | |  | |_ __   ___ _ __ |  (___ | \  / | |  | | ' /| |__      //
+//   | |  | | '_ \ / _ \ '_ \ \___  \| |\/| | |  | |  < |  __|     //
+//   | |__| | |_) |  __/ | | |____)  | |  | | |__| | . \| |____    //
+//    \____/| .__/ \___|_| |_|______/|_|  |_|\____/|_|\_\______|   //
+//         | |                                                     //
+//         |_|                                                     //
+//                                                                 //
+//                http://www.opensmoke.polimi.it/                  //
+//             http://creckmodeling.chem.polimi.it/                //
+//-----------------------------------------------------------------//
+Dictionary SurfacePlugFlowReactor
+{
+		@KineticsFolder			kinetics-Delgado_2015_Ni_52rxn;
+		
+		@Type					Isothermal;
+		@ConstantPressure		true;
+		
+		@InletStatus          	inlet-mixture;
+		
+		@Length					2.7 cm;
+		
+		@Diameter				1 cm;
+		
+		@Velocity				276.11 cm/s;
+		
+		@OdeParameters          ode-parameters;
+		@DaeParameters          dae-parameters;
+}
+
+Dictionary inlet-mixture
+{
+		@MoleFractions											CO2      0.02000
+								N2       0.96004
+								CH4      0.01996;
+								
+		@Temperature			973 K;
+		@Pressure				1	atm;
+}
+
+Dictionary Surface-NI_surface
+{					
+	@SurfaceFractions	NI(s) 	1;
+}
+
+Dictionary ode-parameters
+{	
+		@OdeSolver DASPK;
+		@AbsoluteTolerance 1e-10;
+		@RelativeTolerance 1e-7;
+}
+
+Dictionary dae-parameters
+{	
+		@DaeSolver DASPK;
+		@AbsoluteTolerance 1e-10;
+		@RelativeTolerance 1e-7;
+}

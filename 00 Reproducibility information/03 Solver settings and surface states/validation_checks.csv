@@ -1,0 +1,116 @@
+run_id,check,status,value,tolerance,evidence
+fbr_psr_T873_u01,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+fbr_psr_T873_u01,required scalars,PASS,0,none,
+fbr_psr_T873_u01,numeric finiteness,PASS,0,no NaN/Inf,
+fbr_psr_T873_u01,C flux closure,PASS,1.0596347204262593e-07,1e-3,fin=5.529255e-06 fout=5.529256e-06
+fbr_psr_T873_u01,H flux closure,PASS,1.695679831712093e-08,1e-3,fin=9.280687e-07 fout=9.280687e-07
+fbr_psr_T873_u01,O flux closure,PASS,1.9498614010034056e-07,1e-3,fin=7.365092e-06 fout=7.365094e-06
+fbr_psr_T873_u01,N flux closure,PASS,0.0,1e-3,fin=5.158158e-05 fout=5.158158e-05
+fbr_psr_T873_u01,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+fbr_psr_T873_u01,process exit code,PASS,0,"(0,)",
+fbr_psr_T873_u01,windows crash,PASS,0,no crash,
+fbr_psr_T873_u01,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+fbr_psr_T873_u01,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,
+fbr_psr_T873_u01,output freshness,PASS,2026-12-23T20:42:08.022619,>= run start,
+fbr_psr_T873_u01,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_psr_T973_u01,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+fbr_psr_T973_u01,required scalars,PASS,0,none,
+fbr_psr_T973_u01,numeric finiteness,PASS,0,no NaN/Inf,
+fbr_psr_T973_u01,C flux closure,PASS,5.688251779443416e-08,1e-3,fin=5.529255e-06 fout=5.529255e-06
+fbr_psr_T973_u01,H flux closure,PASS,7.581714643692287e-08,1e-3,fin=9.280687e-07 fout=9.280688e-07
+fbr_psr_T973_u01,O flux closure,PASS,1.924086153573741e-07,1e-3,fin=7.365092e-06 fout=7.365091e-06
+fbr_psr_T973_u01,N flux closure,PASS,0.0,1e-3,fin=5.158158e-05 fout=5.158158e-05
+fbr_psr_T973_u01,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+fbr_psr_T973_u01,process exit code,PASS,0,"(0,)",
+fbr_psr_T973_u01,windows crash,PASS,0,no crash,
+fbr_psr_T973_u01,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+fbr_psr_T973_u01,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,
+fbr_psr_T973_u01,output freshness,PASS,2026-12-23T20:42:08.737961,>= run start,
+fbr_psr_T973_u01,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_psr_T1073_u01,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+fbr_psr_T1073_u01,required scalars,PASS,0,none,
+fbr_psr_T1073_u01,numeric finiteness,PASS,0,no NaN/Inf,
+fbr_psr_T1073_u01,C flux closure,PASS,1.2051821654624467e-08,1e-3,fin=5.529255e-06 fout=5.529255e-06
+fbr_psr_T1073_u01,H flux closure,PASS,2.100471493343672e-08,1e-3,fin=9.280687e-07 fout=9.280687e-07
+fbr_psr_T1073_u01,O flux closure,PASS,4.688063920495871e-08,1e-3,fin=7.365092e-06 fout=7.365093e-06
+fbr_psr_T1073_u01,N flux closure,PASS,0.0,1e-3,fin=5.158158e-05 fout=5.158158e-05
+fbr_psr_T1073_u01,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+fbr_psr_T1073_u01,process exit code,PASS,0,"(0,)",
+fbr_psr_T1073_u01,windows crash,PASS,0,no crash,
+fbr_psr_T1073_u01,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+fbr_psr_T1073_u01,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,ignored_rejected_trial_tokens=1
+fbr_psr_T1073_u01,output freshness,PASS,2026-12-23T20:42:09.840616,>= run start,
+fbr_psr_T1073_u01,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_network_T873_u02,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+fbr_network_T873_u02,required scalars,PASS,0,none,
+fbr_network_T873_u02,numeric finiteness,PASS,0,no NaN/Inf,
+fbr_network_T873_u02,C flux closure,PASS,3.090511854069017e-08,1e-3,fin=1.105851e-05 fout=1.105851e-05
+fbr_network_T873_u02,H flux closure,PASS,7.843883122973953e-08,1e-3,fin=1.856137e-06 fout=1.856137e-06
+fbr_network_T873_u02,O flux closure,PASS,1.678148339026008e-08,1e-3,fin=1.473018e-05 fout=1.473018e-05
+fbr_network_T873_u02,N flux closure,PASS,0.0,1e-3,fin=1.031632e-04 fout=1.031632e-04
+fbr_network_T873_u02,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+fbr_network_T873_u02,process exit code,PASS,0,"(0,)",
+fbr_network_T873_u02,windows crash,PASS,0,no crash,
+fbr_network_T873_u02,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+fbr_network_T873_u02,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,
+fbr_network_T873_u02,output freshness,PASS,2026-12-23T20:42:10.656306,>= run start,
+fbr_network_T873_u02,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_network_T873_u02,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_network_T973_u02,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+fbr_network_T973_u02,required scalars,PASS,0,none,
+fbr_network_T973_u02,numeric finiteness,PASS,0,no NaN/Inf,
+fbr_network_T973_u02,C flux closure,PASS,1.0001933732876353e-08,1e-3,fin=1.105851e-05 fout=1.105851e-05
+fbr_network_T973_u02,H flux closure,PASS,2.3879455357959334e-08,1e-3,fin=1.856137e-06 fout=1.856137e-06
+fbr_network_T973_u02,O flux closure,PASS,4.3453649962033397e-08,1e-3,fin=1.473018e-05 fout=1.473018e-05
+fbr_network_T973_u02,N flux closure,PASS,0.0,1e-3,fin=1.031632e-04 fout=1.031632e-04
+fbr_network_T973_u02,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+fbr_network_T973_u02,process exit code,PASS,0,"(0,)",
+fbr_network_T973_u02,windows crash,PASS,0,no crash,
+fbr_network_T973_u02,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+fbr_network_T973_u02,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,
+fbr_network_T973_u02,output freshness,PASS,2026-12-23T20:42:11.462765,>= run start,
+fbr_network_T973_u02,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_network_T973_u02,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_network_T1073_u02,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+fbr_network_T1073_u02,required scalars,PASS,0,none,
+fbr_network_T1073_u02,numeric finiteness,PASS,0,no NaN/Inf,
+fbr_network_T1073_u02,C flux closure,PASS,9.8581905302393e-08,1e-3,fin=1.105851e-05 fout=1.105851e-05
+fbr_network_T1073_u02,H flux closure,PASS,6.349451656520757e-08,1e-3,fin=1.856137e-06 fout=1.856137e-06
+fbr_network_T1073_u02,O flux closure,PASS,1.755177265826547e-07,1e-3,fin=1.473018e-05 fout=1.473018e-05
+fbr_network_T1073_u02,N flux closure,PASS,0.0,1e-3,fin=1.031632e-04 fout=1.031632e-04
+fbr_network_T1073_u02,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+fbr_network_T1073_u02,process exit code,PASS,0,"(0,)",
+fbr_network_T1073_u02,windows crash,PASS,0,no crash,
+fbr_network_T1073_u02,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+fbr_network_T1073_u02,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,ignored_rejected_trial_tokens=1
+fbr_network_T1073_u02,output freshness,PASS,2026-12-23T20:42:12.246108,>= run start,
+fbr_network_T1073_u02,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+fbr_network_T1073_u02,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+pbr_T1073_ref273p15,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+pbr_T1073_ref273p15,required scalars,PASS,0,none,
+pbr_T1073_ref273p15,numeric finiteness,PASS,0,no NaN/Inf,
+pbr_T1073_ref273p15,C flux closure,PASS,2.579422524074066e-07,1e-3,fin=8.931186e-08 fout=8.931188e-08
+pbr_T1073_ref273p15,H flux closure,PASS,1.325186332486596e-07,1e-3,fin=1.499065e-08 fout=1.499065e-08
+pbr_T1073_ref273p15,O flux closure,PASS,3.0473502324794747e-07,1e-3,fin=1.189660e-07 fout=1.189660e-07
+pbr_T1073_ref273p15,N flux closure,PASS,0.0,1e-3,fin=8.332304e-07 fout=8.332304e-07
+pbr_T1073_ref273p15,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+pbr_T1073_ref273p15,process exit code,PASS,0,"(0,)",
+pbr_T1073_ref273p15,windows crash,PASS,0,no crash,
+pbr_T1073_ref273p15,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+pbr_T1073_ref273p15,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,
+pbr_T1073_ref273p15,output freshness,PASS,2026-12-23T20:42:12.943815,>= run start,
+pbr_T1073_ref273p15,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"
+pbr_T1073_ref298p15,stream fraction sums,PASS,w_bad=0 x_bad=0,1e-4,w=[] x=[]
+pbr_T1073_ref298p15,required scalars,PASS,0,none,
+pbr_T1073_ref298p15,numeric finiteness,PASS,0,no NaN/Inf,
+pbr_T1073_ref298p15,C flux closure,PASS,1.093763548729537e-07,1e-3,fin=8.182302e-08 fout=8.182303e-08
+pbr_T1073_ref298p15,H flux closure,PASS,4.525830623168826e-08,1e-3,fin=1.373368e-08 fout=1.373368e-08
+pbr_T1073_ref298p15,O flux closure,PASS,2.3441417512924968e-07,1e-3,fin=1.089906e-07 fout=1.089907e-07
+pbr_T1073_ref298p15,N flux closure,PASS,0.0,1e-3,fin=7.633637e-07 fout=7.633637e-07
+pbr_T1073_ref298p15,elemental formula check,PASS,0.0,no mixture-MW divide,CH4
+pbr_T1073_ref298p15,process exit code,PASS,0,"(0,)",
+pbr_T1073_ref298p15,windows crash,PASS,0,no crash,
+pbr_T1073_ref298p15,exe hash agreement,PASS,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,D02AB35134481AA4FC9D57F2C2F93F97A9B6DF2A8728486483386F6F27B9E7D5,must match final build hash
+pbr_T1073_ref298p15,log NaN/Inf,PASS,0,no terminal/accepted-state NaN/Inf,
+pbr_T1073_ref298p15,output freshness,PASS,2026-12-23T20:42:14.052049,>= run start,
+pbr_T1073_ref298p15,surface site balance,PASS,1.0,1.0,"1 site(s), 14 species (balance sum(Z_i)=1)"

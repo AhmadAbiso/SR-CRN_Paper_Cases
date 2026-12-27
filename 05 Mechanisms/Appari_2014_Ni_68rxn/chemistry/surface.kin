@@ -1,0 +1,128 @@
+!---------------------------------------------------------------------!
+!***********************************************************************
+!****  Appari et al. (2014) - Biogas steam reforming on Ni with S     *
+!****  Ref: S. Appari, V.M. Janardhanan, R. Bauri, S. Jayanti,        *
+!****       O. Deutschmann, Appl. Catal. A 471 (2014) 118-125         *
+!****  Original DETCHEM format (www.detchem.com/mechanisms)           *
+!****  Coverage-dep Ea sign flipped (DETCHEM -> CHEMKIN convention)    *
+!***********************************************************************
+!****  k = A * T**b * exp(-Ea/RT)    A(cm,mol,s)  b   Ea(J/mol)
+!****  Surface site density: 2.60E-09 mol/cm**2
+!****  STICK: A = initial sticking coefficient
+!***********************************************************************
+
+MATERIAL CATALYST
+
+SITE/NI_surface/    SDEN/2.60E-9/
+   NI(s)
+   H(s)
+   O(s)
+   OH(s)
+   H2O(s)
+   C(s)
+   CH(s)
+   CH2(s)
+   CH3(s)
+   CH4(s)
+   CO(s)
+   CO2(s)
+   HCO(s)
+   H2S(s)
+   SO2(s)
+   SH(s)
+   S(s)
+   SO(s)
+END
+
+REACTIONS      JOULES/MOLE
+
+!--- ADSORPTION / DESORPTION ---
+ H2 + NI(s) + NI(s) => H(s) + H(s)   1.0000E-02  0.0   0.0
+	STICK
+ H(s) + H(s) => NI(s) + NI(s) + H2   2.6760E+19  0.0   81400.0
+ O2 + NI(s) + NI(s) => O(s) + O(s)   1.0000E-02  0.0   0.0
+	STICK
+ O(s) + O(s) => NI(s) + NI(s) + O2   4.1430E+23  0.0   474930.0
+ CH4 + NI(s) => CH4(s)   8.0000E-03  0.0   0.0
+	STICK
+ CH4(s) => NI(s) + CH4   8.3860E+15  0.0   37460.0
+ H2O + NI(s) => H2O(s)   1.0000E-01  0.0   0.0
+	STICK
+ H2O(s) => NI(s) + H2O   3.8230E+12  0.0   60780.0
+ CO2 + NI(s) => CO2(s)   1.0000E-05  0.0   0.0
+	STICK
+ CO2(s) => NI(s) + CO2   6.4830E+07  0.0   25950.0
+ CO + NI(s) => CO(s)   5.0000E-01  0.0   0.0
+	STICK
+ CO(s) => NI(s) + CO   3.6770E+11  0.0   111390.0
+	COV/CO(s) 0.0 0.0 -50.0/
+ H2S + NI(s) => H2S(s)   6.0000E-01  0.0   0.0
+	STICK
+ H2S(s) => NI(s) + H2S   1.1080E+10  -0.8   69470.0
+ SO2 + NI(s) => SO2(s)   2.0000E-02  0.0   0.0
+	STICK
+ SO2(s) => NI(s) + SO2   2.7090E+09  0.0   102500.0
+
+!--- SURFACE REACTIONS (base) ---
+ O(s) + H(s) => OH(s) + NI(s)   5.0000E+22  0.0   97900.0
+ OH(s) + NI(s) => O(s) + H(s)   1.7930E+21  0.0   36140.0
+ OH(s) + H(s) => H2O(s) + NI(s)   3.0000E+20  0.0   42700.0
+ H2O(s) + NI(s) => OH(s) + H(s)   2.2510E+21  0.0   91790.0
+ OH(s) + OH(s) => O(s) + H2O(s)   3.0000E+21  0.0   100000.0
+ O(s) + H2O(s) => OH(s) + OH(s)   6.2760E+23  0.0   210850.0
+ O(s) + C(s) => CO(s) + NI(s)   5.2000E+23  0.0   148100.0
+ CO(s) + NI(s) => O(s) + C(s)   1.3440E+22  -3.0   116060.0
+	COV/CO(s) 0.0 0.0 -50.0/
+ O(s) + CO(s) => CO2(s) + NI(s)   2.0000E+19  0.0   123600.0
+	COV/CO(s) 0.0 0.0 -50.0/
+ CO2(s) + NI(s) => O(s) + CO(s)   4.6270E+23  -1.0   89350.0
+ HCO(s) + NI(s) => CO(s) + H(s)   3.7000E+21  0.0   0.0
+	COV/CO(s) 0.0 0.0 50.0/
+ CO(s) + H(s) => HCO(s) + NI(s)   3.9030E+20  -1.0   132200.0
+ HCO(s) + NI(s) => O(s) + CH(s)   3.7000E+24  -3.0   95800.0
+ O(s) + CH(s) => HCO(s) + NI(s)   4.7410E+20  0.0   110000.0
+ CH4(s) + NI(s) => CH3(s) + H(s)   3.7000E+21  0.0   57700.0
+ CH3(s) + H(s) => CH4(s) + NI(s)   5.9030E+21  0.0   61510.0
+ CH3(s) + NI(s) => CH2(s) + H(s)   3.7000E+24  0.0   100000.0
+ CH2(s) + H(s) => CH3(s) + NI(s)   1.2650E+23  0.0   55260.0
+ CH2(s) + NI(s) => CH(s) + H(s)   3.7000E+24  0.0   97100.0
+ CH(s) + H(s) => CH2(s) + NI(s)   4.0010E+24  0.0   79110.0
+ CH(s) + NI(s) => C(s) + H(s)   3.7000E+21  0.0   18800.0
+ C(s) + H(s) => CH(s) + NI(s)   4.5290E+22  0.0   161060.0
+ O(s) + CH4(s) => CH3(s) + OH(s)   1.7000E+24  0.0   88300.0
+ CH3(s) + OH(s) => O(s) + CH4(s)   9.7280E+22  0.0   30350.0
+ O(s) + CH3(s) => CH2(s) + OH(s)   3.7000E+24  0.0   130100.0
+ CH2(s) + OH(s) => O(s) + CH3(s)   4.5380E+21  0.0   23600.0
+ O(s) + CH2(s) => CH(s) + OH(s)   3.7000E+24  0.0   126800.0
+ CH(s) + OH(s) => O(s) + CH2(s)   1.4350E+23  0.0   47050.0
+ O(s) + CH(s) => C(s) + OH(s)   3.7000E+21  0.0   48100.0
+ C(s) + OH(s) => O(s) + CH(s)   1.6240E+21  0.0   128600.0
+
+!--- SURFACE REACTIONS (sulfur) ---
+ H2S(s) + NI(s) => SH(s) + H(s)   5.5000E+04  1.2   29310.0
+ SH(s) + H(s) => H2S(s) + NI(s)   1.2910E+13  0.0   106190.0
+ SH(s) + NI(s) => S(s) + H(s)   7.9000E+11  0.0   25790.0
+ S(s) + H(s) => SH(s) + NI(s)   6.3750E+15  0.0   142940.0
+ H2S(s) + O(s) => SH(s) + OH(s)   8.0000E+11  -0.5   27840.0
+ SH(s) + OH(s) => H2S(s) + O(s)   1.0520E+13  0.0   29720.0
+ S(s) + O(s) => SO(s) + NI(s)   1.0000E+18  1.0   296820.0
+ SO(s) + NI(s) => S(s) + O(s)   1.7750E+12  0.0   0.0
+ SH(s) + O(s) => SO(s) + H(s)   1.0000E+14  -1.0   206050.0
+ SO(s) + H(s) => SH(s) + O(s)   2.1150E+05  0.0   0.0
+ S(s) + OH(s) => SO(s) + H(s)   1.0000E+21  1.0   229020.0
+ SO(s) + H(s) => S(s) + OH(s)   3.3520E+23  -2.0   0.0
+ SO2(s) + NI(s) => SO(s) + O(s)   1.0000E+18  -0.5   106310.0
+ SO(s) + O(s) => SO2(s) + NI(s)   9.0290E+09  1.5   0.0
+ S(s) + H2O(s) => SH(s) + OH(s)   1.0000E+10  0.0   143370.0
+ SH(s) + OH(s) => S(s) + H2O(s)   1.6520E+05  0.0   0.0
+ SH(s) + CO(s) => S(s) + HCO(s)   1.0000E+04  0.0   61820.0
+	COV/CO(s) 0.0 0.0 -50.0/
+ S(s) + HCO(s) => SH(s) + CO(s)   1.9910E+12  0.0   54550.0
+ SH(s) + CO(s) => SO(s) + CH(s)   1.0000E+23  0.0   223410.0
+	COV/CO(s) 0.0 0.0 -50.0/
+ SO(s) + CH(s) => SH(s) + CO(s)   3.0660E+28  0.0   0.0
+ S(s) + CO(s) => SO(s) + C(s)   1.0000E+13  0.0   206120.0
+	COV/CO(s) 0.0 0.0 -50.0/
+ SO(s) + C(s) => S(s) + CO(s)   4.6510E+15  0.0   0.0
+
+END

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opensmoke version="0.1a">
+<reaction-number>
+3
+</reaction-number>
+<reaction-names>
+N2=>N2
+OH=>OH
+H=>H
+</reaction-names>
+</opensmoke>

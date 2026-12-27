@@ -1,0 +1,53 @@
+{
+  "candidate": "delgado_Tfit_measured_area",
+  "status": "EMPIRICAL_MEASURED_AREA_FIT_FBR_CALIBRATED_PBR_HOLDOUT_FAILED",
+  "base_candidate": "delgado (reconciled author machine source, 52 reactions, 14 site species)",
+  "base_surface_sha256": "43bf652631dd6d827c72c70bf5576db35a7d890dc2947ad2ae38cc035fca3617",
+  "modified_surface_sha256": "9d0ef27f24d1d886c500c805cdbc9c4d1554b73dcd3b91f453ae5ab8701b4b84",
+  "reaction_count_modified": 52,
+  "area_basis": {
+    "measured_area_per_g_m2": 0.1524,
+    "fbr_catalyst_mass_g": 486.0,
+    "fbr_area_m2": 74.0664,
+    "pbr_catalyst_mass_g": 7.0,
+    "pbr_area_m2": 1.0668,
+    "prior_fitted_area_m2": 1.7236415863037111,
+    "prior_to_measured_area_ratio": 42.97088245522829,
+    "note": "Measured chemisorption area fixed in both FBR and PBR; no fitted effective area."
+  },
+  "parameters": {
+    "reference_temperature_K": 1073.0,
+    "s800": 0.022662066598576825,
+    "global_activation_shift_J_mol": 314998.0,
+    "CO2_desorption_multiplier": 1.03347,
+    "H2O_desorption_factor_at_Tref": 0.753436,
+    "H2O_desorption_activation_shift_J_mol": 125991.0,
+    "R_J_mol_K": 8.314462618
+  },
+  "equations": {
+    "global_scale": "s(T)=s800*exp[-dE/R*(1/T-1/1073 K)]; applied to all 52 reaction lines including STICK",
+    "CO2_desorption": "A_modified = A_global * f_CO2des",
+    "H2O_desorption": "A_modified = A_global*f_H2O_ref*exp[dE_H2O/(R*1073)]; Ea_modified=Ea_global+dE_H2O; factor(T)=f_H2O_ref*exp[-dE_H2O/R*(1/T-1/1073 K)]"
+  },
+  "fitting_targets": "Yu et al. (2025) preheated FBR CH4/CO2/H2CO at 600, 700 and 800 C (simulation set-points 873, 973 and 1073 K) at 0.1 and 0.2 m/s, with measured area 74.0664 m2 fixed; PBR at measured area 1.0668 m2 is a holdout.",
+  "limitations": [
+    "Empirical effective kinetic scaling, not a newly measured elementary mechanism.",
+    "s800=0.0226621 is the uniform-rate equivalent of the earlier fitted-area FBR calibration divided by the 42.970882 area ratio; FBR results are unchanged when measured area replaces fitted area.",
+    "CO2 and H2O desorption-only prefactors change those surface equilibria; base Delgado mechanism provenance remains the author machine source.",
+    "Global activation shift is an effective temperature-light-off parameter (~315 kJ/mol), not an elementary barrier.",
+    "Measured-area PBR holdout fails: 53.69/67.95% (0 C flow reference) or 55.96/69.74% (25 C reference) CH4/CO2 vs Yu approximate ~97%, so one intrinsic kinetic set at measured area does not reproduce both FBR and PBR under the current reactors."
+  ],
+  "justification": {
+    "base_mechanism": "Herrera Delgado et al. (2015), Catalysts 5, 871-904, doi:10.3390/catal5020871; recommended as gold-standard DRM Ni mechanism in docs/kineticsReport.md lines 64-85, 198-237, 1739-1742",
+    "global_temperature_scaling": "Delgado et al. sensitivity sections 5.1-5.4 identify methane adsorption/desorption and dehydrogenation as rate-determining/highly sensitive; the uniform Arrhenius shift is an empirical temperature-light-off correction, not a published elementary barrier",
+    "CO2_desorption": "Delgado et al. sections 5.1 and 5.4 identify CO2 adsorption/desorption (R7-R8) as sensitive; docs/kineticsReport.md lines 212 and 1667 list this pair and the 25.9 kJ/mol CO2* desorption energy; prefactor magnitude is fitted",
+    "H2O_desorption": "Delgado et al. sections 5.2 and 5.4 identify H2O adsorption/desorption (R5-R6) as sensitive; docs/kineticsReport.md lines 211-212 list this pair; factor and activation shift magnitude are fitted",
+    "numerical_values_claim": "Fitted adjustment magnitudes are calibration results, not values reported in Delgado et al. (2015) or docs/kineticsReport.md"
+  },
+  "chemistry_files": {
+    "homogeneous.kin": "009b4a75bc6d8979d4eead36b4311997b00ee627a355f35fb91bdbdcf52e6f77",
+    "surface.kin": "9d0ef27f24d1d886c500c805cdbc9c4d1554b73dcd3b91f453ae5ab8701b4b84",
+    "thermo.ckt": "7f4cff01fdffc69bea11b4f0871e3f2ad34c910c2f6bfdde5bd163cf55643174",
+    "transport.tra": "0b6f30ae49f1edd93650083e969007ef66f8459635e1d0317480e35903e097c8"
+  }
+}

@@ -1,0 +1,82 @@
+// s06_network_series — §3.2.1 Sequential surface-reactor benchmark
+// sPSR1 → Mixer → sPFR2 → Mixer → sPSR3
+// Verifies species-flow conservation and network coupling
+
+@CHEMKIN_PreProcessor {
+    @Thermodynamics  chemistry/thermo.ckt;
+    @Transport       chemistry/transport.tra;
+    @Kinetics        chemistry/homogeneous.kin;
+    @Surface         chemistry/surface.kin;
+    @Output          kinetics;
+}
+@GeneralOptions {
+    SystemPressure    1 atm
+    TearStream        automatic
+    StreamsToMonitor  1 4
+}
+
+// ---- sPSR 1 ----
+@Reactor R1 {
+    Type           PSR
+    Phase          Catalytic
+    Catalytic_area    0.000848
+    Energy         Isothermal
+    Temperature    973 K
+    ResidenceTime  0.1 s
+    Inlet_stream   1
+    Outlet_stream  2
+}
+
+// ---- Mixer (pass-through) ----
+@Mixer M1 {
+    Energy         Isothermal
+    Temperature    973 K
+    Inlet_stream   2;
+    Outlet_stream  3
+}
+
+// ---- sPFR 2 ----
+@Reactor R2 {
+    Type           PFR
+    Phase          Catalytic
+    Catalytic_area    0.000848
+    Energy         Isothermal
+    Temperature    973 K
+    Length         2.7 cm
+    Diameter       1.0 cm
+    Inlet_stream   3
+    Outlet_stream  4
+}
+
+// ---- Mixer (pass-through) ----
+@Mixer M2 {
+    Energy         Isothermal
+    Temperature    973 K
+    Inlet_stream   4;
+    Outlet_stream  5
+}
+
+// ---- sPSR 3 ----
+@Reactor R3 {
+    Type           PSR
+    Phase          Catalytic
+    Catalytic_area    0.000848
+    Energy         Isothermal
+    Temperature    973 K
+    ResidenceTime  0.1 s
+    Inlet_stream   5
+    Outlet_stream  6
+}
+
+@Stream 1 {
+    Phase         Gas
+    MassFlowRate  0.076299 g/s
+    Temperature   973 K
+    MassFraction  CH4  0.011396
+                  CO2  0.031339
+                  N2  0.957265;
+}
+
+@SolverOptions {
+    @SolutionSequence  SEQSUB+;
+}

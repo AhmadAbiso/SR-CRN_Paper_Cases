@@ -1,0 +1,327 @@
+------------------------------
+  Elements     Atomic Weight  
+------------------------------
+  1.	C         12.01099968
+  2.	H          1.00800002
+  3.	O         15.99899960
+  4.	N         14.00699997
+  5.	NI        58.71000000
+------------------------------
+
+
+----------------------------------------------------------------------------------------------------------------------
+                                                Molecular        Temperature        Elements
+  Species                  Phase  Charge         weight         Low      High       C       H       O       N      NI
+----------------------------------------------------------------------------------------------------------------------
+    1. CH4                   G      0           16.043000    300.00   5000.00       1       4       0       0       0
+    2. CO2                   G      0           44.008999    300.00   5000.00       1       0       2       0       0
+    3. CO                    G      0           28.009999    300.00   5000.00       1       0       1       0       0
+    4. H2                    G      0            2.016000    300.00   5000.00       0       2       0       0       0
+    5. H2O                   G      0           18.015000    300.00   5000.00       0       2       1       0       0
+    6. O2                    G      0           31.997999    300.00   5000.00       0       0       2       0       0
+    7. N2                    G      0           28.014000    300.00   5000.00       0       0       0       2       0
+    8. NI(S)                 S      0           58.710000    300.00   3000.00       0       0       0       0       1
+    9. H2O(S)                I      0           76.725000    300.00   3000.00       0       2       1       0       1
+   10. H(S)                  I      0           59.718000    300.00   3000.00       0       1       0       0       1
+   11. COOH(S)               I      0          103.726999   1000.00   2000.00       1       1       2       0       1
+   12. OH(S)                 I      0           75.717000    300.00   3000.00       0       1       1       0       1
+   13. CO(S)                 I      0           86.719999    300.00   3000.00       1       0       1       0       1
+   14. C(S)                  I      0           70.721000    300.00   3000.00       1       0       0       0       1
+   15. CH3(S)                I      0           73.745000    300.00   3000.00       1       3       0       0       1
+   16. CH2(S)                I      0           72.737000    300.00   3000.00       1       2       0       0       1
+   17. CH(S)                 I      0           71.729000    300.00   3000.00       1       1       0       0       1
+   18. CH4(S)                I      0           74.753000    300.00   3000.00       1       4       0       0       1
+   19. O(S)                  I      0           74.709000    300.00   3000.00       0       0       1       0       1
+   20. CO2(S)                I      0          102.718999    300.00   3000.00       1       0       2       0       1
+   21. HCO(S)                I      0           87.727999   1000.00   2000.00       1       1       1       0       1
+----------------------------------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+                                SURFACE MECHANISM                                    
+---------------------------------------------------------------------------------------
+
+       Number of materials:       1
+       Number of site phases:     1
+       Number of bulk phases:     0
+       Number of surface species: 14
+       Number of bulk species:    0
+
+       Materials: 
+       CATALYST
+
+       ------------------------------------------------------------------------------------------------------------------
+       Site phases:        density[mol/cm2]     sites      global-index   local-index   internal-index
+       ------------------------------------------------------------------------------------------------------------------
+       1. NI_surface       2.660000e-09     
+             NI(s)                            1.000000         8              1              1              
+             H2O(s)                           1.000000         9              2              2              
+             H(s)                             1.000000         10             3              3              
+             COOH(s)                          1.000000         11             4              4              
+             OH(s)                            1.000000         12             5              5              
+             CO(s)                            1.000000         13             6              6              
+             C(s)                             1.000000         14             7              7              
+             CH3(s)                           1.000000         15             8              8              
+             CH2(s)                           1.000000         16             9              9              
+             CH(s)                            1.000000         17             10             10             
+             CH4(s)                           1.000000         18             11             11             
+             O(s)                             1.000000         19             12             12             
+             CO2(s)                           1.000000         20             13             13             
+             HCO(s)                           1.000000         21             14             14             
+
+--------------------------------------------------------------------------------------------------------
+                                  CHEMICAL REACTIONS                                                  
+
+                         Units: [kmol, m3, s] and [cal/mol]                                           
+--------------------------------------------------------------------------------------------------------
+
+
+      1. H2 + 2NI(s)  => 2H(s) 
+         k:       3.000000e-02	    0.00       1194.91
+         Coefficients are sticking parameters...
+         The Motz-Wise correction is turned off
+         site species: NI(s)	2.000000e+00
+
+
+      2. 2H(s)  => H2 + 2NI(s) 
+         k:       2.545000e+19	    0.00      22753.16
+
+
+      3. O2 + 2NI(s)  => 2O(s) 
+         k:       4.358000e-02	   -0.21        361.10
+         Coefficients are sticking parameters...
+         The Motz-Wise correction is turned off
+         site species: NI(s)	2.000000e+00
+
+
+      4. 2O(s)  => O2 + 2NI(s) 
+         k:       1.188000e+20	    0.82     112059.95
+
+
+      5. H2O + NI(s)  => H2O(s) 
+         k:       9.999000e-02	    0.00          0.00
+         Coefficients are sticking parameters...
+         The Motz-Wise correction is turned off
+         site species: NI(s)	1.000000e+00
+
+
+      6. H2O(s)  => H2O + NI(s) 
+         k:       3.734000e+12	    0.00      14527.90
+
+
+      7. CO2 + NI(s)  => CO2(s) 
+         k:       7.001000e-06	    0.00          0.00
+         Coefficients are sticking parameters...
+         The Motz-Wise correction is turned off
+         site species: NI(s)	1.000000e+00
+
+
+      8. CO2(s)  => CO2 + NI(s) 
+         k:       6.442000e+07	    0.00       6208.49
+
+
+      9. CO + NI(s)  => CO(s) 
+         k:       4.999000e-01	    0.00          0.00
+         Coefficients are sticking parameters...
+         The Motz-Wise correction is turned off
+         site species: NI(s)	1.000000e+00
+
+
+     10. CO(s)  => CO + NI(s) 
+         k:       3.566000e+11	    0.00      26591.67
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     11. CH4 + NI(s)  => CH4(s) 
+         k:       8.000000e-03	    0.00          0.00
+         Coefficients are sticking parameters...
+         The Motz-Wise correction is turned off
+         site species: NI(s)	1.000000e+00
+
+
+     12. CH4(s)  => CH4 + NI(s) 
+         k:       8.705000e+15	    0.00       8973.74
+
+
+     13. NI(s) + CH4(s)  => H(s) + CH3(s) 
+         k:       1.548000e+20	    0.09      13341.12
+
+
+     14. H(s) + CH3(s)  => NI(s) + CH4(s) 
+         k:       1.443000e+21	   -0.09      15164.55
+
+
+     15. NI(s) + CH3(s)  => H(s) + CH2(s) 
+         k:       1.548000e+23	    0.09      23450.03
+
+
+     16. H(s) + CH2(s)  => NI(s) + CH3(s) 
+         k:       3.091000e+22	   -0.09      13670.92
+
+
+     17. NI(s) + CH2(s)  => H(s) + CH(s) 
+         k:       3.700000e+23	    0.09      22756.98
+
+
+     18. H(s) + CH(s)  => NI(s) + CH2(s) 
+         k:       9.774000e+23	   -0.09      19370.62
+
+
+     19. NI(s) + CH(s)  => H(s) + C(s) 
+         k:       9.888000e+19	    0.50       5255.44
+
+
+     20. H(s) + C(s)  => NI(s) + CH(s) 
+         k:       1.707000e+23	   -0.50      37739.67
+
+
+     21. CH4(s) + O(s)  => OH(s) + CH3(s) 
+         k:       5.621000e+23	   -0.10      22153.55
+
+
+     22. OH(s) + CH3(s)  => CH4(s) + O(s) 
+         k:       2.987000e+21	    0.10       6165.71
+
+
+     23. CH3(s) + O(s)  => OH(s) + CH2(s) 
+         k:       1.223000e+24	   -0.10      32166.87
+
+
+     24. OH(s) + CH2(s)  => CH3(s) + O(s) 
+         k:       1.393000e+20	    0.10       4540.64
+
+
+     25. CH2(s) + O(s)  => OH(s) + CH(s) 
+         k:       1.223000e+24	   -0.10      31378.23
+
+
+     26. OH(s) + CH(s)  => CH2(s) + O(s) 
+         k:       4.407000e+21	    0.10      10132.80
+
+
+     27. CH(s) + O(s)  => OH(s) + C(s) 
+         k:       2.471000e+20	    0.31      13789.21
+
+
+     28. OH(s) + C(s)  => CH(s) + O(s) 
+         k:       2.433000e+20	   -0.31      28414.86
+
+
+     29. NI(s) + H2O(s)  => H(s) + OH(s) 
+         k:       3.674000e+20	   -0.09      22201.35
+
+
+     30. H(s) + OH(s)  => NI(s) + H2O(s) 
+         k:       1.854000e+19	    0.09       9917.72
+
+
+     31. H(s) + O(s)  => NI(s) + OH(s) 
+         k:       3.951000e+22	   -0.19      24925.74
+
+
+     32. NI(s) + OH(s)  => H(s) + O(s) 
+         k:       2.254000e+19	    0.19       7073.84
+
+
+     33. 2OH(s)  => H2O(s) + O(s) 
+         k:       2.346000e+19	    0.27      22057.96
+
+
+     34. H2O(s) + O(s)  => 2OH(s) 
+         k:       8.148000e+23	   -0.27      52193.49
+
+
+     35. C(s) + O(s)  => NI(s) + CO(s) 
+         k:       3.402000e+22	    0.00      35393.11
+
+
+     36. NI(s) + CO(s)  => C(s) + O(s) 
+         k:       1.758000e+12	    0.00      27769.61
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     37. H(s) + CO(s)  => OH(s) + C(s) 
+         k:       3.522000e+17	   -0.19      25188.62
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     38. OH(s) + C(s)  => H(s) + CO(s) 
+         k:       3.888000e+24	    0.19      14936.32
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     39. 2CO(s)  => C(s) + CO2(s) 
+         k:       1.624000e+13	    0.50      57761.75
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     40. C(s) + CO2(s)  => 2CO(s) 
+         k:       7.294000e+27	   -0.50      57164.30
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-23.90	
+
+
+     41. CO(s) + O(s)  => NI(s) + CO2(s) 
+         k:       2.002000e+18	    0.00      29538.07
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     42. NI(s) + CO2(s)  => CO(s) + O(s) 
+         k:       4.648000e+22	   -1.00      21341.02
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     43. OH(s) + CO(s)  => NI(s) + COOH(s) 
+         k:       6.003000e+19	    0.21      23324.56
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     44. NI(s) + COOH(s)  => OH(s) + CO(s) 
+         k:       1.461000e+23	   -0.21      12976.68
+
+
+     45. H(s) + CO2(s)  => NI(s) + COOH(s) 
+         k:       6.250000e+23	   -0.47      28008.59
+
+
+     46. NI(s) + COOH(s)  => H(s) + CO2(s) 
+         k:       3.737000e+19	    0.47       8029.77
+
+
+     47. H(s) + COOH(s)  => OH(s) + HCO(s) 
+         k:       6.000000e+21	   -1.16      25045.23
+
+
+     48. OH(s) + HCO(s)  => H(s) + COOH(s) 
+         k:       2.282000e+19	    0.26       3799.80
+
+
+     49. H(s) + CO(s)  => NI(s) + HCO(s) 
+         k:       4.009000e+19	   -1.00      31593.31
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	-11.95	
+
+
+     50. NI(s) + HCO(s)  => H(s) + CO(s) 
+         k:       3.710000e+20	    0.00          0.00
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	11.95	
+
+
+     51. NI(s) + HCO(s)  => CH(s) + O(s) 
+         k:       3.796000e+13	    0.00      19572.56
+         Coverage dependent parameters for species CO(s): 
+                  0.00	0.00	11.95	
+
+
+     52. CH(s) + O(s)  => NI(s) + HCO(s) 
+         k:       4.599000e+19	    0.00      26264.03
+
+

@@ -1,0 +1,43 @@
+T_C,mechanism,label,u_m_s,kind,status,CH4_pct,CO2_pct,H2CO,case_folder,inlet_id,outlet_id,inlet_T_K,outlet_T_K
+800,Delgado FBR-fitted,Delgado (FBR-fitted),0.1,single cPSR,PASS,41.492579,56.758708,0.689253,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.1 m per s single cPSR,,,,
+800,Delgado FBR-fitted,Delgado (FBR-fitted),0.2,generated network,PASS,22.102303,33.719743,0.583778,04 Effect of kinetics/Delgado/FBR-fitted/800 C/0.2 m per s generated network,,,,
+800,Delgado source parameters,Delgado (source),0.1,single cPSR,PASS,93.426443,96.295507,0.969765,04 Effect of kinetics/Delgado/Source parameters/800 C/0.1 m per s single cPSR,,,,
+800,Delgado source parameters,Delgado (source),0.2,generated network,PASS,66.702072,78.700805,0.834968,04 Effect of kinetics/Delgado/Source parameters/800 C/0.2 m per s generated network,,,,
+800,Dehimi concentration bar,Dehimi (bar),0.1,single cPSR,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.1 m per s single cPSR,,,,
+800,Dehimi concentration bar,Dehimi (bar),0.2,generated network,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/800 C/0.2 m per s generated network,,,,
+800,Dehimi concentration atm,Dehimi (atm),0.1,single cPSR,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/800 C/0.1 m per s single cPSR,,,,
+800,Dehimi concentration atm,Dehimi (atm),0.2,generated network,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/800 C/0.2 m per s generated network,,,,
+800,Janardhanan,Janardhanan,0.1,single cPSR,PASS,91.914169,95.509525,0.961643,04 Effect of kinetics/Janardhanan/800 C/0.1 m per s single cPSR,,,,
+800,Janardhanan,Janardhanan,0.2,generated network,PASS,65.958927,78.634308,0.824685,04 Effect of kinetics/Janardhanan/800 C/0.2 m per s generated network,,,,
+800,Choi,Choi,0.1,single cPSR,PASS,0.379614,1.115839,0.015365,04 Effect of kinetics/Choi/800 C/0.1 m per s single cPSR,,,,
+800,Choi,Choi,0.2,generated network,PASS,1.437708,4.107787,0.037033,04 Effect of kinetics/Choi/800 C/0.2 m per s generated network,,,,
+800,Appari,Appari,0.1,single cPSR,PASS,91.982405,95.593203,0.961510,04 Effect of kinetics/Appari/800 C/0.1 m per s single cPSR,,,,
+800,Appari,Appari,0.2,generated network,PASS,66.054729,78.840598,0.823526,04 Effect of kinetics/Appari/800 C/0.2 m per s generated network,,,,
+600,Delgado FBR-fitted,Delgado (FBR-fitted),0.1,single cPSR,PASS,0.078976,0.160835,0.317226,03 Network Resolution/600 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR,,,,
+600,Delgado source parameters,Delgado (source),0.1,single cPSR,PASS,53.585356,64.322830,0.817877,04 Effect of kinetics/Delgado/Source parameters/600 C/0.1 m per s single cPSR,1,11,873.000000,873.000000
+600,Dehimi concentration bar,Dehimi (bar),0.1,single cPSR,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.1 m per s single cPSR,1,11,873.000000,873.000000
+600,Dehimi concentration atm,Dehimi (atm),0.1,single cPSR,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/600 C/0.1 m per s single cPSR,1,11,873.000000,873.000000
+600,Janardhanan,Janardhanan,0.1,single cPSR,PASS,48.406113,59.886038,0.787993,04 Effect of kinetics/Janardhanan/600 C/0.1 m per s single cPSR,1,11,873.000000,873.000000
+600,Choi,Choi,0.1,single cPSR,PASS,0.214860,0.627390,0.020594,04 Effect of kinetics/Choi/600 C/0.1 m per s single cPSR,1,11,873.000000,873.000000
+600,Appari,Appari,0.1,single cPSR,PASS,48.434817,60.113234,0.784835,04 Effect of kinetics/Appari/600 C/0.1 m per s single cPSR,1,11,873.000000,873.000000
+600,Delgado FBR-fitted,Delgado (FBR-fitted),0.2,generated network,PASS,0.040028,0.081999,0.311923,03 Network Resolution/600 C/02 Model hierarchy at 0.2 m per s/05 Generated network,,,,
+600,Delgado source parameters,Delgado (source),0.2,generated network,PASS,32.394706,45.156747,0.670886,04 Effect of kinetics/Delgado/Source parameters/600 C/0.2 m per s generated network,1,72,873.000000,873.000000
+600,Dehimi concentration bar,Dehimi (bar),0.2,generated network,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/600 C/0.2 m per s generated network,1,72,873.000000,873.000000
+600,Dehimi concentration atm,Dehimi (atm),0.2,generated network,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/600 C/0.2 m per s generated network,1,72,873.000000,873.000000
+600,Janardhanan,Janardhanan,0.2,generated network,PASS,29.929302,42.683323,0.648722,04 Effect of kinetics/Janardhanan/600 C/0.2 m per s generated network,1,72,873.000000,873.000000
+600,Choi,Choi,0.2,generated network,FAILED,,,,04 Effect of kinetics/Choi/600 C/0.2 m per s generated network,,,,
+600,Appari,Appari,0.2,generated network,PASS,29.949009,42.890856,0.644661,04 Effect of kinetics/Appari/600 C/0.2 m per s generated network,1,72,873.000000,873.000000
+700,Delgado FBR-fitted,Delgado (FBR-fitted),0.1,single cPSR,PASS,3.213532,5.913132,0.408429,03 Network Resolution/700 C/01 Model hierarchy at 0.1 m per s/01 Single cPSR,,,,
+700,Delgado source parameters,Delgado (source),0.1,single cPSR,PASS,82.664554,88.783094,0.928635,04 Effect of kinetics/Delgado/Source parameters/700 C/0.1 m per s single cPSR,1,11,973.000000,973.000000
+700,Dehimi concentration bar,Dehimi (bar),0.1,single cPSR,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.1 m per s single cPSR,1,11,973.000000,973.000000
+700,Dehimi concentration atm,Dehimi (atm),0.1,single cPSR,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/700 C/0.1 m per s single cPSR,1,11,973.000000,973.000000
+700,Janardhanan,Janardhanan,0.1,single cPSR,PASS,78.142726,85.758510,0.907079,04 Effect of kinetics/Janardhanan/700 C/0.1 m per s single cPSR,1,11,973.000000,973.000000
+700,Choi,Choi,0.1,single cPSR,PASS,0.923104,2.645328,0.034789,04 Effect of kinetics/Choi/700 C/0.1 m per s single cPSR,1,11,973.000000,973.000000
+700,Appari,Appari,0.1,single cPSR,PASS,78.229854,85.936477,0.906122,04 Effect of kinetics/Appari/700 C/0.1 m per s single cPSR,1,11,973.000000,973.000000
+700,Delgado FBR-fitted,Delgado (FBR-fitted),0.2,generated network,PASS,1.652143,3.165891,0.371644,03 Network Resolution/700 C/02 Model hierarchy at 0.2 m per s/05 Generated network,,,,
+700,Delgado source parameters,Delgado (source),0.2,generated network,PASS,54.221743,67.448130,0.782596,04 Effect of kinetics/Delgado/Source parameters/700 C/0.2 m per s generated network,1,72,973.000000,973.000000
+700,Dehimi concentration bar,Dehimi (bar),0.2,generated network,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Bar pressure basis/700 C/0.2 m per s generated network,1,72,973.000000,973.000000
+700,Dehimi concentration atm,Dehimi (atm),0.2,generated network,PASS,0.000000,0.000000,,04 Effect of kinetics/Dehimi/Atmosphere pressure basis/700 C/0.2 m per s generated network,1,72,973.000000,973.000000
+700,Janardhanan,Janardhanan,0.2,generated network,PASS,51.737217,65.666587,0.762721,04 Effect of kinetics/Janardhanan/700 C/0.2 m per s generated network,1,72,973.000000,973.000000
+700,Choi,Choi,0.2,generated network,PASS,0.332978,0.971997,0.020780,04 Effect of kinetics/Choi/700 C/0.2 m per s generated network,1,72,973.000000,973.000000
+700,Appari,Appari,0.2,generated network,PASS,51.804710,65.906738,0.760407,04 Effect of kinetics/Appari/700 C/0.2 m per s generated network,1,72,973.000000,973.000000
